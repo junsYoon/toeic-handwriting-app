@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v26';   // 내부 버전(화면에는 보이지 않는다)
+const APP_VERSION = 'v27';   // 내부 버전(화면에는 보이지 않는다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -1094,49 +1094,42 @@ function findAudio(word) {
 function prefetchAudio(words) {
   for (const w of words) audioQueue = audioQueue.then(() => findAudio(w)).catch(() => {});
 }
-// iPad Safari는 "누른 그 순간"에 시작한 소리만 허락한다. 그래서 누르자마자 무음으로 소리 통로를 열어 두고(unlock),
-// 주소를 찾은 뒤에 같은 통로로 재생한다.
-const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
-let ttsVoices = [], ttsLast = null, ttsOpen = false, speakSeq = 0;
-function loadVoices() { try { ttsVoices = speechSynthesis.getVoices() || []; } catch (e) {} }
-if ('speechSynthesis' in window) {
-  loadVoices();
-  if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', loadVoices);
-}
-function ttsSpeak(word) {
+// iPad Safari는 "누른 그 순간" 바로 시작한 소리만 허락한다. 그래서 버튼을 누르면 기다리지 않고 곧바로 소리를 낸다:
+// 녹음 주소를 이미 알면 녹음을, 아직 모르면 기기 음성을(녹음 주소는 뒤에서 찾아 두고 다음부터 쓴다).
+let ttsLast = null, speakSeq = 0;
+function ttsSpeak(word, seq) {
   if (!('speechSynthesis' in window)) { toast('이 기기에서는 발음을 들을 수 없어요.'); return; }
-  if (!ttsVoices.length) loadVoices();
-  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(word);
-  const v = ttsVoices.find(x => x.lang === 'en-US' && x.localService) || ttsVoices.find(x => /^en[-_]US/i.test(x.lang)) || ttsVoices.find(x => /^en/i.test(x.lang));
-  if (v) u.voice = v;
-  u.lang = 'en-US'; u.rate = 0.9;
-  ttsLast = u;                                     // 참조를 잡아 둔다(읽는 도중 사라지는 Safari 버그)
-  speechSynthesis.speak(u);
-  ttsOpen = true;
+  try {
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+    if (speechSynthesis.paused) speechSynthesis.resume();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = 'en-US'; u.rate = 0.9; u.volume = 1;
+    let started = false;
+    u.onstart = () => { started = true; };
+    u.onend = () => { started = true; };
+    u.onerror = e => { started = true; if (e.error !== 'interrupted' && e.error !== 'canceled') toast('기기 음성이 재생되지 않았어요 (' + (e.error || '알 수 없음') + ').'); };
+    ttsLast = u;                                   // 참조를 잡아 둔다(읽는 도중 사라지는 Safari 버그)
+    speechSynthesis.speak(u);
+    toast('🔊 ' + word + ' · 기기 음성');
+    setTimeout(() => { if (!started && seq === speakSeq) toast('소리가 시작되지 않았어요. 음량과 무음 모드(제어 센터의 종 모양)를 확인해 주세요.'); }, 2500);
+  } catch (err) { toast('기기 음성 오류: ' + err.message); }
 }
 function speakWord(word) {
   const k = word.trim().toLowerCase(), m = audioCache(), seq = ++speakSeq;
-  if (!audioEl) { audioEl = new Audio(); audioEl.preload = 'auto'; }
-  const fallback = () => { if (seq === speakSeq) ttsSpeak(word); };
-  const play = url => {
-    audioEl.onerror = fallback;                    // 녹음 파일이 깨졌거나 없을 때
-    audioEl.src = url;
-    const pr = audioEl.play();
-    if (pr && pr.catch) pr.catch(fallback);
-  };
-  if (m[k]) { play(m[k]); return; }                // 주소를 이미 안다 → 누른 순간 바로 재생
-  if (k in m) { ttsSpeak(word); return; }          // 녹음이 없는 단어 → 누른 순간 바로 기기 음성
-  // 아직 주소를 모른다: 지금(누른 순간) 소리 통로를 열어 두고, 찾은 뒤 재생한다.
-  audioEl.onerror = null;
-  audioEl.src = SILENT_WAV;
-  const pr = audioEl.play(); if (pr && pr.catch) pr.catch(() => {});
-  if (!ttsOpen && 'speechSynthesis' in window) {
-    const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'en-US';
-    try { speechSynthesis.speak(u); ttsOpen = true; } catch (e) {}
+  if (!m[k]) {
+    ttsSpeak(word, seq);                           // 누른 순간 바로
+    if (!(k in m)) findAudio(word).catch(() => {});  // 녹음 주소는 뒤에서 찾아 둔다
+    return;
   }
-  const timeout = new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 2500));
-  Promise.race([findAudio(word), timeout]).then(url => { if (seq !== speakSeq) return; if (url) play(url); else ttsSpeak(word); }).catch(fallback);
+  if (!audioEl) { audioEl = new Audio(); audioEl.preload = 'auto'; }
+  let done = false;
+  const fallback = why => { if (done || seq !== speakSeq) return; done = true; ttsSpeak(word, seq); };
+  audioEl.onplaying = () => { if (seq === speakSeq) { done = true; toast('🔊 ' + word + ' · 원어민 녹음'); } };
+  audioEl.onerror = () => fallback('error');       // 녹음 파일이 깨졌거나 없을 때
+  try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) {}
+  audioEl.src = m[k];
+  const pr = audioEl.play();
+  if (pr && pr.catch) pr.catch(err => { if (err && err.name === 'AbortError') return; fallback('rejected'); });
 }
 function speakBtn(word) {
   return h('button', {class: 'spk', title: '발음 듣기', 'aria-label': word + ' 발음 듣기', onclick: e => { e.stopPropagation(); const b = e.currentTarget; b.classList.add('on'); setTimeout(() => b.classList.remove('on'), 500); speakWord(word); }}, '🔊');
