@@ -2,7 +2,7 @@
 // 백업: 필기·진행·결과를 한 파일로 묶어 (1) 구글 드라이브의 앱 전용 폴더에 자동으로 올리거나 (2) 파일로 내보낸다.
 // 구글 드라이브는 이 앱이 만든 백업 파일만 볼 수 있는 가장 좁은 권한(drive.appdata)을 쓴다. 서버는 없다.
 // 클라이언트 ID는 비밀이 아니다. 아래에 적어 두면 사파리 데이터를 지운 뒤에도 "연결"만 누르면 복원된다.
-const GDRIVE_CLIENT_ID = '';
+const GDRIVE_CLIENT_ID = '202301996729-a6qp1mpgl7kccnsgv891h8fug0opfb6b.apps.googleusercontent.com';
 const GD = {
   name: 'toeic-pen-backup.json',
   scope: 'https://www.googleapis.com/auth/drive.appdata',
