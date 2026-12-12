@@ -17,7 +17,7 @@ Swift Playgrounds가 iPadOS 27에서 자체 오류("CurrentUser.txt")로 앱을 
 
 1. **사파리에서 ZIP 다운로드**
    사파리로 이 저장소 페이지를 열고 초록색 **Code** 버튼 → **Download ZIP**을 누릅니다.
-   (비공개 저장소라서 사파리에서 GitHub에 로그인되어 있어야 합니다. 바로 받는 주소: `https://github.com/junsYoon/toeic-handwriting-app/archive/refs/heads/main.zip`)
+   (바로 받는 주소: `https://github.com/junsYoon/toeic-handwriting-app/archive/refs/heads/main.zip`)
 2. **파일 앱에서 압축 풀기**
    파일 앱 → 다운로드 폴더에서 `toeic-handwriting-app-main.zip`을 한 번 누르면 같은 이름의 폴더가 생깁니다.
 3. **`.swiftpm`을 Swift Playgrounds로 열기**
@@ -137,7 +137,9 @@ Swift Playgrounds가 iPadOS 27에서 자체 오류("CurrentUser.txt")로 앱을 
 | 결과 PDF가 없을 때 | 결과 JSON만 있으면 앱이 내 손글씨 위에 빨간 피드백을 직접 그려서 보여줌(객관식은 정답에 동그라미, 고른 오답에 X) |
 | 유형별 정답률 | 단어 / 문법 / 영작 세 가지로 계산(그날 과제 파일이 앱에 있을 때) |
 | PDF 만들기 | 생성은 UIKit의 PDF 렌더러, 보기는 PDFKit |
-| 저장소 | 비공개로 만듦 |
+| 저장소 | 공개 (웹앱 주소: https://junsyoon.github.io/toeic-handwriting-app/) |
+| 웹앱 시험지 글자 | 기획서(문제 18pt·보기 17pt)보다 작게: 문제 13.5pt·보기 13pt, 간격도 줄임 (화면을 너무 차지한다는 요청 반영). Swift 버전은 기획서 크기 그대로 |
+| 웹앱 펜 | 기기 픽셀에 맞춘 캔버스, 곡선 보간, 애플펜슬 필압 반영. 제출 PDF는 쪽당 1785px(약 216dpi) |
 
 ## 프로젝트 구조
 

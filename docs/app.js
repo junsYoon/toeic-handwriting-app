@@ -228,7 +228,16 @@ function layoutFor(task) {
   return layoutCache[key];
 }
 
-function buildLayout(task) {
+// 시험지 글자 크기·간격. OLD_STYLE은 예전 배치로 쓴 필기를 새 배치로 옮길 때만 쓴다.
+const OLD_STYLE = {title: [22, 28, 4], date: [14, 19, 26], partHd: [16, 22, 5], partIns: [13, 18, 22], partGap: 8,
+  ins: [12, 16, 4], prompt: [18, 27], indent: 36, choice: [17, 25], choiceIndent: 36, rowMin: 22, rowPad: 12, rowTop: 6,
+  wordH: 36, wordFb: 22, sentH: 72, sentFb: 36, choiceFb: 24, gap: 4, choiceGap: 8, blockGap: 12};
+const STYLE = {title: [17, 22, 2], date: [11, 15, 14], partHd: [13, 18, 3], partIns: [10.5, 14, 12], partGap: 6,
+  ins: [10, 13, 2], prompt: [13.5, 19], indent: 26, choice: [13, 18], choiceIndent: 28, rowMin: 18, rowPad: 8, rowTop: 4,
+  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8};
+
+function buildLayout(task, L) {
+  L = L || STYLE;
   const pages = [{texts: [], rules: []}];
   const boxes = [];
   let y = PAPER.top, number = 1;
@@ -238,40 +247,40 @@ function buildLayout(task) {
   const put = (lines, x, yy, size, weight, lineH) => cur().texts.push({lines, x, y: yy, size, weight, lineH});
   const block = (text, size, weight, lineH, width) => { const lines = wrapText(text, size, weight, width); return {lines, h: lines.length * lineH}; };
 
-  put(['TOEIC Daily Test'], PAPER.left, y, 22, 700, 28); y += 28 + 4;
-  put([titleFor(task.date)], PAPER.left, y, 14, 400, 19); y += 19 + 26;
+  put(['TOEIC Daily Test'], PAPER.left, y, L.title[0], 700, L.title[1]); y += L.title[1] + L.title[2];
+  put([titleFor(task.date)], PAPER.left, y, L.date[0], 400, L.date[1]); y += L.date[1] + L.date[2];
 
   const test = task.test || [];
   const words = seededShuffle(test.filter(q => q.type === 'word_write'), task.date + '#words');
   const mixed = seededShuffle(test.filter(q => q.type !== 'word_write'), task.date + '#mixed');
-  const indent = 36, textX = PAPER.left + indent, textW = PAPER.cw - indent;
+  const indent = L.indent, textX = PAPER.left + indent, textW = PAPER.cw - indent;
 
   function partHeader(text, instruction) {
-    const hd = block(text, 16, 700, 22, PAPER.cw), ins = block(instruction, 13, 400, 18, PAPER.cw);
-    if (y > PAPER.top + 1) y += 8;
+    const hd = block(text, L.partHd[0], 700, L.partHd[1], PAPER.cw), ins = block(instruction, L.partIns[0], 400, L.partIns[1], PAPER.cw);
+    if (y > PAPER.top + 1) y += L.partGap;
     ensure(hd.h + ins.h + 26 + 150);
-    put(hd.lines, PAPER.left, y, 16, 700, 22); y += hd.h + 5;
-    put(ins.lines, PAPER.left, y, 13, 400, 18); y += ins.h + 22;
+    put(hd.lines, PAPER.left, y, L.partHd[0], 700, L.partHd[1]); y += hd.h + L.partHd[2];
+    put(ins.lines, PAPER.left, y, L.partIns[0], 400, L.partIns[1]); y += ins.h + L.partIns[2];
   }
 
   function addQuestion(q, instruction) {
-    const ins = instruction ? block(instruction, 12, 400, 16, textW) : null;
-    const insH = ins ? ins.h + 4 : 0;
-    const prompt = block(q.prompt || '', 18, 600, 27, textW);
-    const choiceX = textX + 36, choiceW = textW - 36;
+    const ins = instruction ? block(instruction, L.ins[0], 400, L.ins[1], textW) : null;
+    const insH = ins ? ins.h + L.ins[2] : 0;
+    const prompt = block(q.prompt || '', L.prompt[0], 600, L.prompt[1], textW);
+    const choiceX = textX + L.choiceIndent, choiceW = textW - L.choiceIndent;
     const parts = q.type === 'grammar_choice'
-      ? (q.choices || []).map((c, i) => { const s = splitChoice(c, i); const b = block(s.body, 17, 400, 25, choiceW); return {letter: s.letter, lines: b.lines, h: b.h}; })
+      ? (q.choices || []).map((c, i) => { const s = splitChoice(c, i); const b = block(s.body, L.choice[0], 400, L.choice[1], choiceW); return {letter: s.letter, lines: b.lines, h: b.h}; })
       : [];
     let answerH, feedbackH;
-    if (q.type === 'word_write') { answerH = 36; feedbackH = 22; }
-    else if (q.type === 'sentence') { answerH = 72; feedbackH = 36; }
-    else { answerH = parts.reduce((s, p) => s + Math.max(p.h, 22) + 12, 0); feedbackH = 24; }
-    const gap = q.type === 'grammar_choice' ? 8 : 4;
-    ensure(insH + prompt.h + gap + answerH + feedbackH + 12);
+    if (q.type === 'word_write') { answerH = L.wordH; feedbackH = L.wordFb; }
+    else if (q.type === 'sentence') { answerH = L.sentH; feedbackH = L.sentFb; }
+    else { answerH = parts.reduce((s, p) => s + Math.max(p.h, L.rowMin) + L.rowPad, 0); feedbackH = L.choiceFb; }
+    const gap = q.type === 'grammar_choice' ? L.choiceGap : L.gap;
+    ensure(insH + prompt.h + gap + answerH + feedbackH + L.blockGap);
 
-    if (ins) { put(ins.lines, textX, y, 12, 400, 16); y += insH; }
-    put([number + '.'], PAPER.left, y, 18, 600, 27);
-    put(prompt.lines, textX, y, 18, 600, 27);
+    if (ins) { put(ins.lines, textX, y, L.ins[0], 400, L.ins[1]); y += insH; }
+    put([number + '.'], PAPER.left, y, L.prompt[0], 600, L.prompt[1]);
+    put(prompt.lines, textX, y, L.prompt[0], 600, L.prompt[1]);
     y += prompt.h + gap;
 
     const rect = [textX, y, textW, answerH];
@@ -279,13 +288,13 @@ function buildLayout(task) {
     if (q.type === 'word_write') {
       cur().rules.push([textX, y + answerH - 1, textW]);
     } else if (q.type === 'sentence') {
-      cur().rules.push([textX, y + 35, textW], [textX, y + answerH - 1, textW]);
+      cur().rules.push([textX, y + answerH / 2 - 1, textW], [textX, y + answerH - 1, textW]);
     } else {
       let rowY = y;
       for (const p of parts) {
-        const rowH = Math.max(p.h, 22) + 12;
-        put(['(' + p.letter + ')'], textX, rowY + 6, 17, 400, 25);
-        put(p.lines, choiceX, rowY + 6, 17, 400, 25);
+        const rowH = Math.max(p.h, L.rowMin) + L.rowPad;
+        put(['(' + p.letter + ')'], textX, rowY + L.rowTop, L.choice[0], 400, L.choice[1]);
+        put(p.lines, choiceX, rowY + L.rowTop, L.choice[0], 400, L.choice[1]);
         choiceRects.push([textX, rowY, textW, rowH]);
         letters.push(p.letter);
         rowY += rowH;
@@ -293,7 +302,7 @@ function buildLayout(task) {
     }
     y += answerH;
     const feedbackRect = [textX, y + 2, textW, feedbackH - 2];
-    y += feedbackH + 12;
+    y += feedbackH + L.blockGap;
     boxes.push({id: q.id, type: q.type, number, page: pages.length, rect, choiceRects, letters, feedbackRect, prompt: q.prompt || '', answer: q.answer || ''});
     number++;
   }
@@ -312,6 +321,42 @@ function buildLayout(task) {
   }
   return {date: task.date, pages, boxes};
 }
+
+// 저장된 필기를 읽는다. 예전 배치(큰 글자)로 쓴 필기는 문제 칸을 따라 새 배치로 옮긴다.
+const INK_V = 2;
+async function loadInk(task, layout) {
+  const saved = await idbGet('ink:' + task.date);
+  const out = layout.pages.map(() => []);
+  if (!saved) return out;
+  if (!Array.isArray(saved)) { (saved.pages || []).forEach((p, i) => { if (out[i]) out[i] = p; }); return out; }
+  const old = buildLayout(task, OLD_STYLE);
+  const span = b => [b.rect[1] - 30, b.feedbackRect[1] + b.feedbackRect[3]];
+  saved.forEach((list, pi) => {
+    const cands = old.boxes.filter(b => b.page === pi + 1);
+    for (const s of (list || [])) {
+      if (!s.pts || !s.pts.length || !cands.length) continue;
+      const cy = s.pts.reduce((a, p) => a + p[1], 0) / s.pts.length;
+      let best = null, bd = Infinity;
+      for (const b of cands) {
+        const sp = span(b), d = cy < sp[0] ? sp[0] - cy : cy > sp[1] ? cy - sp[1] : 0;
+        if (d < bd) { bd = d; best = b; }
+      }
+      const nb = layout.boxes.find(b => b.id === best.id);
+      if (!nb) continue;
+      let from = best.rect, to = nb.rect;
+      if (best.type === 'grammar_choice') {   // 동그라미는 보기 줄 단위로 옮긴다
+        let k = 0, kd = Infinity;
+        best.choiceRects.forEach((r, i) => { const d = Math.abs(r[1] + r[3] / 2 - cy); if (d < kd) { kd = d; k = i; } });
+        if (nb.choiceRects[k]) { from = best.choiceRects[k]; to = nb.choiceRects[k]; }
+      }
+      const fy = (to[3]) / (from[3]), dx = to[0] - from[0];
+      out[nb.page - 1].push({pts: s.pts.map(p => [r2(p[0] + dx), r2(to[1] + (p[1] - from[1]) * fy)])});
+    }
+  });
+  await idbSet('ink:' + task.date, {v: INK_V, pages: out});
+  return out;
+}
+const r2 = v => Math.round(v * 100) / 100;
 
 // 화면용: 한 쪽을 SVG로 (글자가 또렷하고 메모리를 거의 안 쓴다)
 function pageSVG(layout, index) {
@@ -363,25 +408,33 @@ function drawPaper(ctx, layout, index) {
   ctx.textAlign = 'left';
 }
 
+// 획 그리기: 점 사이를 곡선으로 잇고, 필압(p[2], 0~1)에 따라 굵기를 바꾼다.
+const PEN_W = 1.3;
+const widthAt = (p, base) => base * (0.55 + 0.9 * (p[2] == null ? 0.5 : p[2]));
+const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+// i번째 점을 지나는 곡선 한 토막(앞 점과의 중간 → 뒤 점과의 중간)
+function strokeSegment(ctx, p, i, base) {
+  const a = i === 1 ? p[0] : mid(p[i - 1], p[i]);
+  ctx.lineWidth = widthAt(p[i], base);
+  ctx.beginPath();
+  ctx.moveTo(a[0], a[1]);
+  if (i < p.length - 1) { const b = mid(p[i], p[i + 1]); ctx.quadraticCurveTo(p[i][0], p[i][1], b[0], b[1]); }
+  else ctx.lineTo(p[i][0], p[i][1]);
+  ctx.stroke();
+}
 function drawStroke(ctx, stroke, width) {
-  const p = stroke.pts;
+  const p = stroke.pts, base = width || PEN_W;
   if (!p.length) return;
   ctx.strokeStyle = INK; ctx.fillStyle = INK;
-  ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = width || 1.5;
-  if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], (width || 1.5) * 0.6, 0, Math.PI * 2); ctx.fill(); return; }
-  ctx.beginPath();
-  ctx.moveTo(p[0][0], p[0][1]);
-  for (let i = 1; i < p.length - 1; i++) {
-    ctx.quadraticCurveTo(p[i][0], p[i][1], (p[i][0] + p[i + 1][0]) / 2, (p[i][1] + p[i + 1][1]) / 2);
-  }
-  ctx.lineTo(p[p.length - 1][0], p[p.length - 1][1]);
-  ctx.stroke();
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], widthAt(p[0], base) * 0.55, 0, Math.PI * 2); ctx.fill(); return; }
+  for (let i = 1; i < p.length; i++) strokeSegment(ctx, p, i, base);
 }
 
 function drawFeedback(ctx, layout, index, result, recognized) {
   if (index === 0) {
-    ctx.fillStyle = RED; ctx.font = fontOf(26, 700); ctx.textAlign = 'right';
-    ctx.fillText(result.score + ' / ' + result.total, PAPER.w - PAPER.right, PAPER.top + 22);
+    ctx.fillStyle = RED; ctx.font = fontOf(22, 700); ctx.textAlign = 'right';
+    ctx.fillText(result.score + ' / ' + result.total, PAPER.w - PAPER.right, PAPER.top + 19);
     ctx.textAlign = 'left';
   }
   for (const w of (result.wrong || [])) {
@@ -393,7 +446,7 @@ function drawFeedback(ctx, layout, index, result, recognized) {
       const correct = String(box.answer).trim().toUpperCase();
       box.letters.forEach((letter, i) => {
         const r = box.choiceRects[i];
-        const m = {x: r[0] - 3, y: r[1] + 3, w: 36, h: 28};
+        const m = {x: r[0] - 4, y: r[1] + 1, w: 28, h: r[3] - 2};
         if (letter === correct) {
           ctx.beginPath(); ctx.ellipse(m.x + m.w / 2, m.y + m.h / 2, m.w / 2, m.h / 2, 0, 0, Math.PI * 2); ctx.stroke();
         } else if (letter === picked) {
@@ -406,10 +459,10 @@ function drawFeedback(ctx, layout, index, result, recognized) {
     }
     const text = String(w.feedback || '').trim() || ('정답: ' + box.answer);
     const f = box.feedbackRect;
-    const maxLines = Math.max(1, Math.floor(f[3] / 14));
-    const lines = wrapText(text, 11.5, 500, f[2]).slice(0, maxLines);
-    ctx.fillStyle = RED; ctx.font = fontOf(11.5, 500);
-    lines.forEach((line, i) => ctx.fillText(line, f[0], f[1] + 11 + i * 14));
+    const maxLines = Math.max(1, Math.floor(f[3] / 13));
+    const lines = wrapText(text, 10.5, 500, f[2]).slice(0, maxLines);
+    ctx.fillStyle = RED; ctx.font = fontOf(10.5, 500);
+    lines.forEach((line, i) => ctx.fillText(line, f[0], f[1] + 10 + i * 13));
   }
 }
 
@@ -426,13 +479,14 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
+const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
   const out = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
   return out;
 }
-function buildPDF(canvases) {
+function buildPDF(canvases) {   // canvases: 캔버스를 돌려주는 함수들(한 장씩 만들고 바로 비운다)
   const enc = new TextEncoder();
   const chunks = [], offsets = [];
   let length = 0;
@@ -443,14 +497,17 @@ function buildPDF(canvases) {
   obj(1, () => push('<< /Type /Catalog /Pages 2 0 R >>'));
   const kids = canvases.map((_, i) => (3 + i * 3) + ' 0 R').join(' ');
   obj(2, () => push('<< /Type /Pages /Kids [' + kids + '] /Count ' + n + ' >>'));
-  canvases.forEach((c, i) => {
+  canvases.forEach((make, i) => {
     const pageNo = 3 + i * 3, contentNo = pageNo + 1, imageNo = pageNo + 2;
-    const jpg = dataURLBytes(c.toDataURL('image/jpeg', 0.9));
+    const c = make();
+    const jpg = dataURLBytes(c.toDataURL('image/jpeg', 0.92));
+    const cw = c.width, ch = c.height;
+    c.width = c.height = 0;
     const content = 'q ' + PAPER.w + ' 0 0 ' + PAPER.h + ' 0 0 cm /Im0 Do Q';
     obj(pageNo, () => push('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + PAPER.w + ' ' + PAPER.h + '] /Resources << /XObject << /Im0 ' + imageNo + ' 0 R >> >> /Contents ' + contentNo + ' 0 R >>'));
     obj(contentNo, () => push('<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream'));
     obj(imageNo, () => {
-      push('<< /Type /XObject /Subtype /Image /Width ' + c.width + ' /Height ' + c.height + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + jpg.length + ' >>\nstream\n');
+      push('<< /Type /XObject /Subtype /Image /Width ' + cw + ' /Height ' + ch + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + jpg.length + ' >>\nstream\n');
       push(jpg);
       push('\nendstream');
     });
@@ -703,9 +760,8 @@ function studyView() {
 let exam = null;
 async function openExam(task) {
   const layout = layoutFor(task);
-  const saved = await idbGet('ink:' + task.date);
-  const strokes = layout.pages.map((_, i) => (saved && saved[i]) ? saved[i] : []);
-  exam = {task, layout, strokes, history: [], eraser: false, finger: false, canvases: [], saveTimer: null};
+  const strokes = await loadInk(task, layout);
+  exam = {task, layout, strokes, history: [], eraser: false, finger: false, canvases: [], near: new Set(), saveTimer: null};
 
   const penBtn = h('button', {class: 'on', onclick: () => setTool(false)}, '펜');
   const eraserBtn = h('button', {onclick: () => setTool(true)}, '지우개');
@@ -731,6 +787,15 @@ async function openExam(task) {
     exam.canvases.push(canvas);
     attachInk(canvas, i);
   });
+  // 화면 근처에 있는 쪽만 선명한 캔버스를 유지한다(전체 쪽을 다 크게 잡으면 아이패드 메모리가 모자란다).
+  const ex = exam;
+  if ('IntersectionObserver' in window) {
+    ex.observer = new IntersectionObserver(entries => {
+      for (const en of entries) { const i = ex.canvases.indexOf(en.target); if (en.isIntersecting) ex.near.add(i); else ex.near.delete(i); }
+      if (exam === ex) sizeCanvases();
+    }, {root: sheet, rootMargin: '100% 0px'});
+    ex.canvases.forEach(c => ex.observer.observe(c));
+  } else ex.canvases.forEach((_, i) => ex.near.add(i));
   sizeCanvases();
 }
 
@@ -739,8 +804,10 @@ function sizeCanvases() {
   exam.canvases.forEach((c, i) => {
     const w = c.clientWidth;
     if (!w) return;
-    const px = Math.min(1400, Math.round(w * (window.devicePixelRatio || 1)));
-    if (c.width !== px) { c.width = px; c.height = Math.round(px * PAPER.h / PAPER.w); }
+    // 기기 픽셀에 1:1로 맞춘다(레티나에서 흐려지지 않게). 멀리 있는 쪽은 비워 둔다.
+    const px = exam.near.has(i) ? Math.min(3200, Math.round(w * Math.min(3, window.devicePixelRatio || 1))) : 2;
+    if (c.width === px) return;
+    c.width = px; c.height = Math.max(2, Math.round(px * PAPER.h / PAPER.w));
     redrawInk(i);
   });
 }
@@ -761,14 +828,21 @@ function redrawInk(i) {
 function scheduleSave() {
   clearTimeout(exam.saveTimer);
   const e = exam;
-  e.saveTimer = setTimeout(() => idbSet('ink:' + e.task.date, e.strokes), 600);
+  e.saveTimer = setTimeout(() => idbSet('ink:' + e.task.date, {v: INK_V, pages: e.strokes}), 600);
 }
 
 function attachInk(canvas, pageIndex) {
   let active = null; // {id, stroke}
   const pos = e => {
     const r = canvas.getBoundingClientRect();
-    return [Math.round((e.clientX - r.left) / r.width * PAPER.w * 10) / 10, Math.round((e.clientY - r.top) / r.height * PAPER.h * 10) / 10];
+    const p = [r2((e.clientX - r.left) / r.width * PAPER.w), r2((e.clientY - r.top) / r.height * PAPER.h)];
+    // 필압은 애플펜슬만 쓴다(마우스·손가락은 고른 굵기). 갑자기 튀지 않게 앞 값과 섞는다.
+    if (e.pointerType === 'pen' && e.pressure > 0) {
+      const last = active && active.stroke && active.stroke.pts[active.stroke.pts.length - 1];
+      const pr = Math.min(1, e.pressure * 1.6);
+      p.push(r2(last && last[2] != null ? last[2] * 0.6 + pr * 0.4 : pr));
+    }
+    return p;
   };
   const drawsWith = e => e.pointerType === 'pen' || e.pointerType === 'mouse' || (exam.finger && e.pointerType === 'touch');
 
@@ -793,14 +867,18 @@ function attachInk(canvas, pageIndex) {
       for (let k = 1; k < pts.length; k++) {
         const a = pts[k - 1], b = pts[k], d = Math.hypot(b[0] - a[0], b[1] - a[1]);
         const steps = Math.max(1, Math.ceil(d / 1.2));
-        for (let t = 1; t <= steps; t++) dense.push([a[0] + (b[0] - a[0]) * t / steps, a[1] + (b[1] - a[1]) * t / steps]);
+        for (let t = 1; t <= steps; t++) {
+          const q = [a[0] + (b[0] - a[0]) * t / steps, a[1] + (b[1] - a[1]) * t / steps];
+          if (a[2] != null && b[2] != null) q.push(a[2] + (b[2] - a[2]) * t / steps);
+          dense.push(q);
+        }
       }
       if (!dense.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R)) continue;
       const pieces = [];
       let run = [];
       for (const q of dense) {
         if (Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R) { if (run.length > 1) pieces.push({pts: run}); run = []; }
-        else run.push([Math.round(q[0] * 10) / 10, Math.round(q[1] * 10) / 10]);
+        else run.push(q.map(r2));
       }
       if (run.length > 1) pieces.push({pts: run});
       list.splice(i, 1, ...pieces);
@@ -824,12 +902,18 @@ function attachInk(canvas, pageIndex) {
     const list = events.length ? events : [e];
     if (active.erase) { list.forEach(ev => eraseAt(pos(ev))); return; }
     const pts = active.stroke.pts, ctx = inkCtx(pageIndex);
-    ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = 1.5;
+    ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (const ev of list) {
       const p = pos(ev), last = pts[pts.length - 1];
-      if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.3) continue;
-      ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(p[0], p[1]); ctx.stroke();
+      if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.25) continue;
       pts.push(p);
+      // 쓰는 동안에도 완성본과 같은 곡선으로 그린다(끝점 바로 앞 토막까지).
+      const n = pts.length, c = pts[n - 2], b = mid(c, p);
+      ctx.lineWidth = widthAt(c, PEN_W);
+      ctx.beginPath();
+      if (n === 2) { ctx.moveTo(c[0], c[1]); ctx.lineTo(b[0], b[1]); }
+      else { const a = mid(pts[n - 3], c); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo(c[0], c[1], b[0], b[1]); }
+      ctx.stroke();
     }
   });
   const finish = e => {
@@ -856,7 +940,8 @@ function undo() {
 }
 
 async function closeExam() {
-  if (exam) { clearTimeout(exam.saveTimer); await idbSet('ink:' + exam.task.date, exam.strokes); }
+  if (exam) { clearTimeout(exam.saveTimer); await idbSet('ink:' + exam.task.date, {v: INK_V, pages: exam.strokes}); }
+  if (exam && exam.observer) exam.observer.disconnect();
   exam = null;
   $overlay.hidden = true; $overlay.textContent = '';
   render();
@@ -866,7 +951,7 @@ async function submitExam() {
   if (!(await ask('제출할까요?', '제출 파일(PDF + JSON)을 만듭니다. 제출한 뒤에도 고쳐서 다시 제출할 수 있어요.', '제출', '계속 쓰기'))) return;
   const {task, layout, strokes} = exam;
   clearTimeout(exam.saveTimer);
-  await idbSet('ink:' + task.date, strokes);
+  await idbSet('ink:' + task.date, {v: INK_V, pages: strokes});
   const status = h('div', {class: 'toast'}, '손글씨를 읽는 중…');
   document.querySelectorAll('.toast').forEach(t => t.remove());
   document.body.append(status);
@@ -889,7 +974,7 @@ async function submitExam() {
     answers};
   status.textContent = '제출 파일을 만드는 중…';
   await new Promise(r => setTimeout(r, 30));
-  const pdf = buildPDF(layout.pages.map((_, i) => renderPageCanvas(layout, i, strokes, 1190)));
+  const pdf = buildPDF(layout.pages.map((_, i) => () => renderPageCanvas(layout, i, strokes, PDF_PX)));
   status.remove();
 
   store.submits[task.date] = submit; LS.set('submits', store.submits);
@@ -1071,8 +1156,7 @@ async function openStoredPDF(key, name) {
 // 내 손글씨 시험지(+빨간 피드백)를 앱 안에서 보여준다.
 async function showPaper(date, withFeedback) {
   const task = store.tasks[date], layout = layoutFor(task);
-  const saved = (await idbGet('ink:' + date)) || [];
-  const strokes = layout.pages.map((_, i) => saved[i] || []);
+  const strokes = await loadInk(task, layout);
   const result = withFeedback ? store.results[date] : null;
   const rec = {};
   ((store.submits[date] || {}).answers || []).forEach(a => { rec[a.id] = a.recognized; });
@@ -1083,7 +1167,7 @@ async function showPaper(date, withFeedback) {
     h('span', {class: 't'}, (withFeedback ? '피드백 · ' : '제출한 시험지 · ') + titleFor(date)),
     h('span', {class: 'sp'}),
     h('button', {onclick: async () => {
-      const pdf = buildPDF(layout.pages.map((_, i) => renderPageCanvas(layout, i, strokes, 1190, result, rec)));
+      const pdf = buildPDF(layout.pages.map((_, i) => () => renderPageCanvas(layout, i, strokes, PDF_PX, result, rec)));
       if (!(await shareFiles([new File([pdf], name, {type: 'application/pdf'})], name))) downloadBlob(pdf, name);
     }}, 'PDF로 내보내기'));
   $overlay.textContent = '';
