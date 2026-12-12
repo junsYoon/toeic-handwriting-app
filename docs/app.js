@@ -118,8 +118,24 @@ function currentTask() {
   const past = dates.filter(d => d <= t);
   return store.tasks[past.length ? past[past.length - 1] : dates[0]] || null;
 }
+// 미리보기: 내일 과제를 저장하지 않고 잠깐 열어 본다. 미리 쓴 필기는 따로 두어 실제 과제·백업·제출에 섞이지 않는다.
+let preview = null;
+const isPreview = date => !!preview && preview.date === date;
+const taskOf = date => isPreview(date) ? preview : store.tasks[date];
+const inkKey = date => (isPreview(date) ? 'pvink:' : 'ink:') + date;
+async function openPreview() {
+  const d = new Date(); d.setDate(d.getDate() + 1);
+  const date = ymd(d);
+  if (store.tasks[date]) { preview = null; go('study', {date}); return; }
+  try {
+    const task = await getJSON('tasks/task_' + date + '.json');
+    if (!task || task.date !== date || !Array.isArray(task.test)) throw new Error('bad');
+    preview = task;
+    go('study', {date});
+  } catch (e) { toast('내일 과제가 아직 올라오지 않았어요.'); }
+}
 function dayNumber(date) {
-  const task = store.tasks[date];
+  const task = taskOf(date);
   if (task && Number.isInteger(task.day)) return task.day;
   const dates = taskDates(), i = dates.indexOf(date);
   return i >= 0 ? i + 1 : dates.filter(d => d < date).length + 1;
@@ -350,7 +366,7 @@ function buildLayout(task, L) {
 const INK_V = 5;
 const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1, mixedCols: 1, fullLine: false}), 3: Object.assign({}, STYLE, {mixedCols: 1, fullLine: false}), 4: Object.assign({}, STYLE, {fullLine: false})};
 async function loadInk(task, layout) {
-  const saved = await idbGet('ink:' + task.date);
+  const saved = await idbGet(inkKey(task.date));
   const out = layout.pages.map(() => []);
   if (!saved) return out;
   const ver = Array.isArray(saved) ? 1 : saved.v, pagesIn = Array.isArray(saved) ? saved : (saved.pages || []);
@@ -379,7 +395,7 @@ async function loadInk(task, layout) {
       out[nb.page - 1].push({pts: s.pts.map(p => { const q = [r2(to[0] + (p[0] - from[0]) * fx), r2(to[1] + (p[1] - from[1]) * fy)]; if (p[2] != null) q.push(p[2]); return q; })});
     }
   });
-  await idbSet('ink:' + task.date, {v: INK_V, pages: out});
+  await idbSet(inkKey(task.date), {v: INK_V, pages: out});
   return out;
 }
 const r2 = v => Math.round(v * 100) / 100;
@@ -534,7 +550,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v13';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v14';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -730,6 +746,7 @@ async function syncTasks() {
         if (r && typeof r.score === 'number') { r.total = r.total || 0; r.wrong = r.wrong || []; store.results[d] = r; LS.set('results', store.results); changed = true; }
       } catch (e) {}
     }
+    if (preview && store.tasks[preview.date]) preview = null;   // 날이 바뀌어 실제 과제가 됐으면 미리보기를 끝낸다
     if (changed) { LS.set('tasks', store.tasks); if (!exam) render(); }
   } finally { syncing = false; }
 }
@@ -764,6 +781,7 @@ function homeView() {
     root.append(h('div', {class: 'card'}, h('div', {class: 'label'}, '오늘의 과제'), h('div', {class: 'sub'}, '아직 과제가 없어요. 인터넷에 연결된 상태로 앱을 다시 열면 오늘 과제가 자동으로 들어와요.')));
   }
 
+  root.append(h('button', {class: 'back', style: 'margin:2px 4px 14px', onclick: openPreview}, '내일 과제 미리 보기 ›'));
   const notice = window.backupNotice ? backupNotice() : null;
   if (notice) root.append(notice);
   const r = latestResult();
@@ -819,7 +837,7 @@ $file.addEventListener('change', async () => {
 
 // ───────────────────────── 공부 ─────────────────────────
 function studyView() {
-  const task = store.tasks[view.date];
+  const task = taskOf(view.date), pv = isPreview(view.date);
   const secs = sectionsOf(task);
   if (!view.sec || !secs.some(s => s.key === view.sec)) {
     view.sec = (secs.find(s => !isStudied(task.date, s.key)) || secs[0] || {}).key;
@@ -827,7 +845,7 @@ function studyView() {
   const sec = secs.find(s => s.key === view.sec);
   const root = h('div', {class: 'wrap'},
     h('button', {class: 'back', onclick: () => go('home')}, '‹ 홈'),
-    h('div', {class: 'sub', style: 'margin-bottom:12px'}, titleFor(task.date)),
+    h('div', {class: 'sub', style: 'margin-bottom:12px'}, (pv ? '내일 과제 미리보기 · ' : '') + titleFor(task.date)),
     h('div', {class: 'seg'}, secs.map(s => h('button', {class: s.key === view.sec ? 'on' : '', onclick: () => go('study', {date: task.date, sec: s.key, hide: view.hide})},
       s.short + (isStudied(task.date, s.key) ? ' ✓' : '')))));
   if (!sec) return root;
@@ -861,7 +879,13 @@ function studyView() {
         : h('div', {class: 'exl'}, h('div', {class: 'en'}, x.en), x.ko && h('div', {class: 'ko'}, x.ko), x.note && h('div', {class: 'note'}, x.note))))))));
   }
   const listEl = root.querySelector('.list');
-  if (listEl) barSlot.replaceWith(noteBar(noteLayer(listEl, 'note:' + task.date + ':' + sec.key)));
+  if (listEl) barSlot.replaceWith(noteBar(noteLayer(listEl, (pv ? 'pvnote:' : 'note:') + task.date + ':' + sec.key)));
+  if (pv) {
+    root.append(h('div', {style: 'margin-top:20px'},
+      h('div', {class: 'sub', style: 'margin-bottom:10px'}, '내일 과제 미리보기예요. 여기서 본 것과 쓴 것은 내일 실제 과제에 남지 않아요.'),
+      h('button', {class: 'btn primary block', onclick: () => openExam(task)}, '시험지 미리 보기')));
+    return root;
+  }
   const studied = isStudied(task.date, sec.key);
   root.append(h('div', {style: 'margin-top:20px'},
     h('button', {class: 'btn primary block', style: studied ? 'opacity:.55' : '', onclick: () => {
@@ -886,10 +910,11 @@ async function openExam(task) {
   function setTool(eraser) { exam.eraser = eraser; penBtn.className = eraser ? '' : 'on'; eraserBtn.className = eraser ? 'on' : ''; }
   const pagesEl = h('div', {class: 'pages'});
   const sheet = h('div', {class: 'sheet'}, pagesEl,
-    h('div', {class: 'submitrow'}, h('button', {onclick: submitExam}, '제출')));
+    isPreview(task.date) ? h('div', {class: 'sub', style: 'text-align:center;padding:24px'}, '미리보기라서 제출은 없어요.')
+      : h('div', {class: 'submitrow'}, h('button', {onclick: submitExam}, '제출')));
   const bar = h('div', {class: 'xbar'},
     h('button', {class: 'plain', onclick: closeExam}, '✕ 닫기'),
-    h('span', {class: 't'}, titleFor(task.date) + ' · ' + APP_VERSION),
+    h('span', {class: 't'}, (isPreview(task.date) ? '미리보기 · ' : '') + titleFor(task.date) + ' · ' + APP_VERSION),
     h('span', {class: 'sp'}),
     h('label', null, h('input', {type: 'checkbox', onchange: e => { exam.finger = e.target.checked; sheet.classList.toggle('finger', exam.finger); }}), ' 손가락으로 쓰기'),
     penBtn, eraserBtn,
@@ -949,7 +974,7 @@ function redrawInk(i) {
 function scheduleSave() {
   clearTimeout(exam.saveTimer);
   const e = exam;
-  e.saveTimer = setTimeout(() => idbSet('ink:' + e.task.date, {v: INK_V, pages: e.strokes}), 600);
+  e.saveTimer = setTimeout(() => idbSet(inkKey(e.task.date), {v: INK_V, pages: e.strokes}), 600);
 }
 
 function eraseStrokes(list, p, R) {
@@ -1203,7 +1228,7 @@ function undo() {
 }
 
 async function closeExam() {
-  if (exam) { clearTimeout(exam.saveTimer); await idbSet('ink:' + exam.task.date, {v: INK_V, pages: exam.strokes}); }
+  if (exam) { clearTimeout(exam.saveTimer); await idbSet(inkKey(exam.task.date), {v: INK_V, pages: exam.strokes}); }
   if (exam && exam.observer) exam.observer.disconnect();
   exam = null;
   $overlay.hidden = true; $overlay.textContent = '';
@@ -1214,7 +1239,7 @@ async function submitExam() {
   if (!(await ask('제출할까요?', '제출 파일(PDF + JSON)을 만듭니다. 제출한 뒤에도 고쳐서 다시 제출할 수 있어요.', '제출', '계속 쓰기'))) return;
   const {task, layout, strokes} = exam;
   clearTimeout(exam.saveTimer);
-  await idbSet('ink:' + task.date, {v: INK_V, pages: strokes});
+  await idbSet(inkKey(task.date), {v: INK_V, pages: strokes});
   const status = h('div', {class: 'toast'}, '손글씨를 읽는 중…');
   document.querySelectorAll('.toast').forEach(t => t.remove());
   document.body.append(status);
