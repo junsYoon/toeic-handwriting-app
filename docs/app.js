@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v16';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v17';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -863,10 +863,11 @@ function studyView() {
       const ko = h('span', {class: 'ko' + (view.hide ? ' hide' : '')}, view.hide ? '뜻 보기' : w.ko);
       return h('div', {class: 'wrow', onclick: () => { if (view.hide) { const shut = ko.classList.toggle('hide'); ko.textContent = shut ? '뜻 보기' : w.ko; } }},
         h('span', {class: 'n'}, i + 1),
-        h('span', {class: 'en'}, w.en),
+        h('span', {class: 'en'}, w.en, speakBtn(w.en)),
         ko,
         h('span', {class: 'ex'}, w.ex ? [w.ex, w.ex_ko && h('small', null, w.ex_ko)] : ''));
     })));
+    prefetchAudio(items.map(w => w.en));
   } else if (sec.key === 'lc') {
     const lc = task.study.lc;
     root.append(h('div', {class: 'list'},
@@ -1062,6 +1063,55 @@ function drawLive(ctx, pts, base, color) {
 // 공부 목록 위에 투명한 캔버스를 겹쳐 펜슬로 체크·메모한다. 손가락은 그대로 스크롤·누르기.
 const NOTE_COLORS = [['검정', '#111111'], ['빨강', '#D64541'], ['파랑', '#2F5FA8'], ['하늘', '#4FA8DE']];
 let note = {color: NOTE_COLORS[0][1], eraser: false};
+// ---- 단어 발음: 원어민 녹음(사전 API) 우선, 없으면 기기 음성 ----
+const AUDIO_KEY = 'tp.audio';
+let audioMap = null, audioEl = null, audioQueue = Promise.resolve();
+const audioWaiting = new Map();
+function audioCache() {
+  if (!audioMap) { try { audioMap = JSON.parse(localStorage.getItem(AUDIO_KEY)) || {}; } catch (e) { audioMap = {}; } }
+  return audioMap;
+}
+function findAudio(word) {
+  const k = word.trim().toLowerCase(), m = audioCache();
+  if (k in m) return Promise.resolve(m[k]);
+  if (audioWaiting.has(k)) return audioWaiting.get(k);
+  const p = fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(k)).then(res => {
+    if (res.status === 404) return [];
+    if (!res.ok) throw new Error('http ' + res.status);
+    return res.json();
+  }).then(list => {
+    const urls = [];
+    for (const e of Array.isArray(list) ? list : []) for (const ph of e.phonetics || []) if (ph.audio) urls.push(ph.audio.startsWith('//') ? 'https:' + ph.audio : ph.audio);
+    const url = urls.find(u => /-us\.mp3/i.test(u)) || urls[0] || '';
+    m[k] = url;                                    // ''는 "녹음 없음"도 기억해 다시 묻지 않는다
+    try { localStorage.setItem(AUDIO_KEY, JSON.stringify(m)); } catch (e) {}
+    return url;
+  }).finally(() => audioWaiting.delete(k));
+  audioWaiting.set(k, p);
+  return p;
+}
+// 화면을 열 때 주소를 미리 찾아 둔다 → 버튼을 누르면 바로 소리가 난다(iPad는 누른 순간에만 재생을 허락).
+function prefetchAudio(words) {
+  for (const w of words) audioQueue = audioQueue.then(() => findAudio(w)).catch(() => {});
+}
+function ttsSpeak(word) {
+  if (!('speechSynthesis' in window)) { toast('이 기기에서는 발음을 들을 수 없어요.'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(word);
+  u.lang = 'en-US'; u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+function speakWord(word) {
+  const k = word.trim().toLowerCase(), m = audioCache();
+  if (!audioEl) audioEl = new Audio();
+  const play = url => { audioEl.src = url; return audioEl.play(); };
+  if (k in m) { if (m[k]) play(m[k]).catch(() => ttsSpeak(word)); else ttsSpeak(word); return; }
+  findAudio(word).then(url => url ? play(url) : Promise.reject()).catch(() => ttsSpeak(word));
+}
+function speakBtn(word) {
+  return h('button', {class: 'spk', title: '발음 듣기', 'aria-label': word + ' 발음 듣기', onclick: e => { e.stopPropagation(); speakWord(word); }}, '🔊');
+}
+
 function noteLayer(host, key) {
   const canvas = h('canvas', {class: 'notecv'}), ring = h('div', {class: 'ering'});
   ring.hidden = true;
