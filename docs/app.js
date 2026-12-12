@@ -183,7 +183,7 @@ function latestResult() {
 const PAPER = {w: 595, h: 842, left: 50, right: 50, top: 54, bottom: 50};
 PAPER.cw = PAPER.w - PAPER.left - PAPER.right;
 const FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif';
-const INK = '#111111', PAPER_COLOR = '#FBF7EE', RULE = '#BDBDBD', RED = '#C0392B';
+const INK = '#111111', PAPER_COLOR = '#F4F8F1', RULE = '#BDBDBD', RED = '#C0392B';
 const mctx = document.createElement('canvas').getContext('2d');
 const fontOf = (size, weight) => weight + ' ' + size + 'px ' + FONT;
 
@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v22';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v23';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);

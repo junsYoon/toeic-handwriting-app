@@ -1,6 +1,6 @@
 :root {
-  --bg: #F6F1E7; --card: #FBF8F1; --accent: #3D6A96; --red: #C0392B;
-  --ink: #1F1F1F; --sub: #756F64; --line: #E3DBCA; --paper: #FBF7EE;
+  --bg: #E8EFE6; --card: #F7FAF5; --accent: #4F7A5A; --red: #C0392B;
+  --ink: #1F1F1F; --sub: #756F64; --line: #D3DED0; --paper: #F4F8F1;
   color-scheme: light only;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
