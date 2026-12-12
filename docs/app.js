@@ -449,7 +449,7 @@ function strokeSegment(ctx, p, i, base) {
 function drawStroke(ctx, stroke, width) {
   const p = stroke.pts, base = width || PEN_W;
   if (!p.length) return;
-  ctx.strokeStyle = INK; ctx.fillStyle = INK;
+  ctx.strokeStyle = ctx.fillStyle = stroke.c || INK;
   ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], widthAt(p[0], base) * 0.55, 0, Math.PI * 2); ctx.fill(); return; }
   for (let i = 1; i < p.length; i++) strokeSegment(ctx, p, i, base);
@@ -801,6 +801,8 @@ function studyView() {
   root.append(h('div', {class: 'sechead'}, h('b', null, sec.title), h('span', {class: 'num'}, items.length + '개'),
     isWords && h('label', null, h('input', {type: 'checkbox', checked: !!view.hide, onchange: e => { view.hide = e.target.checked; render(); }}), ' 뜻 가리기')));
   // 블록 없이 노트처럼: 가는 줄로만 나눈 목록
+  const barSlot = h('div');
+  root.append(barSlot);
   if (isWords) {
     root.append(h('div', {class: 'list'}, items.map((w, i) => {
       const ko = h('span', {class: 'ko' + (view.hide ? ' hide' : '')}, view.hide ? '뜻 보기' : w.ko);
@@ -822,6 +824,8 @@ function studyView() {
         ? h('div', {class: 'exl'}, h('div', {class: 'en'}, x))
         : h('div', {class: 'exl'}, h('div', {class: 'en'}, x.en), x.ko && h('div', {class: 'ko'}, x.ko), x.note && h('div', {class: 'note'}, x.note))))))));
   }
+  const listEl = root.querySelector('.list');
+  if (listEl) barSlot.replaceWith(noteBar(noteLayer(listEl, 'note:' + task.date + ':' + sec.key)));
   const studied = isStudied(task.date, sec.key);
   root.append(h('div', {style: 'margin-top:20px'},
     h('button', {class: 'btn primary block', style: studied ? 'opacity:.55' : '', onclick: () => {
@@ -909,6 +913,156 @@ function scheduleSave() {
   e.saveTimer = setTimeout(() => idbSet('ink:' + e.task.date, {v: INK_V, pages: e.strokes}), 600);
 }
 
+function eraseStrokes(list, p, R) {
+  let changed = false;
+  for (let i = list.length - 1; i >= 0; i--) {
+    const pts = list[i].pts;
+    // 점 사이를 촘촘히 채운 뒤, 지우개 원 밖에 있는 구간만 남긴다.
+    const dense = [pts[0]];
+    for (let k = 1; k < pts.length; k++) {
+      const a = pts[k - 1], b = pts[k], d = Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const steps = Math.max(1, Math.ceil(d / (R / 4)));
+      for (let t = 1; t <= steps; t++) {
+        const q = [a[0] + (b[0] - a[0]) * t / steps, a[1] + (b[1] - a[1]) * t / steps];
+        if (a[2] != null && b[2] != null) q.push(a[2] + (b[2] - a[2]) * t / steps);
+        dense.push(q);
+      }
+    }
+    if (!dense.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < R)) continue;
+    const pieces = [];
+    let run = [];
+    for (const q of dense) {
+      if (Math.hypot(q[0] - p[0], q[1] - p[1]) < R) { if (run.length > 1) pieces.push(Object.assign({}, list[i], {pts: run})); run = []; }
+      else run.push(q.map(r2));
+    }
+    if (run.length > 1) pieces.push(Object.assign({}, list[i], {pts: run}));
+    list.splice(i, 1, ...pieces);
+    changed = true;
+  }
+  return changed;
+}
+// 펜 점 하나를 만든다. st: 쓰는 중인 획의 상태, q: 펜 위치, k: 좌표 단위 크기(시험지 1, 화면 px는 더 큼)
+function penStep(st, q, e, k) {
+  const last = st.pts[st.pts.length - 1];
+  const x = st.sx + (q[0] - st.sx) * 0.55, y = st.sy + (q[1] - st.sy) * 0.55;
+  const dt = Math.max(1, e.timeStamp - st.t), v = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
+  let f = 1 / (1 + v * 3 / k);
+  if (e.pointerType === 'pen' && e.pressure > 0) f = f * 0.45 + Math.min(1, e.pressure * 1.7) * 0.55;
+  f = last[2] * 0.75 + f * 0.25;
+  st.sx = x; st.sy = y; st.rx = q[0]; st.ry = q[1]; st.t = e.timeStamp;
+  return [r2(x), r2(y), r2(f)];
+}
+// 획을 마무리한다: 덜 따라온 끝점을 채우고 끝을 가늘게 뺀다.
+function penFinish(st) {
+  const pts = st.pts, lastP = pts[pts.length - 1];
+  if (Math.hypot(st.rx - lastP[0], st.ry - lastP[1]) > 0.25) pts.push([r2(st.rx), r2(st.ry), lastP[2]]);
+  const n = pts.length;
+  if (n > 3) [0.2, 0.4, 0.65, 0.85].forEach((m, i) => { const p = pts[n - 1 - i]; if (n - 1 - i > 0) p[2] = r2(p[2] * m); });
+  return pts;
+}
+// 쓰는 중에 마지막 토막 하나를 그린다.
+function drawLive(ctx, pts, base, color) {
+  const n = pts.length, c = pts[n - 2], b = mid(c, pts[n - 1]);
+  ctx.strokeStyle = color || INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.lineWidth = widthAt(c, base);
+  ctx.beginPath();
+  if (n === 2) { ctx.moveTo(c[0], c[1]); ctx.lineTo(b[0], b[1]); }
+  else { const a = mid(pts[n - 3], c); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo(c[0], c[1], b[0], b[1]); }
+  ctx.stroke();
+}
+
+// ───────────────────────── 공부 화면 필기 ─────────────────────────
+// 공부 목록 위에 투명한 캔버스를 겹쳐 펜슬로 체크·메모한다. 손가락은 그대로 스크롤·누르기.
+const NOTE_COLORS = [['검정', '#111111'], ['빨강', '#D64541'], ['파랑', '#2F5FA8'], ['하늘', '#4FA8DE']];
+let note = {color: NOTE_COLORS[0][1], eraser: false};
+function noteLayer(host, key) {
+  const canvas = h('canvas', {class: 'notecv'}), ring = h('div', {class: 'ering'});
+  ring.hidden = true;
+  host.classList.add('notehost');
+  host.append(canvas, ring);
+  const R = 9, BASE = 2.1;
+  let strokes = [], history = [], active = null, scale = 1, saveT = null;
+  const save = () => { clearTimeout(saveT); saveT = setTimeout(() => idbSet(key, {w: host.clientWidth, strokes}), 500); };
+  function redraw() {
+    const w = host.clientWidth, hh = host.clientHeight;
+    if (!w || !hh) return;
+    scale = Math.min(window.devicePixelRatio || 1, 3, Math.sqrt(12e6 / (w * hh)));
+    const pw = Math.round(w * scale), ph = Math.round(hh * scale);
+    if (canvas.width !== pw || canvas.height !== ph) { canvas.width = pw; canvas.height = ph; }
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, pw, ph);
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    for (const s of strokes) drawStroke(ctx, s, BASE);
+  }
+  idbGet(key).then(saved => {
+    if (saved && saved.strokes) {
+      const k = saved.w ? host.clientWidth / saved.w : 1;   // 화면 폭이 달라졌으면 같은 비율로 맞춘다
+      strokes = Math.abs(k - 1) < 0.01 ? saved.strokes : saved.strokes.map(s => Object.assign({}, s, {pts: s.pts.map(p => [r2(p[0] * k), r2(p[1] * k), p[2]])}));
+    }
+    redraw();
+  });
+  if ('ResizeObserver' in window) new ResizeObserver(redraw).observe(host);
+  const raw = e => { const r = host.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  const showRing = e => { const q = raw(e); ring.style.width = ring.style.height = R * 2 + 'px'; ring.style.left = (q[0] - R) + 'px'; ring.style.top = (q[1] - R) + 'px'; ring.hidden = false; };
+  const guard = e => { for (const t of e.changedTouches) if (t.touchType === 'stylus') { e.preventDefault(); return; } };
+  host.addEventListener('touchstart', guard, {passive: false});
+  host.addEventListener('touchmove', guard, {passive: false});
+  let penAt = 0;
+  host.addEventListener('click', e => { if (Date.now() - penAt < 500) { e.stopPropagation(); e.preventDefault(); } }, true);
+  host.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'pen' || active) return;
+    e.preventDefault();
+    try { host.setPointerCapture(e.pointerId); } catch (err) {}
+    const q = raw(e);
+    if (note.eraser) { active = {id: e.pointerId, erase: true, before: strokes.slice()}; showRing(e); if (eraseStrokes(strokes, q, R)) { active.changed = true; redraw(); } return; }
+    active = {id: e.pointerId, stroke: {pts: [[r2(q[0]), r2(q[1]), 0.35]], sx: q[0], sy: q[1], rx: q[0], ry: q[1], t: e.timeStamp}};
+  });
+  host.addEventListener('pointermove', e => {
+    if (note.eraser && e.pointerType === 'pen') showRing(e);
+    if (!active || e.pointerId !== active.id) return;
+    e.preventDefault();
+    const ev = e.getCoalescedEvents ? e.getCoalescedEvents() : [], list = ev.length ? ev : [e];
+    if (active.erase) { let ch = false; list.forEach(x => { if (eraseStrokes(strokes, raw(x), R)) ch = true; }); if (ch) { active.changed = true; redraw(); } return; }
+    const ctx = canvas.getContext('2d'), pts = active.stroke.pts;
+    ctx.setTransform(scale, 0, 0, scale, 0, 0);
+    for (const x of list) {
+      const p = penStep(active.stroke, raw(x), x, 1.7), last = pts[pts.length - 1];
+      if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.4) continue;
+      pts.push(p);
+      drawLive(ctx, pts, BASE, note.color);
+    }
+  });
+  const finish = e => {
+    if (!active || e.pointerId !== active.id) return;
+    const a = active; active = null; penAt = Date.now(); ring.hidden = true;
+    if (a.erase) { if (a.changed) { history.push({before: a.before}); save(); } return; }
+    const stroke = {pts: penFinish(a.stroke), c: note.color};
+    strokes.push(stroke); history.push({stroke});
+    redraw(); save();
+  };
+  host.addEventListener('pointerup', finish);
+  host.addEventListener('pointercancel', finish);
+  host.addEventListener('pointerleave', () => { ring.hidden = true; });
+  return {
+    undo() {
+      const op = history.pop();
+      if (!op) return;
+      if (op.stroke) { const i = strokes.indexOf(op.stroke); if (i >= 0) strokes.splice(i, 1); } else strokes = op.before;
+      redraw(); save();
+    },
+    clear() { if (!strokes.length) return; history.push({before: strokes.slice()}); strokes = []; redraw(); save(); }
+  };
+}
+function noteBar(layer) {
+  const dots = NOTE_COLORS.map(([name, c]) => h('button', {class: 'dotc', title: name, 'aria-label': name, style: 'background:' + c, onclick: () => { note.color = c; note.eraser = false; sync(); }}));
+  const er = h('button', {class: 'mini', onclick: () => { note.eraser = !note.eraser; sync(); }}, '지우개');
+  function sync() { dots.forEach((d, i) => d.classList.toggle('on', !note.eraser && NOTE_COLORS[i][1] === note.color)); er.classList.toggle('on', note.eraser); }
+  sync();
+  return h('div', {class: 'notebar'}, h('span', {class: 'lbl'}, '펜슬 필기'), dots, er,
+    h('button', {class: 'mini', onclick: () => layer.undo()}, '되돌리기'),
+    h('button', {class: 'mini', onclick: () => layer.clear()}, '모두 지우기'));
+}
+
 const ERASE_R = 5;   // 지우개 반지름(시험지 단위)
 function attachInk(canvas, pageIndex) {
   let active = null; // {id, stroke}
@@ -919,16 +1073,7 @@ function attachInk(canvas, pageIndex) {
   const pos = e => raw(e).map(r2);
   // 펜 점 하나: 손떨림을 줄이려고 앞 점 쪽으로 살짝 당기고, 굵기(0~1)는 빠르면 가늘게·느리면 굵게,
   // 애플펜슬이면 필압도 섞는다. 만년필로 쓴 것처럼 굵기가 자연스럽게 변한다.
-  function penPoint(e) {
-    const q = raw(e), st = active.stroke, last = st.pts[st.pts.length - 1];
-    const x = st.sx + (q[0] - st.sx) * 0.55, y = st.sy + (q[1] - st.sy) * 0.55;
-    const dt = Math.max(1, e.timeStamp - st.t), v = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
-    let f = 1 / (1 + v * 3);
-    if (e.pointerType === 'pen' && e.pressure > 0) f = f * 0.45 + Math.min(1, e.pressure * 1.7) * 0.55;
-    f = last[2] * 0.75 + f * 0.25;
-    st.sx = x; st.sy = y; st.rx = q[0]; st.ry = q[1]; st.t = e.timeStamp;
-    return [r2(x), r2(y), r2(f)];
-  }
+  const penPoint = e => penStep(active.stroke, raw(e), e, 1);
   // 지우개가 지우는 범위를 점선 원으로 보여준다.
   const ring = h('div', {class: 'ering'});
   ring.hidden = true;
@@ -953,32 +1098,7 @@ function attachInk(canvas, pageIndex) {
 
   // 부분 지우개: 지우개가 닿은 부분만 지우고, 획의 나머지는 남긴다.
   function eraseAt(p) {
-    const list = exam.strokes[pageIndex];
-    let changed = false;
-    for (let i = list.length - 1; i >= 0; i--) {
-      const pts = list[i].pts;
-      // 점 사이를 촘촘히 채운 뒤, 지우개 원 밖에 있는 구간만 남긴다.
-      const dense = [pts[0]];
-      for (let k = 1; k < pts.length; k++) {
-        const a = pts[k - 1], b = pts[k], d = Math.hypot(b[0] - a[0], b[1] - a[1]);
-        const steps = Math.max(1, Math.ceil(d / 1.2));
-        for (let t = 1; t <= steps; t++) {
-          const q = [a[0] + (b[0] - a[0]) * t / steps, a[1] + (b[1] - a[1]) * t / steps];
-          if (a[2] != null && b[2] != null) q.push(a[2] + (b[2] - a[2]) * t / steps);
-          dense.push(q);
-        }
-      }
-      if (!dense.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R)) continue;
-      const pieces = [];
-      let run = [];
-      for (const q of dense) {
-        if (Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R) { if (run.length > 1) pieces.push({pts: run}); run = []; }
-        else run.push(q.map(r2));
-      }
-      if (run.length > 1) pieces.push({pts: run});
-      list.splice(i, 1, ...pieces);
-      changed = true;
-    }
+    const changed = eraseStrokes(exam.strokes[pageIndex], p, ERASE_R);
     if (changed) { active.changed = true; redrawInk(pageIndex); scheduleSave(); }
   }
 
@@ -1005,24 +1125,14 @@ function attachInk(canvas, pageIndex) {
       const p = penPoint(ev), last = pts[pts.length - 1];
       if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.25) continue;
       pts.push(p);
-      // 쓰는 동안에도 완성본과 같은 곡선으로 그린다(끝점 바로 앞 토막까지).
-      const n = pts.length, c = pts[n - 2], b = mid(c, p);
-      ctx.lineWidth = widthAt(c, PEN_W);
-      ctx.beginPath();
-      if (n === 2) { ctx.moveTo(c[0], c[1]); ctx.lineTo(b[0], b[1]); }
-      else { const a = mid(pts[n - 3], c); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo(c[0], c[1], b[0], b[1]); }
-      ctx.stroke();
+      drawLive(ctx, pts, PEN_W);
     }
   });
   const finish = e => {
     if (!active || e.pointerId !== active.id) return;
     const a = active; active = null;
     if (a.erase) { if (e.pointerType !== 'mouse') ring.hidden = true; if (a.changed) exam.history.push({type: 'snap', page: pageIndex, before: a.before}); return; }
-    // 획 끝을 가늘게 뺀다(붓끝처럼). 그리고 저장할 것만 남긴다.
-    const lastP = a.stroke.pts[a.stroke.pts.length - 1];
-    if (Math.hypot(a.stroke.rx - lastP[0], a.stroke.ry - lastP[1]) > 0.25) a.stroke.pts.push([r2(a.stroke.rx), r2(a.stroke.ry), lastP[2]]);
-    const pts = a.stroke.pts, n = pts.length;
-    if (n > 3) [0.2, 0.4, 0.65, 0.85].forEach((k, i) => { const p = pts[n - 1 - i]; if (p && n - 1 - i > 0) p[2] = r2(p[2] * k); });
+    const pts = penFinish(a.stroke);
     const stroke = {pts};
     exam.strokes[pageIndex].push(stroke);
     exam.history.push({type: 'add', page: pageIndex, stroke});
