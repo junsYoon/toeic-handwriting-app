@@ -126,3 +126,7 @@ details.more .btns { margin-top: 10px; }
 .dotc.on { box-shadow: 0 0 0 2px var(--accent); }
 .mini { border: 1px solid var(--line); background: none; border-radius: 8px; padding: 5px 10px; font-size: 13px; color: var(--ink); }
 .mini.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.grow2 .gw { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 12px 0 4px; }
+.grow2 .gw span { display: flex; flex-direction: column; }
+.grow2 .gw b { font-size: 17px; font-weight: 600; }
+.grow2 .gw small { font-size: 13px; color: var(--sub); margin-top: 1px; }

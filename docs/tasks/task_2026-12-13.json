@@ -395,6 +395,80 @@
       "ko": "그는 계산서를 지불하지 않았다.",
       "note": "did not 뒤는 원형 pay"
      }
+    ],
+    "words": [
+     {
+      "en": "visit",
+      "ko": "방문하다"
+     },
+     {
+      "en": "visited",
+      "ko": "방문했다"
+     },
+     {
+      "en": "buy",
+      "ko": "사다"
+     },
+     {
+      "en": "bought",
+      "ko": "샀다"
+     },
+     {
+      "en": "send",
+      "ko": "보내다"
+     },
+     {
+      "en": "sent",
+      "ko": "보냈다"
+     },
+     {
+      "en": "pay",
+      "ko": "지불하다"
+     },
+     {
+      "en": "paid",
+      "ko": "지불했다"
+     },
+     {
+      "en": "sell",
+      "ko": "팔다"
+     },
+     {
+      "en": "sold",
+      "ko": "팔았다"
+     },
+     {
+      "en": "meet",
+      "ko": "만나다"
+     },
+     {
+      "en": "met",
+      "ko": "만났다"
+     },
+     {
+      "en": "make",
+      "ko": "만들다"
+     },
+     {
+      "en": "made",
+      "ko": "만들었다"
+     },
+     {
+      "en": "did not",
+      "ko": "~하지 않았다"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last week",
+      "ko": "지난주"
+     },
+     {
+      "en": "ago",
+      "ko": "~ 전에"
+     }
     ]
    },
    {
@@ -421,6 +495,60 @@
       "en": "I am using the meeting room.",
       "ko": "나는 회의실을 사용하고 있다.",
       "note": "use → using"
+     }
+    ],
+    "words": [
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "calling",
+      "ko": "전화하는 중"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "working",
+      "ko": "일하는 중"
+     },
+     {
+      "en": "use",
+      "ko": "사용하다"
+     },
+     {
+      "en": "using",
+      "ko": "사용하는 중"
+     },
+     {
+      "en": "make",
+      "ko": "만들다"
+     },
+     {
+      "en": "making",
+      "ko": "만드는 중"
+     },
+     {
+      "en": "sit",
+      "ko": "앉다"
+     },
+     {
+      "en": "sitting",
+      "ko": "앉아 있는 중"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "at the moment",
+      "ko": "지금 이 순간"
+     },
+     {
+      "en": "currently",
+      "ko": "현재"
      }
     ]
    },
@@ -449,6 +577,52 @@
       "en": "The procedure is simple.",
       "ko": "그 절차는 간단하다."
      }
+    ],
+    "words": [
+     {
+      "en": "strict",
+      "ko": "엄격한 (형용사)"
+     },
+     {
+      "en": "strictly",
+      "ko": "엄격하게 (부사)"
+     },
+     {
+      "en": "simple",
+      "ko": "간단한 (형용사)"
+     },
+     {
+      "en": "simply",
+      "ko": "간단하게 (부사)"
+     },
+     {
+      "en": "large",
+      "ko": "큰"
+     },
+     {
+      "en": "new",
+      "ko": "새로운"
+     },
+     {
+      "en": "professional",
+      "ko": "전문적인"
+     },
+     {
+      "en": "policy",
+      "ko": "정책"
+     },
+     {
+      "en": "procedure",
+      "ko": "절차"
+     },
+     {
+      "en": "very",
+      "ko": "매우"
+     },
+     {
+      "en": "enforce",
+      "ko": "시행하다"
+     }
     ]
    },
    {
@@ -476,6 +650,56 @@
       "en": "The new policy starts in December.",
       "ko": "새 정책은 12월에 시작된다.",
       "note": "월 → in"
+     }
+    ],
+    "words": [
+     {
+      "en": "at",
+      "ko": "(시각)에"
+     },
+     {
+      "en": "on",
+      "ko": "(요일·날짜)에"
+     },
+     {
+      "en": "in",
+      "ko": "(월·연도·오전/오후)에"
+     },
+     {
+      "en": "noon",
+      "ko": "정오"
+     },
+     {
+      "en": "night",
+      "ko": "밤"
+     },
+     {
+      "en": "morning",
+      "ko": "아침, 오전"
+     },
+     {
+      "en": "afternoon",
+      "ko": "오후"
+     },
+     {
+      "en": "summer",
+      "ko": "여름"
+     },
+     {
+      "en": "December",
+      "ko": "12월"
+     },
+     {
+      "en": "next",
+      "ko": "다음"
+     },
+     {
+      "en": "last",
+      "ko": "지난"
+     },
+     {
+      "en": "every",
+      "ko": "매, ~마다"
      }
     ]
    }

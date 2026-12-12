@@ -23,6 +23,7 @@ for f in sorted(root.glob("task_*.json")):
             c = q.get("choices", [])
             if len(c) != 4 or [x[:2] for x in c] != ["A ", "B ", "C ", "D "] or q["answer"] not in "ABCD" or "____" not in q["prompt"]:
                 errs.append("보기 형식: %s" % q.get("id"))
+    if any(not g.get("words") for g in s.get("grammar", [])): errs.append("문법 단어 뜻(words) 없음")
     if errs: bad += 1; print(f.name, "→", "; ".join(errs))
     else: dates.append(t["date"])
 (root / "index.json").write_text(json.dumps({"dates": dates}) + "\n")

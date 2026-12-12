@@ -436,7 +436,7 @@ function drawPaper(ctx, layout, index) {
 
 // 획 그리기(잉크펜 느낌): 선을 굵기가 있는 "띠"로 채워 그린다. 점 사이는 곡선으로 잇고,
 // 굵기(p[2], 0~1: 느리게·세게 쓰면 굵게)는 띠를 따라 부드럽게 변한다. 선 굵기를 토막마다 바꾸는 방식보다 매끈하다.
-const PEN_W = 1.45;
+const PEN_W = 1.85;
 const widthAt = (p, base) => base * (0.38 + 1.15 * (p[2] == null ? 0.5 : p[2]));
 const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
 // a → (c를 지나는 곡선) → b 를 굵기 wA → wB 로 채운다. c가 없으면 직선.
@@ -534,7 +534,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v12';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v13';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -855,6 +855,7 @@ function studyView() {
       h('h3', null, (i + 1) + '. ' + (g.title || '')),
       String(g.explain || '').split('\n').map(p => h('p', null, p)),
       (g.points || []).length ? h('ul', {class: 'pts'}, g.points.map(p => h('li', null, p))) : null,
+      (g.words || []).length ? h('div', {class: 'gw'}, g.words.map(w => h('span', null, h('b', null, w.en), h('small', null, w.ko)))) : null,
       h('div', {class: 'exs'}, (g.examples || []).map(x => typeof x === 'string'
         ? h('div', {class: 'exl'}, h('div', {class: 'en'}, x))
         : h('div', {class: 'exl'}, h('div', {class: 'en'}, x.en), x.ko && h('div', {class: 'ko'}, x.ko), x.note && h('div', {class: 'note'}, x.note))))))));
@@ -982,7 +983,8 @@ function eraseStrokes(list, p, R) {
 // 펜 점 하나를 만든다. st: 쓰는 중인 획의 상태, q: 펜 위치, k: 좌표 단위 크기(시험지 1, 화면 px는 더 큼)
 function penStep(st, q, e, k) {
   const last = st.pts[st.pts.length - 1];
-  const x = st.sx + (q[0] - st.sx) * 0.55, y = st.sy + (q[1] - st.sy) * 0.55;
+  // 손떨림 보정: 펜 위치를 앞 점 쪽으로 당겨 잔떨림을 없앤다(값이 작을수록 매끈하고, 펜 끝을 조금 늦게 따라온다).
+  const x = st.sx + (q[0] - st.sx) * 0.36, y = st.sy + (q[1] - st.sy) * 0.36;
   // 속도: 한꺼번에 들어온 점들은 시간이 같게 찍히기도 해서, 간격을 최소 4ms로 보고 앞 값과 섞어 튀지 않게 한다.
   const dt = Math.max(4, e.timeStamp - st.t), v0 = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
   const v = st.v = (st.v == null ? v0 : st.v * 0.7 + v0 * 0.3);
@@ -998,7 +1000,7 @@ function penFinish(st) {
   if (Math.hypot(st.rx - lastP[0], st.ry - lastP[1]) > 0.25) pts.push([r2(st.rx), r2(st.ry), lastP[2]]);
   const n = pts.length;
   // 손을 뗀 뒤 한 번 더 다듬는다: 위치는 이웃 점과 살짝 평균 내고, 굵기는 다섯 점 평균으로 고르게.
-  if (n > 4) {
+  for (let pass = 0; pass < 2 && n > 4; pass++) {
     const src = pts.map(p => p.slice());
     for (let i = 1; i < n - 1; i++) {
       pts[i][0] = r2((src[i - 1][0] + 2 * src[i][0] + src[i + 1][0]) / 4);
@@ -1028,7 +1030,7 @@ function noteLayer(host, key) {
   ring.hidden = true;
   host.classList.add('notehost');
   host.append(canvas, ring);
-  const R = 15, BASE = 2.3;
+  const R = 15, BASE = 2.9;
   let strokes = [], history = [], active = null, scale = 1, saveT = null;
   const save = () => { clearTimeout(saveT); saveT = setTimeout(() => idbSet(key, {w: host.clientWidth, strokes}), 500); };
   function redraw() {
