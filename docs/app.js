@@ -534,7 +534,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v11';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v12';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -764,6 +764,8 @@ function homeView() {
     root.append(h('div', {class: 'card'}, h('div', {class: 'label'}, '오늘의 과제'), h('div', {class: 'sub'}, '아직 과제가 없어요. 인터넷에 연결된 상태로 앱을 다시 열면 오늘 과제가 자동으로 들어와요.')));
   }
 
+  const notice = window.backupNotice ? backupNotice() : null;
+  if (notice) root.append(notice);
   const r = latestResult();
   root.append(h('div', {class: 'card'},
     h('div', {class: 'label'}, '최근 결과'),
@@ -777,7 +779,8 @@ function homeView() {
   root.append(h('details', {class: 'more'},
     h('summary', null, '설정 · ' + APP_VERSION),
     h('div', {class: 'sub'}, '과제는 매일 아침 자동으로 들어옵니다. 파일로 직접 넣어야 할 때만 쓰세요 (task_날짜.json, result_날짜.json / .pdf).'),
-    h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 직접 가져오기'))));
+    h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 직접 가져오기')),
+    window.backupSettings ? backupSettings() : null));
   return root;
 }
 
