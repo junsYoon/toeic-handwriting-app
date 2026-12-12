@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v27';   // 내부 버전(화면에는 보이지 않는다)
+const APP_VERSION = 'v28';   // 내부 버전(화면에는 보이지 않는다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -1064,40 +1064,81 @@ function drawLive(ctx, pts, base, color) {
 const NOTE_COLORS = [['검정', '#111111'], ['빨강', '#D64541'], ['파랑', '#2F5FA8'], ['하늘', '#4FA8DE']];
 let note = {color: NOTE_COLORS[0][1], eraser: false};
 // ---- 단어 발음: 원어민 녹음(사전 API) 우선, 없으면 기기 음성 ----
-const AUDIO_KEY = 'tp.audio';
-let audioMap = null, audioEl = null, audioQueue = Promise.resolve();
-const audioWaiting = new Map();
+// 저장 꼴: {단어: '주소'} 또는 {단어: 숫자(녹음이 없다고 확인한 시각)}. "없음"은 7일 뒤 다시 찾아본다.
+const AUDIO_KEY = 'tp.audio2', AUDIO_RETRY = 7 * 864e5;
+let audioMap = null, audioEl = null;
+const audioWaiting = new Map(), audioFail = new Map();   // audioFail: 이번에 못 찾은 이유('net')
+try { localStorage.removeItem('tp.audio'); } catch (e) {}   // 예전 기록(빈 값이 영구 저장되던 것)은 한 번 비운다
 function audioCache() {
   if (!audioMap) { try { audioMap = JSON.parse(localStorage.getItem(AUDIO_KEY)) || {}; } catch (e) { audioMap = {}; } }
   return audioMap;
 }
-function findAudio(word) {
-  const k = word.trim().toLowerCase(), m = audioCache();
-  if (k in m) return Promise.resolve(m[k]);
-  if (audioWaiting.has(k)) return audioWaiting.get(k);
-  const p = fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(k)).then(res => {
+// 알고 있는 녹음 주소. 없다고 확인된 단어는 '', 아직 모르면 undefined.
+function audioKnown(k) {
+  const v = audioCache()[k];
+  if (typeof v === 'string' && v) return v;
+  if (typeof v === 'number' && Date.now() - v < AUDIO_RETRY) return '';
+  return undefined;
+}
+function audioSave(k, v) {
+  audioCache()[k] = v;
+  try { localStorage.setItem(AUDIO_KEY, JSON.stringify(audioMap)); } catch (e) {}
+}
+// ① 무료 사전(Free Dictionary API)의 녹음. 돌려주는 값: 주소 / ''(없음). 접속이 안 되면 오류.
+function dictAudio(k) {
+  return withTimeout(fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(k)), 8000).then(res => {
     if (res.status === 404) return [];
     if (!res.ok) throw new Error('http ' + res.status);
     return res.json();
   }).then(list => {
     const urls = [];
     for (const e of Array.isArray(list) ? list : []) for (const ph of e.phonetics || []) if (ph.audio) urls.push(ph.audio.startsWith('//') ? 'https:' + ph.audio : ph.audio);
-    const url = urls.find(u => /-us\.mp3/i.test(u)) || urls[0] || '';
-    m[k] = url;                                    // ''는 "녹음 없음"도 기억해 다시 묻지 않는다
-    try { localStorage.setItem(AUDIO_KEY, JSON.stringify(m)); } catch (e) {}
-    return url;
-  }).finally(() => audioWaiting.delete(k));
+    return urls.find(u => /-us\.mp3/i.test(u)) || urls[0] || '';
+  });
+}
+// ② 구글 사전의 옥스퍼드 미국식 녹음(주소가 단어로 정해져 있다). 실제로 열리는지 소리 없이 확인만 한다.
+function probeAudio(url) {
+  return new Promise((ok, no) => {
+    const a = new Audio();
+    const t = setTimeout(() => { a.src = ''; no(new Error('timeout')); }, 8000);
+    a.preload = 'metadata';
+    a.onloadedmetadata = () => { clearTimeout(t); ok(true); };
+    a.onerror = () => { clearTimeout(t); ok(false); };
+    a.src = url;
+  });
+}
+function oxfordAudio(k) {
+  if (!/^[a-z]+(-[a-z]+)*$/.test(k)) return Promise.resolve('');   // 한 단어만
+  const url = 'https://ssl.gstatic.com/dictionary/static/sounds/oxford/' + k + '--_us_1.mp3';
+  return probeAudio(url).then(found => found ? url : '');
+}
+function findAudio(word) {
+  const k = word.trim().toLowerCase(), known = audioKnown(k);
+  if (known !== undefined) return Promise.resolve(known);
+  if (audioWaiting.has(k)) return audioWaiting.get(k);
+  let netFail = false;
+  const p = dictAudio(k).catch(() => { netFail = true; return ''; })
+    .then(url => url || oxfordAudio(k).catch(() => { netFail = true; return ''; }))
+    .then(url => {
+      if (url) { audioFail.delete(k); audioSave(k, url); }
+      else if (netFail) audioFail.set(k, 'net');           // 접속 문제는 기억하지 않는다 → 다음에 다시 찾는다
+      else { audioFail.delete(k); audioSave(k, Date.now()); }
+      return url;
+    }).finally(() => audioWaiting.delete(k));
   audioWaiting.set(k, p);
   return p;
 }
-// 화면을 열 때 주소를 미리 찾아 둔다 → 버튼을 누르면 바로 소리가 난다(iPad는 누른 순간에만 재생을 허락).
+// 공부 화면을 열 때 그날 단어의 녹음 주소를 미리 찾아 둔다(4개씩) → 첫 탭부터 녹음이 나온다.
 function prefetchAudio(words) {
-  for (const w of words) audioQueue = audioQueue.then(() => findAudio(w)).catch(() => {});
+  const todo = words.map(w => w.trim().toLowerCase()).filter(k => audioKnown(k) === undefined);
+  let i = 0;
+  const next = () => { if (i >= todo.length) return; const k = todo[i++]; findAudio(k).catch(() => {}).then(next); };
+  for (let n = 0; n < 4; n++) next();
 }
 // iPad Safari는 "누른 그 순간" 바로 시작한 소리만 허락한다. 그래서 버튼을 누르면 기다리지 않고 곧바로 소리를 낸다:
 // 녹음 주소를 이미 알면 녹음을, 아직 모르면 기기 음성을(녹음 주소는 뒤에서 찾아 두고 다음부터 쓴다).
 let ttsLast = null, speakSeq = 0;
-function ttsSpeak(word, seq) {
+function ttsSpeak(word, seq, why) {
   if (!('speechSynthesis' in window)) { toast('이 기기에서는 발음을 들을 수 없어요.'); return; }
   try {
     if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
@@ -1110,26 +1151,27 @@ function ttsSpeak(word, seq) {
     u.onerror = e => { started = true; if (e.error !== 'interrupted' && e.error !== 'canceled') toast('기기 음성이 재생되지 않았어요 (' + (e.error || '알 수 없음') + ').'); };
     ttsLast = u;                                   // 참조를 잡아 둔다(읽는 도중 사라지는 Safari 버그)
     speechSynthesis.speak(u);
-    toast('🔊 ' + word + ' · 기기 음성');
+    toast('🔊 ' + word + ' · 기기 음성' + (why ? ' (' + why + ')' : ''));
     setTimeout(() => { if (!started && seq === speakSeq) toast('소리가 시작되지 않았어요. 음량과 무음 모드(제어 센터의 종 모양)를 확인해 주세요.'); }, 2500);
   } catch (err) { toast('기기 음성 오류: ' + err.message); }
 }
 function speakWord(word) {
-  const k = word.trim().toLowerCase(), m = audioCache(), seq = ++speakSeq;
-  if (!m[k]) {
-    ttsSpeak(word, seq);                           // 누른 순간 바로
-    if (!(k in m)) findAudio(word).catch(() => {});  // 녹음 주소는 뒤에서 찾아 둔다
+  const k = word.trim().toLowerCase(), seq = ++speakSeq, url = audioKnown(k);
+  if (!url) {
+    const why = url === '' ? '녹음 없음' : audioFail.get(k) === 'net' ? '녹음 사이트 접속 안 됨' : '녹음 찾는 중';
+    ttsSpeak(word, seq, why);                      // 누른 순간 바로
+    if (url === undefined) findAudio(word).catch(() => {});   // 녹음 주소는 뒤에서 찾아 둔다
     return;
   }
   if (!audioEl) { audioEl = new Audio(); audioEl.preload = 'auto'; }
   let done = false;
-  const fallback = why => { if (done || seq !== speakSeq) return; done = true; ttsSpeak(word, seq); };
+  const fallback = why => { if (done || seq !== speakSeq) return; done = true; ttsSpeak(word, seq, why); };
   audioEl.onplaying = () => { if (seq === speakSeq) { done = true; toast('🔊 ' + word + ' · 원어민 녹음'); } };
-  audioEl.onerror = () => fallback('error');       // 녹음 파일이 깨졌거나 없을 때
+  audioEl.onerror = () => { delete audioCache()[k]; fallback('녹음 파일 열기 실패'); };   // 다음에 다시 찾는다
   try { if ('speechSynthesis' in window && speechSynthesis.speaking) speechSynthesis.cancel(); } catch (e) {}
-  audioEl.src = m[k];
+  audioEl.src = url;
   const pr = audioEl.play();
-  if (pr && pr.catch) pr.catch(err => { if (err && err.name === 'AbortError') return; fallback('rejected'); });
+  if (pr && pr.catch) pr.catch(err => { if (err && err.name === 'AbortError') return; fallback('녹음 재생 막힘'); });
 }
 function speakBtn(word) {
   return h('button', {class: 'spk', title: '발음 듣기', 'aria-label': word + ' 발음 듣기', onclick: e => { e.stopPropagation(); const b = e.currentTarget; b.classList.add('on'); setTimeout(() => b.classList.remove('on'), 500); speakWord(word); }}, '🔊');
