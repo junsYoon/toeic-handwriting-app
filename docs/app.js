@@ -234,7 +234,7 @@ const OLD_STYLE = {title: [22, 28, 4], date: [14, 19, 26], partHd: [16, 22, 5], 
   wordH: 36, wordFb: 22, sentH: 72, sentFb: 36, choiceFb: 24, gap: 4, choiceGap: 8, blockGap: 12};
 const STYLE = {title: [17, 22, 2], date: [11, 15, 14], partHd: [13, 18, 3], partIns: [10.5, 14, 12], partGap: 6,
   ins: [10, 13, 2], prompt: [13.5, 19], indent: 26, choice: [13, 18], choiceIndent: 28, rowMin: 18, rowPad: 5, rowTop: 3,
-  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8, wordCols: 2, mixedCols: 2, colGap: 26};
+  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8, wordCols: 2, mixedCols: 2, colGap: 26, fullLine: true};
 
 function buildLayout(task, L) {
   L = L || STYLE;
@@ -288,12 +288,14 @@ function buildLayout(task, L) {
     put([number + '.'], x0, yy, L.prompt[0], 600, L.prompt[1]);
     put(m.prompt.lines, textX, yy, L.prompt[0], 600, L.prompt[1]);
     yy += promptH + m.gap;
-    const rect = [textX, yy, textW, m.answerH];
+    // 답 쓰는 줄은 번호의 왼쪽 끝에서 시작해 칸 끝까지(좌우 여백이 같게). 보기는 문제 글에 맞춘다.
+    const lineX = L.fullLine && q.type !== 'grammar_choice' ? x0 : textX, lineW = textX + textW - lineX;
+    const rect = [lineX, yy, lineW, m.answerH];
     const choiceRects = [], letters = [];
     if (q.type === 'word_write') {
-      cur().rules.push([textX, yy + m.answerH - 1, textW]);
+      cur().rules.push([lineX, yy + m.answerH - 1, lineW]);
     } else if (q.type === 'sentence') {
-      cur().rules.push([textX, yy + m.answerH / 2 - 1, textW], [textX, yy + m.answerH - 1, textW]);
+      cur().rules.push([lineX, yy + m.answerH / 2 - 1, lineW], [lineX, yy + m.answerH - 1, lineW]);
     } else {
       let rowY = yy;
       for (const p of m.parts) {
@@ -306,7 +308,7 @@ function buildLayout(task, L) {
       }
     }
     yy += m.answerH;
-    const feedbackRect = [textX, yy + 2, textW, m.feedbackH - 2];
+    const feedbackRect = [lineX, yy + 2, lineW, m.feedbackH - 2];
     boxes.push({id: q.id, type: q.type, number, page: pages.length, rect, choiceRects, letters, feedbackRect, prompt: q.prompt || '', answer: q.answer || ''});
     number++;
   }
@@ -345,8 +347,8 @@ function buildLayout(task, L) {
 }
 
 // 저장된 필기를 읽는다. 예전 배치(큰 글자)로 쓴 필기는 문제 칸을 따라 새 배치로 옮긴다.
-const INK_V = 4;
-const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1, mixedCols: 1}), 3: Object.assign({}, STYLE, {mixedCols: 1})};
+const INK_V = 5;
+const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1, mixedCols: 1, fullLine: false}), 3: Object.assign({}, STYLE, {mixedCols: 1, fullLine: false}), 4: Object.assign({}, STYLE, {fullLine: false})};
 async function loadInk(task, layout) {
   const saved = await idbGet('ink:' + task.date);
   const out = layout.pages.map(() => []);
@@ -532,7 +534,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v10';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v11';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -978,10 +980,12 @@ function eraseStrokes(list, p, R) {
 function penStep(st, q, e, k) {
   const last = st.pts[st.pts.length - 1];
   const x = st.sx + (q[0] - st.sx) * 0.55, y = st.sy + (q[1] - st.sy) * 0.55;
-  const dt = Math.max(1, e.timeStamp - st.t), v = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
+  // 속도: 한꺼번에 들어온 점들은 시간이 같게 찍히기도 해서, 간격을 최소 4ms로 보고 앞 값과 섞어 튀지 않게 한다.
+  const dt = Math.max(4, e.timeStamp - st.t), v0 = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
+  const v = st.v = (st.v == null ? v0 : st.v * 0.7 + v0 * 0.3);
   let f = 1 / (1 + v * 3 / k);
-  if (e.pointerType === 'pen' && e.pressure > 0) f = f * 0.45 + Math.min(1, e.pressure * 1.7) * 0.55;
-  f = last[2] * 0.75 + f * 0.25;
+  if (e.pointerType === 'pen' && e.pressure > 0) f = f * 0.3 + Math.min(1, e.pressure * 1.7) * 0.7;
+  f = last[2] * 0.82 + f * 0.18;
   st.sx = x; st.sy = y; st.rx = q[0]; st.ry = q[1]; st.t = e.timeStamp;
   return [r2(x), r2(y), r2(f)];
 }
@@ -990,6 +994,17 @@ function penFinish(st) {
   const pts = st.pts, lastP = pts[pts.length - 1];
   if (Math.hypot(st.rx - lastP[0], st.ry - lastP[1]) > 0.25) pts.push([r2(st.rx), r2(st.ry), lastP[2]]);
   const n = pts.length;
+  // 손을 뗀 뒤 한 번 더 다듬는다: 위치는 이웃 점과 살짝 평균 내고, 굵기는 다섯 점 평균으로 고르게.
+  if (n > 4) {
+    const src = pts.map(p => p.slice());
+    for (let i = 1; i < n - 1; i++) {
+      pts[i][0] = r2((src[i - 1][0] + 2 * src[i][0] + src[i + 1][0]) / 4);
+      pts[i][1] = r2((src[i - 1][1] + 2 * src[i][1] + src[i + 1][1]) / 4);
+      let sum = 0, cnt = 0;
+      for (let j = Math.max(0, i - 2); j <= Math.min(n - 1, i + 2); j++) { sum += src[j][2]; cnt++; }
+      pts[i][2] = r2(sum / cnt);
+    }
+  }
   if (n > 3) [0.2, 0.4, 0.65, 0.85].forEach((m, i) => { const p = pts[n - 1 - i]; if (n - 1 - i > 0) p[2] = r2(p[2] * m); });
   return pts;
 }
