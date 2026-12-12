@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v24';   // 내부 버전(화면에는 보이지 않는다)
+const APP_VERSION = 'v25';   // 내부 버전(화면에는 보이지 않는다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -797,7 +797,7 @@ function homeView() {
     ] : h('div', {class: 'sub'}, '아직 돌려받은 결과가 없어요. 결과 파일(result_날짜.json, result_날짜.pdf)을 가져오면 여기에 요약이 나와요.')));
 
   root.append(h('details', {class: 'more'},
-    h('summary', null, '설정'),
+    h('summary', null, '⚙︎ 설정'),
     h('div', {class: 'sub'}, '과제는 매일 아침 자동으로 들어옵니다. 파일로 직접 넣어야 할 때만 쓰세요 (task_날짜.json, result_날짜.json / .pdf).'),
     h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 직접 가져오기')),
     window.backupSettings ? backupSettings() : null));
