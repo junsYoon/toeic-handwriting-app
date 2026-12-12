@@ -363,12 +363,12 @@ function drawPaper(ctx, layout, index) {
   ctx.textAlign = 'left';
 }
 
-function drawStroke(ctx, stroke) {
+function drawStroke(ctx, stroke, width) {
   const p = stroke.pts;
   if (!p.length) return;
   ctx.strokeStyle = INK; ctx.fillStyle = INK;
-  ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = 1.5;
-  if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], 0.9, 0, Math.PI * 2); ctx.fill(); return; }
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = width || 1.5;
+  if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], (width || 1.5) * 0.6, 0, Math.PI * 2); ctx.fill(); return; }
   ctx.beginPath();
   ctx.moveTo(p[0][0], p[0][1]);
   for (let i = 1; i < p.length - 1; i++) {
@@ -491,6 +491,73 @@ function boxHasInk(box, strokes) {
   return (strokes[box.page - 1] || []).some(s => s.pts.some(p => p[0] >= x0 && p[0] <= x1 && p[1] >= y0 && p[1] <= y1));
 }
 const round1 = arr => arr.map(v => Math.round(v * 10) / 10);
+
+// ───────────────────────── 손글씨 읽기 (기기 안에서만, Tesseract.js) ─────────────────────────
+// docs/ocr/ 에 들어 있는 파일만 쓰고, 손글씨를 외부로 보내지 않는다. 제출할 때 처음 불러온다.
+let ocrPromise = null;
+function loadScript(src) {
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = src; s.onload = resolve; s.onerror = () => reject(new Error('load ' + src));
+    document.head.append(s);
+  });
+}
+function getOCR() {
+  if (!ocrPromise) {
+    ocrPromise = (async () => {
+      if (!window.Tesseract) await loadScript('ocr/tesseract.min.js');
+      const base = new URL('ocr/', location.href).href;
+      const worker = await window.Tesseract.createWorker('eng', 1, {
+        workerPath: base + 'worker.min.js', corePath: base, langPath: base, gzip: true, workerBlobURL: false
+      });
+      await worker.setParameters({
+        tessedit_char_whitelist: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,'?!-:",
+        preserve_interword_spaces: '0'
+      });
+      return worker;
+    })();
+    ocrPromise.catch(() => { ocrPromise = null; });
+  }
+  return ocrPromise;
+}
+const withTimeout = (promise, ms) => Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms))]);
+
+// 답 칸의 손글씨만 흰 바탕에 크게 그린 그림
+function boxImage(box, strokes) {
+  const r = box.rect, x0 = r[0] - 4, y0 = r[1] - 8, w = r[2] + 8, hh = r[3] + 18;
+  const scale = 4, padding = 24;
+  const c = document.createElement('canvas');
+  c.width = Math.round(w * scale + padding * 2); c.height = Math.round(hh * scale + padding * 2);
+  const ctx = c.getContext('2d');
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+  ctx.translate(padding, padding); ctx.scale(scale, scale); ctx.translate(-x0, -y0);
+  ctx.beginPath(); ctx.rect(x0, y0, w, hh); ctx.clip();
+  for (const s of (strokes[box.page - 1] || [])) {
+    if (!s.pts.some(p => p[0] >= x0 && p[0] <= x0 + w && p[1] >= y0 && p[1] <= y0 + hh)) continue;
+    drawStroke(ctx, s, 2.2);
+  }
+  return c;
+}
+
+// 단어·영작 칸을 읽는다. 실패하면 빈 결과를 돌려준다(제출은 계속된다).
+async function readHandwriting(layout, strokes, onProgress) {
+  const targets = layout.boxes.filter(b => b.type !== 'grammar_choice' && boxHasInk(b, strokes));
+  const out = {};
+  if (!targets.length) return {texts: out, ok: true};
+  let worker;
+  try { worker = await withTimeout(getOCR(), 90000); } catch (e) { return {texts: out, ok: false}; }
+  let done = 0;
+  for (const b of targets) {
+    try {
+      await worker.setParameters({tessedit_pageseg_mode: b.type === 'sentence' ? '6' : '7'});
+      const res = await withTimeout(worker.recognize(boxImage(b, strokes)), 30000);
+      out[b.id] = String(res.data.text || '').replace(/\s+/g, ' ').trim();
+    } catch (e) { out[b.id] = ''; }
+    done++;
+    if (onProgress) onProgress(done, targets.length);
+  }
+  return {texts: out, ok: true};
+}
 
 // ───────────────────────── 화면: 공통 ─────────────────────────
 let view = {name: 'home'};
@@ -779,12 +846,15 @@ async function submitExam() {
   const {task, layout, strokes} = exam;
   clearTimeout(exam.saveTimer);
   await idbSet('ink:' + task.date, strokes);
-  toast('제출 파일을 만드는 중…');
+  const status = h('div', {class: 'toast'}, '손글씨를 읽는 중…');
+  document.querySelectorAll('.toast').forEach(t => t.remove());
+  document.body.append(status);
   await new Promise(r => setTimeout(r, 30));
 
+  const read = await readHandwriting(layout, strokes, (d, n) => { status.textContent = '손글씨를 읽는 중… ' + d + '/' + n; });
   const answers = layout.boxes.map(b => {
     const a = {id: b.id, number: b.number, type: b.type,
-      recognized: b.type === 'grammar_choice' ? circledChoice(b, strokes) : '',
+      recognized: b.type === 'grammar_choice' ? circledChoice(b, strokes) : (read.texts[b.id] || ''),
       written: b.type === 'grammar_choice' ? undefined : boxHasInk(b, strokes),
       box: round1(b.rect), page: b.page};
     if (b.type === 'grammar_choice') a.choices = b.choiceRects.map(round1);
@@ -793,16 +863,18 @@ async function submitExam() {
   });
   const submit = {date: task.date, day: dayNumber(task.date), page_size: [PAPER.w, PAPER.h], page_count: layout.pages.length,
     coord: 'box = [x, y, w, h] in pt, origin at top-left of each page, page starts at 1',
-    note: 'web version: handwriting is not machine-read; recognized is filled only for grammar_choice (circled letter). Grade from the PDF.',
+    note: 'web version: recognized is an on-device OCR guess of the handwriting (often wrong) or, when edited is true, text the student corrected by hand. Grade from the handwriting in the PDF.',
+    ocr: read.ok ? 'on-device' : 'failed',
     answers};
+  status.textContent = '제출 파일을 만드는 중…';
+  await new Promise(r => setTimeout(r, 30));
   const pdf = buildPDF(layout.pages.map((_, i) => renderPageCanvas(layout, i, strokes, 1190)));
-  const json = new Blob([JSON.stringify(submit, null, 2)], {type: 'application/json'});
+  status.remove();
 
   store.submits[task.date] = submit; LS.set('submits', store.submits);
   const st = stateOf(task.date); st.submitted = true; store.states[task.date] = st; LS.set('states', store.states);
   await idbSet('submitpdf:' + task.date, pdf);
-  document.querySelectorAll('.toast').forEach(t => t.remove());
-  showSubmitDone(task, pdf, json, answers);
+  showSubmitDone(task, pdf, submit, read.ok);
 }
 
 function downloadBlob(blob, name) {
@@ -818,9 +890,27 @@ async function shareFiles(files, title) {
   return false;
 }
 
-function showSubmitDone(task, pdf, json, answers) {
+function showSubmitDone(task, pdf, submit, ocrOk) {
+  const answers = submit.answers;
   const pdfName = 'submit_' + task.date + '.pdf', jsonName = 'submit_' + task.date + '.json';
   const blank = answers.filter(a => a.type === 'grammar_choice' ? !a.recognized : !a.written).length;
+  const jsonBlob = () => new Blob([JSON.stringify(submit, null, 2)], {type: 'application/json'});
+  const saveSubmit = () => { store.submits[task.date] = submit; LS.set('submits', store.submits); };
+
+  const rows = answers.slice().sort((x, y) => x.number - y.number).map(a => {
+    const row = h('div', {class: 'ans'}, h('span', {class: 'n'}, a.number + '.'));
+    if (a.type === 'grammar_choice') {
+      row.append(h('span', {class: 'v'}, a.recognized || '(표시 없음)'));
+    } else if (!a.written) {
+      row.append(h('span', {class: 'v', style: 'color:var(--sub)'}, '(빈 칸)'));
+    } else {
+      row.append(h('input', {type: 'text', value: a.recognized, placeholder: '못 읽었어요 — 직접 적어도 됩니다',
+        autocapitalize: 'off', autocorrect: 'off', autocomplete: 'off', spellcheck: 'false',
+        onchange: e => { a.recognized = e.target.value.trim(); a.edited = true; saveSubmit(); }}));
+    }
+    return row;
+  });
+
   const panel = h('div', {class: 'panel'}, h('div', {class: 'wrap'},
     h('h1', null, '제출 준비 완료'),
     h('div', {class: 'card'},
@@ -830,13 +920,19 @@ function showSubmitDone(task, pdf, json, answers) {
       blank > 0 && h('div', {class: 'sub', style: 'margin-top:8px;color:var(--red)'}, '아직 비어 있는 답 칸이 ' + blank + '개 있어요.'),
       h('div', {class: 'btns'},
         h('button', {class: 'btn primary', onclick: async () => {
-          const files = [new File([pdf], pdfName, {type: 'application/pdf'}), new File([json], jsonName, {type: 'application/json'})];
+          const files = [new File([pdf], pdfName, {type: 'application/pdf'}), new File([jsonBlob()], jsonName, {type: 'application/json'})];
           if (await shareFiles(files, titleFor(task.date))) return;
           if (await shareFiles([files[0]], titleFor(task.date))) { toast('PDF만 공유했어요. JSON은 "JSON 저장"으로 따로 보내 주세요.'); return; }
           toast('이 브라우저에서는 공유 창을 열 수 없어요. 아래 저장 버튼을 써 주세요.');
         }}, '메일·공유로 보내기'),
         h('button', {class: 'btn', onclick: () => downloadBlob(pdf, pdfName)}, 'PDF 저장'),
-        h('button', {class: 'btn', onclick: () => downloadBlob(json, jsonName)}, 'JSON 저장'))),
+        h('button', {class: 'btn', onclick: () => downloadBlob(jsonBlob(), jsonName)}, 'JSON 저장'))),
+    h('div', {class: 'card'},
+      h('div', {class: 'label'}, '앱이 읽은 내 답'),
+      h('div', {class: 'sub', style: 'margin-bottom:10px'}, ocrOk
+        ? '손글씨를 이 기기 안에서 읽은 결과예요. 틀리게 읽힌 칸은 눌러서 고칠 수 있어요(펜슬로 칸에 써도 글자로 바뀝니다). 채점은 PDF의 손글씨를 기준으로 하니 그대로 보내도 괜찮아요.'
+        : '손글씨 읽기를 불러오지 못했어요. 필요하면 칸을 눌러 직접 적어 주세요. 채점은 PDF의 손글씨를 기준으로 하니 그대로 보내도 괜찮아요.'),
+      rows),
     h('div', {class: 'btns'},
       h('button', {class: 'btn', onclick: () => { panel.remove(); bar.hidden = false; sheet.hidden = false; }}, '시험지로 돌아가기'),
       h('button', {class: 'btn primary', onclick: closeExam}, '완료'))));
@@ -901,7 +997,7 @@ function recordCard(date) {
       const box = layout && layout.boxes.find(b => b.id === w.id);
       card.append(h('div', {class: 'wrong'},
         h('b', null, box ? box.number + '. ' + box.prompt : w.id),
-        box && h('div', {class: 'sub'}, (box.type === 'grammar_choice' ? '내 답: ' + (rec[w.id] || '(빈 칸)') + '    ' : '') + '정답: ' + box.answer),
+        box && h('div', {class: 'sub'}, '내 답(앱이 읽음): ' + (rec[w.id] || '(없음)') + '    정답: ' + box.answer),
         w.feedback && h('div', {class: 'fb'}, w.feedback)));
     }
   }

@@ -97,3 +97,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
 .panel { flex: 1; overflow-y: auto; background: var(--bg); }
 .toast { position: fixed; left: 50%; bottom: 100px; transform: translateX(-50%); background: #2b2b2b; color: #fff; padding: 12px 20px;
   border-radius: 12px; font-size: 15px; z-index: 50; max-width: 86%; white-space: pre-line; text-align: center; }
+.ans { display: flex; align-items: center; gap: 12px; padding: 5px 0; font-size: 17px; }
+.ans .n { width: 34px; text-align: right; color: var(--sub); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ans input { flex: 1; font: inherit; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--line); padding: 6px 2px; border-radius: 0; }
+.ans input:focus { outline: none; border-bottom-color: var(--accent); }
