@@ -781,12 +781,32 @@ function attachInk(canvas, pageIndex) {
   canvas.addEventListener('touchstart', guard, {passive: false});
   canvas.addEventListener('touchmove', guard, {passive: false});
 
+  // 부분 지우개: 지우개가 닿은 부분만 지우고, 획의 나머지는 남긴다.
+  const ERASE_R = 5;
   function eraseAt(p) {
-    const list = exam.strokes[pageIndex], removed = [];
+    const list = exam.strokes[pageIndex];
+    let changed = false;
     for (let i = list.length - 1; i >= 0; i--) {
-      if (list[i].pts.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < 7)) removed.push({index: i, stroke: list.splice(i, 1)[0]});
+      const pts = list[i].pts;
+      // 점 사이를 촘촘히 채운 뒤, 지우개 원 밖에 있는 구간만 남긴다.
+      const dense = [pts[0]];
+      for (let k = 1; k < pts.length; k++) {
+        const a = pts[k - 1], b = pts[k], d = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        const steps = Math.max(1, Math.ceil(d / 1.2));
+        for (let t = 1; t <= steps; t++) dense.push([a[0] + (b[0] - a[0]) * t / steps, a[1] + (b[1] - a[1]) * t / steps]);
+      }
+      if (!dense.some(q => Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R)) continue;
+      const pieces = [];
+      let run = [];
+      for (const q of dense) {
+        if (Math.hypot(q[0] - p[0], q[1] - p[1]) < ERASE_R) { if (run.length > 1) pieces.push({pts: run}); run = []; }
+        else run.push([Math.round(q[0] * 10) / 10, Math.round(q[1] * 10) / 10]);
+      }
+      if (run.length > 1) pieces.push({pts: run});
+      list.splice(i, 1, ...pieces);
+      changed = true;
     }
-    if (removed.length) { exam.history.push({type: 'del', page: pageIndex, removed}); redrawInk(pageIndex); scheduleSave(); }
+    if (changed) { active.changed = true; redrawInk(pageIndex); scheduleSave(); }
   }
 
   canvas.addEventListener('pointerdown', e => {
@@ -794,7 +814,7 @@ function attachInk(canvas, pageIndex) {
     e.preventDefault();
     try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
     const p = pos(e);
-    if (exam.eraser) { active = {id: e.pointerId, erase: true}; eraseAt(p); return; }
+    if (exam.eraser) { active = {id: e.pointerId, erase: true, before: exam.strokes[pageIndex].slice()}; eraseAt(p); return; }
     active = {id: e.pointerId, stroke: {pts: [p]}};
   });
   canvas.addEventListener('pointermove', e => {
@@ -815,7 +835,7 @@ function attachInk(canvas, pageIndex) {
   const finish = e => {
     if (!active || e.pointerId !== active.id) return;
     const a = active; active = null;
-    if (a.erase) return;
+    if (a.erase) { if (a.changed) exam.history.push({type: 'snap', page: pageIndex, before: a.before}); return; }
     exam.strokes[pageIndex].push(a.stroke);
     exam.history.push({type: 'add', page: pageIndex, stroke: a.stroke});
     redrawInk(pageIndex);
@@ -830,7 +850,7 @@ function undo() {
   if (!op) return;
   const list = exam.strokes[op.page];
   if (op.type === 'add') { const i = list.indexOf(op.stroke); if (i >= 0) list.splice(i, 1); }
-  else op.removed.slice().reverse().forEach(r => list.splice(Math.min(r.index, list.length), 0, r.stroke));
+  else if (op.type === 'snap') list.splice(0, list.length, ...op.before);
   redrawInk(op.page);
   scheduleSave();
 }
