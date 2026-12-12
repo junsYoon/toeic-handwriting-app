@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""과제 파일 검사 + docs/tasks/index.json 갱신.  사용: python3 tools/check_task.py"""
+import json, re, sys, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent / "docs" / "tasks"
+dates, bad = [], 0
+for f in sorted(root.glob("task_*.json")):
+    t = json.loads(f.read_text(encoding="utf-8"))
+    errs = []
+    if f.name != "task_%s.json" % t.get("date"): errs.append("파일 이름과 date가 다름")
+    if not isinstance(t.get("day"), int): errs.append("day 없음")
+    s, test = t.get("study", {}), t.get("test", [])
+    for k, n in (("words_basic", 30), ("words_noraengi", 20), ("sentences", 8), ("grammar", 4)):
+        if len(s.get(k, [])) != n: errs.append("%s %d개 (기대 %d)" % (k, len(s.get(k, [])), n))
+    if len(test) != 30: errs.append("문항 %d개" % len(test))
+    if len({q.get("id") for q in test}) != len(test): errs.append("id 중복")
+    for q in test:
+        if q.get("type") not in ("word_write", "grammar_choice", "sentence") or not q.get("prompt") or not q.get("answer"):
+            errs.append("문항 형식: %s" % q.get("id"))
+        if q.get("type") == "grammar_choice":
+            c = q.get("choices", [])
+            if len(c) != 4 or [x[:2] for x in c] != ["A ", "B ", "C ", "D "] or q["answer"] not in "ABCD" or "____" not in q["prompt"]:
+                errs.append("보기 형식: %s" % q.get("id"))
+    if errs: bad += 1; print(f.name, "→", "; ".join(errs))
+    else: dates.append(t["date"])
+(root / "index.json").write_text(json.dumps({"dates": dates}) + "\n")
+print("OK" if not bad else "오류 %d개" % bad, "·", len(dates), "일치 과제")
+sys.exit(1 if bad else 0)

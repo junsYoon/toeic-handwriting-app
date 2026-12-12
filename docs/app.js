@@ -634,6 +634,45 @@ function render() {
   }
 }
 
+// ───────────────────────── 과제 자동 받기 ─────────────────────────
+// 같은 주소의 tasks/ 에 날짜별 과제가 올라온다. 앱을 열 때(그리고 다시 화면에 돌아올 때) 없는 날짜 것을 받아 둔다.
+// results/ 에 채점 결과가 올라와 있으면 그것도 받는다. 실패해도(오프라인 등) 조용히 넘어간다.
+let syncing = false;
+async function getJSON(path) {
+  const res = await fetch(path, {cache: 'no-store'});
+  if (!res.ok) throw new Error(String(res.status));
+  return res.json();
+}
+async function syncTasks() {
+  if (syncing || !/^https?:$/.test(location.protocol)) return;
+  syncing = true;
+  let changed = false;
+  try {
+    const t = today();
+    let dates = [t];
+    try { dates = ((await getJSON('tasks/index.json')).dates || []).filter(d => d <= t).slice(-14).concat(t); } catch (e) {}
+    for (const d of new Set(dates)) {
+      if (!parseDate(d)) continue;
+      const st = store.states[d] || {};
+      const started = st.submitted || (st.studied && Object.keys(st.studied).length);
+      if (store.tasks[d] && (started || d !== t)) continue;
+      try {
+        const task = await getJSON('tasks/task_' + d + '.json');
+        if (task && task.date === d && Array.isArray(task.test) && JSON.stringify(task) !== JSON.stringify(store.tasks[d])) { store.tasks[d] = task; changed = true; }
+      } catch (e) {}
+    }
+    for (const d of Object.keys(store.states)) {
+      if (!store.states[d].submitted || store.results[d]) continue;
+      try {
+        const r = await getJSON('results/result_' + d + '.json');
+        if (r && typeof r.score === 'number') { r.total = r.total || 0; r.wrong = r.wrong || []; store.results[d] = r; LS.set('results', store.results); changed = true; }
+      } catch (e) {}
+    }
+    if (changed) { LS.set('tasks', store.tasks); if (!exam && view.name === 'home') render(); }
+  } finally { syncing = false; }
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden) syncTasks(); });
+
 const ratio = s => h('div', {class: 'ratio'}, h('span', null, TYPE_LABEL[s.type]),
   h('div', {class: 'bar'}, h('i', {style: 'width:' + (s.total ? 100 * s.correct / s.total : 0) + '%'})),
   h('span', null, s.correct + '/' + s.total));
@@ -647,7 +686,7 @@ function homeView() {
     root.append(h('div', {class: 'card'},
       h('div', {class: 'label'}, '오늘의 과제'),
       h('div', {class: 'title'}, titleFor(task.date)),
-      task.date !== today() && h('div', {class: 'sub'}, '오늘(' + dotted(today()) + ') 날짜의 과제 파일이 아직 없어서, 가장 가까운 과제를 보여주고 있어요.'),
+      task.date !== today() && h('div', {class: 'sub'}, '오늘(' + dotted(today()) + ') 과제가 아직 올라오지 않아서, 가장 최근 과제를 보여주고 있어요.'),
       secs.map(s => h('div', {class: 'row'},
         h('span', {class: 'dot' + (isStudied(task.date, s.key) ? ' on' : '')}),
         h('span', {class: 'grow'}, s.title),
@@ -660,7 +699,7 @@ function homeView() {
         h('button', {class: 'btn primary', disabled: !complete, onclick: () => openExam(task)}, submitted ? '시험지 다시 열기' : '시험 보기')),
       !complete && h('div', {class: 'sub', style: 'margin-top:12px'}, '네 섹션을 모두 "다 봤어요"로 체크하면 시험 보기가 열려요.')));
   } else {
-    root.append(h('div', {class: 'card'}, h('div', {class: 'label'}, '오늘의 과제'), h('div', {class: 'sub'}, '아직 과제가 없어요. 아래 "파일 가져오기"로 task_YYYY-MM-DD.json을 가져오세요.')));
+    root.append(h('div', {class: 'card'}, h('div', {class: 'label'}, '오늘의 과제'), h('div', {class: 'sub'}, '아직 과제가 없어요. 인터넷에 연결된 상태로 앱을 다시 열면 오늘 과제가 자동으로 들어와요.')));
   }
 
   const r = latestResult();
@@ -673,11 +712,10 @@ function homeView() {
       h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => go('record', {date: r.date})}, '자세히 보기'))
     ] : h('div', {class: 'sub'}, '아직 돌려받은 결과가 없어요. 결과 파일(result_날짜.json, result_날짜.pdf)을 가져오면 여기에 요약이 나와요.')));
 
-  root.append(h('div', {class: 'card'},
-    h('div', {class: 'label'}, '파일 가져오기'),
-    h('div', {class: 'sub', style: 'color:var(--ink);font-size:16px'}, '파일 앱(iCloud Drive, 구글 드라이브)에서 과제와 결과 파일을 고르세요. 여러 개를 한 번에 골라도 됩니다.'),
-    h('div', {class: 'mono', style: 'margin-top:8px'}, '과제  task_YYYY-MM-DD.json', h('br'), '결과  result_YYYY-MM-DD.json / result_YYYY-MM-DD.pdf'),
-    h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 가져오기'))));
+  root.append(h('details', {class: 'more'},
+    h('summary', null, '설정'),
+    h('div', {class: 'sub'}, '과제는 매일 아침 자동으로 들어옵니다. 파일로 직접 넣어야 할 때만 쓰세요 (task_날짜.json, result_날짜.json / .pdf).'),
+    h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 직접 가져오기'))));
   return root;
 }
 
@@ -1183,6 +1221,7 @@ async function showPaper(date, withFeedback) {
 
 // ───────────────────────── 시작 ─────────────────────────
 render();
+syncTasks();
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
