@@ -432,27 +432,56 @@ function drawPaper(ctx, layout, index) {
   ctx.textAlign = 'left';
 }
 
-// 획 그리기: 점 사이를 곡선으로 잇고, 필압(p[2], 0~1)에 따라 굵기를 바꾼다.
-const PEN_W = 1.3;
-const widthAt = (p, base) => base * (0.55 + 0.9 * (p[2] == null ? 0.5 : p[2]));
+// 획 그리기(잉크펜 느낌): 선을 굵기가 있는 "띠"로 채워 그린다. 점 사이는 곡선으로 잇고,
+// 굵기(p[2], 0~1: 느리게·세게 쓰면 굵게)는 띠를 따라 부드럽게 변한다. 선 굵기를 토막마다 바꾸는 방식보다 매끈하다.
+const PEN_W = 1.45;
+const widthAt = (p, base) => base * (0.38 + 1.15 * (p[2] == null ? 0.5 : p[2]));
 const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
-// i번째 점을 지나는 곡선 한 토막(앞 점과의 중간 → 뒤 점과의 중간)
-function strokeSegment(ctx, p, i, base) {
-  const a = i === 1 ? p[0] : mid(p[i - 1], p[i]);
-  ctx.lineWidth = widthAt(p[i], base);
+// a → (c를 지나는 곡선) → b 를 굵기 wA → wB 로 채운다. c가 없으면 직선.
+function ribbon(ctx, a, c, b, wA, wB) {
+  const len = Math.hypot(b[0] - a[0], b[1] - a[1]) + (c ? Math.hypot(c[0] - (a[0] + b[0]) / 2, c[1] - (a[1] + b[1]) / 2) : 0);
+  const n = Math.max(2, Math.min(14, Math.ceil(len / Math.max(0.35, Math.min(wA, wB) * 0.4))));
+  const L = [], R = [];
+  let nx = 0, ny = 0;
+  for (let k = 0; k <= n; k++) {
+    const t = k / n, u = 1 - t;
+    let x, y, dx, dy;
+    if (c) {
+      x = u * u * a[0] + 2 * u * t * c[0] + t * t * b[0]; y = u * u * a[1] + 2 * u * t * c[1] + t * t * b[1];
+      dx = 2 * u * (c[0] - a[0]) + 2 * t * (b[0] - c[0]); dy = 2 * u * (c[1] - a[1]) + 2 * t * (b[1] - c[1]);
+    } else { x = a[0] + (b[0] - a[0]) * t; y = a[1] + (b[1] - a[1]) * t; dx = b[0] - a[0]; dy = b[1] - a[1]; }
+    const d = Math.hypot(dx, dy);
+    if (d > 1e-6) { nx = -dy / d; ny = dx / d; }
+    const hw = (wA + (wB - wA) * t) / 2;
+    L.push([x + nx * hw, y + ny * hw]); R.push([x - nx * hw, y - ny * hw]);
+  }
   ctx.beginPath();
-  ctx.moveTo(a[0], a[1]);
-  if (i < p.length - 1) { const b = mid(p[i], p[i + 1]); ctx.quadraticCurveTo(p[i][0], p[i][1], b[0], b[1]); }
-  else ctx.lineTo(p[i][0], p[i][1]);
+  ctx.moveTo(L[0][0], L[0][1]);
+  for (let k = 1; k <= n; k++) ctx.lineTo(L[k][0], L[k][1]);
+  for (let k = n; k >= 0; k--) ctx.lineTo(R[k][0], R[k][1]);
+  ctx.closePath();
+  // 이음매와 끝은 둥글게 덮는다
+  ctx.moveTo(a[0] + wA / 2, a[1]); ctx.arc(a[0], a[1], wA / 2, 0, Math.PI * 2);
+  ctx.moveTo(b[0] + wB / 2, b[1]); ctx.arc(b[0], b[1], wB / 2, 0, Math.PI * 2);
+  ctx.fill();
+  // 토막끼리 맞닿는 곳에 가는 틈(계단)이 보이지 않게 가장자리를 한 픽셀쯤 덧칠한다.
+  ctx.strokeStyle = ctx.fillStyle; ctx.lineJoin = 'round';
+  ctx.lineWidth = 1.2 / (ctx.getTransform().a || 1);
   ctx.stroke();
+}
+// i번째 점을 지나는 토막(앞 점과의 중간 → 뒤 점과의 중간). i = 0 은 첫 반 토막, i = n-1 은 마지막 반 토막.
+function strokeSegment(ctx, p, i, base) {
+  const n = p.length, w = k => widthAt(p[k], base);
+  if (i === 0) ribbon(ctx, p[0], null, mid(p[0], p[1]), w(0), (w(0) + w(1)) / 2);
+  else if (i === n - 1) ribbon(ctx, mid(p[n - 2], p[n - 1]), null, p[n - 1], (w(n - 2) + w(n - 1)) / 2, w(n - 1));
+  else ribbon(ctx, mid(p[i - 1], p[i]), p[i], mid(p[i], p[i + 1]), (w(i - 1) + w(i)) / 2, (w(i) + w(i + 1)) / 2);
 }
 function drawStroke(ctx, stroke, width) {
   const p = stroke.pts, base = width || PEN_W;
   if (!p.length) return;
-  ctx.strokeStyle = ctx.fillStyle = stroke.c || INK;
-  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.fillStyle = stroke.c || INK;
   if (p.length === 1) { ctx.beginPath(); ctx.arc(p[0][0], p[0][1], widthAt(p[0], base) * 0.55, 0, Math.PI * 2); ctx.fill(); return; }
-  for (let i = 1; i < p.length; i++) strokeSegment(ctx, p, i, base);
+  for (let i = 0; i < p.length; i++) strokeSegment(ctx, p, i, base);
 }
 
 function drawFeedback(ctx, layout, index, result, recognized) {
@@ -503,6 +532,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
+const APP_VERSION = 'v10';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -743,7 +773,7 @@ function homeView() {
     ] : h('div', {class: 'sub'}, '아직 돌려받은 결과가 없어요. 결과 파일(result_날짜.json, result_날짜.pdf)을 가져오면 여기에 요약이 나와요.')));
 
   root.append(h('details', {class: 'more'},
-    h('summary', null, '설정'),
+    h('summary', null, '설정 · ' + APP_VERSION),
     h('div', {class: 'sub'}, '과제는 매일 아침 자동으로 들어옵니다. 파일로 직접 넣어야 할 때만 쓰세요 (task_날짜.json, result_날짜.json / .pdf).'),
     h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => $file.click()}, '파일 직접 가져오기'))));
   return root;
@@ -853,7 +883,7 @@ async function openExam(task) {
     h('div', {class: 'submitrow'}, h('button', {onclick: submitExam}, '제출')));
   const bar = h('div', {class: 'xbar'},
     h('button', {class: 'plain', onclick: closeExam}, '✕ 닫기'),
-    h('span', {class: 't'}, titleFor(task.date)),
+    h('span', {class: 't'}, titleFor(task.date) + ' · ' + APP_VERSION),
     h('span', {class: 'sp'}),
     h('label', null, h('input', {type: 'checkbox', onchange: e => { exam.finger = e.target.checked; sheet.classList.toggle('finger', exam.finger); }}), ' 손가락으로 쓰기'),
     penBtn, eraserBtn,
@@ -881,13 +911,16 @@ async function openExam(task) {
   sizeCanvases();
 }
 
+// 두 손가락으로 확대했을 때도 선이 또렷하게, 확대 배율만큼 캔버스 해상도를 올린다.
+const zoomScale = () => Math.max(1, Math.min(2.5, (window.visualViewport && window.visualViewport.scale) || 1));
+if (window.visualViewport) window.visualViewport.addEventListener('resize', () => { clearTimeout(sizeCanvases.t); sizeCanvases.t = setTimeout(sizeCanvases, 250); });
 function sizeCanvases() {
   if (!exam) return;
   exam.canvases.forEach((c, i) => {
     const w = c.clientWidth;
     if (!w) return;
     // 기기 픽셀에 1:1로 맞춘다(레티나에서 흐려지지 않게). 멀리 있는 쪽은 비워 둔다.
-    const px = exam.near.has(i) ? Math.min(3200, Math.round(w * Math.min(3, window.devicePixelRatio || 1))) : 2;
+    const px = exam.near.has(i) ? Math.min(3200, Math.round(w * Math.min(3, window.devicePixelRatio || 1) * zoomScale())) : 2;
     if (c.width === px) return;
     c.width = px; c.height = Math.max(2, Math.round(px * PAPER.h / PAPER.w));
     redrawInk(i);
@@ -960,15 +993,12 @@ function penFinish(st) {
   if (n > 3) [0.2, 0.4, 0.65, 0.85].forEach((m, i) => { const p = pts[n - 1 - i]; if (n - 1 - i > 0) p[2] = r2(p[2] * m); });
   return pts;
 }
-// 쓰는 중에 마지막 토막 하나를 그린다.
+// 쓰는 중에 새로 정해진 토막 하나를 그린다(완성본과 같은 방식이라 손을 떼도 모양이 바뀌지 않는다).
 function drawLive(ctx, pts, base, color) {
-  const n = pts.length, c = pts[n - 2], b = mid(c, pts[n - 1]);
-  ctx.strokeStyle = color || INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  ctx.lineWidth = widthAt(c, base);
-  ctx.beginPath();
-  if (n === 2) { ctx.moveTo(c[0], c[1]); ctx.lineTo(b[0], b[1]); }
-  else { const a = mid(pts[n - 3], c); ctx.moveTo(a[0], a[1]); ctx.quadraticCurveTo(c[0], c[1], b[0], b[1]); }
-  ctx.stroke();
+  ctx.fillStyle = color || INK;
+  const n = pts.length;
+  if (n === 2) strokeSegment(ctx, pts, 0, base);
+  else strokeSegment(ctx, pts.slice(-3), 1, base);
 }
 
 // ───────────────────────── 공부 화면 필기 ─────────────────────────
@@ -980,7 +1010,7 @@ function noteLayer(host, key) {
   ring.hidden = true;
   host.classList.add('notehost');
   host.append(canvas, ring);
-  const R = 9, BASE = 2.1;
+  const R = 15, BASE = 2.3;
   let strokes = [], history = [], active = null, scale = 1, saveT = null;
   const save = () => { clearTimeout(saveT); saveT = setTimeout(() => idbSet(key, {w: host.clientWidth, strokes}), 500); };
   function redraw() {
@@ -1063,7 +1093,7 @@ function noteBar(layer) {
     h('button', {class: 'mini', onclick: () => layer.clear()}, '모두 지우기'));
 }
 
-const ERASE_R = 5;   // 지우개 반지름(시험지 단위)
+const ERASE_R = 9;   // 지우개 반지름(시험지 단위)
 function attachInk(canvas, pageIndex) {
   let active = null; // {id, stroke}
   const raw = e => {
@@ -1120,7 +1150,6 @@ function attachInk(canvas, pageIndex) {
     if (active.erase) { list.forEach(ev => eraseAt(pos(ev))); return; }
     if (!active.stroke) return;
     const pts = active.stroke.pts, ctx = inkCtx(pageIndex);
-    ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (const ev of list) {
       const p = penPoint(ev), last = pts[pts.length - 1];
       if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.25) continue;

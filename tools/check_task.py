@@ -9,9 +9,12 @@ for f in sorted(root.glob("task_*.json")):
     if f.name != "task_%s.json" % t.get("date"): errs.append("파일 이름과 date가 다름")
     if not isinstance(t.get("day"), int): errs.append("day 없음")
     s, test = t.get("study", {}), t.get("test", [])
-    for k, n in (("words_basic", 30), ("words_noraengi", 20), ("sentences", 8), ("grammar", 4)):
+    old = t.get("day") == 1   # Day 1은 예전 규칙(문장 8, 30문항)으로 만든 파일
+    for k, n in (("words_basic", 30), ("words_noraengi", 20), ("sentences", 8 if old else 15), ("grammar", 4)):
         if len(s.get(k, [])) != n: errs.append("%s %d개 (기대 %d)" % (k, len(s.get(k, [])), n))
-    if len(test) != 30: errs.append("문항 %d개" % len(test))
+    if len(test) != (30 if old else 40): errs.append("문항 %d개" % len(test))
+    for w in s.get("words_basic", []) + s.get("words_noraengi", []):
+        if not w.get("ex") or not w.get("ex_ko"): errs.append("예문 없음: %s" % w.get("en")); break
     if len({q.get("id") for q in test}) != len(test): errs.append("id 중복")
     for q in test:
         if q.get("type") not in ("word_write", "grammar_choice", "sentence") or not q.get("prompt") or not q.get("answer"):
