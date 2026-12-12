@@ -552,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v25';   // 내부 버전(화면에는 보이지 않는다)
+const APP_VERSION = 'v26';   // 내부 버전(화면에는 보이지 않는다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -1094,22 +1094,52 @@ function findAudio(word) {
 function prefetchAudio(words) {
   for (const w of words) audioQueue = audioQueue.then(() => findAudio(w)).catch(() => {});
 }
+// iPad Safari는 "누른 그 순간"에 시작한 소리만 허락한다. 그래서 누르자마자 무음으로 소리 통로를 열어 두고(unlock),
+// 주소를 찾은 뒤에 같은 통로로 재생한다.
+const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
+let ttsVoices = [], ttsLast = null, ttsOpen = false, speakSeq = 0;
+function loadVoices() { try { ttsVoices = speechSynthesis.getVoices() || []; } catch (e) {} }
+if ('speechSynthesis' in window) {
+  loadVoices();
+  if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', loadVoices);
+}
 function ttsSpeak(word) {
   if (!('speechSynthesis' in window)) { toast('이 기기에서는 발음을 들을 수 없어요.'); return; }
-  speechSynthesis.cancel();
+  if (!ttsVoices.length) loadVoices();
+  if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(word);
+  const v = ttsVoices.find(x => x.lang === 'en-US' && x.localService) || ttsVoices.find(x => /^en[-_]US/i.test(x.lang)) || ttsVoices.find(x => /^en/i.test(x.lang));
+  if (v) u.voice = v;
   u.lang = 'en-US'; u.rate = 0.9;
+  ttsLast = u;                                     // 참조를 잡아 둔다(읽는 도중 사라지는 Safari 버그)
   speechSynthesis.speak(u);
+  ttsOpen = true;
 }
 function speakWord(word) {
-  const k = word.trim().toLowerCase(), m = audioCache();
-  if (!audioEl) audioEl = new Audio();
-  const play = url => { audioEl.src = url; return audioEl.play(); };
-  if (k in m) { if (m[k]) play(m[k]).catch(() => ttsSpeak(word)); else ttsSpeak(word); return; }
-  findAudio(word).then(url => url ? play(url) : Promise.reject()).catch(() => ttsSpeak(word));
+  const k = word.trim().toLowerCase(), m = audioCache(), seq = ++speakSeq;
+  if (!audioEl) { audioEl = new Audio(); audioEl.preload = 'auto'; }
+  const fallback = () => { if (seq === speakSeq) ttsSpeak(word); };
+  const play = url => {
+    audioEl.onerror = fallback;                    // 녹음 파일이 깨졌거나 없을 때
+    audioEl.src = url;
+    const pr = audioEl.play();
+    if (pr && pr.catch) pr.catch(fallback);
+  };
+  if (m[k]) { play(m[k]); return; }                // 주소를 이미 안다 → 누른 순간 바로 재생
+  if (k in m) { ttsSpeak(word); return; }          // 녹음이 없는 단어 → 누른 순간 바로 기기 음성
+  // 아직 주소를 모른다: 지금(누른 순간) 소리 통로를 열어 두고, 찾은 뒤 재생한다.
+  audioEl.onerror = null;
+  audioEl.src = SILENT_WAV;
+  const pr = audioEl.play(); if (pr && pr.catch) pr.catch(() => {});
+  if (!ttsOpen && 'speechSynthesis' in window) {
+    const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'en-US';
+    try { speechSynthesis.speak(u); ttsOpen = true; } catch (e) {}
+  }
+  const timeout = new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 2500));
+  Promise.race([findAudio(word), timeout]).then(url => { if (seq !== speakSeq) return; if (url) play(url); else ttsSpeak(word); }).catch(fallback);
 }
 function speakBtn(word) {
-  return h('button', {class: 'spk', title: '발음 듣기', 'aria-label': word + ' 발음 듣기', onclick: e => { e.stopPropagation(); speakWord(word); }}, '🔊');
+  return h('button', {class: 'spk', title: '발음 듣기', 'aria-label': word + ' 발음 듣기', onclick: e => { e.stopPropagation(); const b = e.currentTarget; b.classList.add('on'); setTimeout(() => b.classList.remove('on'), 500); speakWord(word); }}, '🔊');
 }
 
 function noteLayer(host, key) {
@@ -1141,13 +1171,14 @@ function noteLayer(host, key) {
   if ('ResizeObserver' in window) new ResizeObserver(redraw).observe(host);
   const raw = e => { const r = host.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   const showRing = e => { const q = raw(e); ring.style.width = ring.style.height = R * 2 + 'px'; ring.style.left = (q[0] - R) + 'px'; ring.style.top = (q[1] - R) + 'px'; ring.hidden = false; };
-  const guard = e => { for (const t of e.changedTouches) if (t.touchType === 'stylus') { e.preventDefault(); return; } };
+  const guard = e => { if (e.target.closest && e.target.closest('.spk')) return; for (const t of e.changedTouches) if (t.touchType === 'stylus') { e.preventDefault(); return; } };
   host.addEventListener('touchstart', guard, {passive: false});
   host.addEventListener('touchmove', guard, {passive: false});
   let penAt = 0;
   host.addEventListener('click', e => { if (Date.now() - penAt < 500) { e.stopPropagation(); e.preventDefault(); } }, true);
   host.addEventListener('pointerdown', e => {
     if (e.pointerType !== 'pen' || active) return;
+    if (e.target.closest && e.target.closest('.spk')) return;   // 발음 버튼은 펜슬로도 눌린다
     e.preventDefault();
     try { host.setPointerCapture(e.pointerId); } catch (err) {}
     const q = raw(e);

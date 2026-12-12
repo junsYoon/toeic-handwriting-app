@@ -869,107 +869,53 @@
   {
    "id": "q2",
    "type": "word_write",
-   "prompt": "받다",
-   "answer": "receive"
-  },
-  {
-   "id": "q3",
-   "type": "word_write",
    "prompt": "방문하다",
    "answer": "visit"
   },
   {
-   "id": "q4",
-   "type": "word_write",
-   "prompt": "끝내다",
-   "answer": "finish"
-  },
-  {
-   "id": "q5",
+   "id": "q3",
    "type": "word_write",
    "prompt": "식당",
    "answer": "restaurant"
   },
   {
-   "id": "q6",
-   "type": "word_write",
-   "prompt": "계산서",
-   "answer": "bill"
-  },
-  {
-   "id": "q7",
+   "id": "q4",
    "type": "word_write",
    "prompt": "건물",
    "answer": "building"
   },
   {
-   "id": "q8",
-   "type": "word_write",
-   "prompt": "주소",
-   "answer": "address"
-  },
-  {
-   "id": "q9",
+   "id": "q5",
    "type": "word_write",
    "prompt": "열쇠",
    "answer": "key"
   },
   {
-   "id": "q10",
-   "type": "word_write",
-   "prompt": "규정",
-   "answer": "regulation"
-  },
-  {
-   "id": "q11",
-   "type": "word_write",
-   "prompt": "준수하다",
-   "answer": "comply"
-  },
-  {
-   "id": "q12",
-   "type": "word_write",
-   "prompt": "승인",
-   "answer": "approval"
-  },
-  {
-   "id": "q13",
-   "type": "word_write",
-   "prompt": "금지하다",
-   "answer": "prohibit"
-  },
-  {
-   "id": "q14",
-   "type": "word_write",
-   "prompt": "절차",
-   "answer": "procedure"
-  },
-  {
-   "id": "q15",
-   "type": "word_write",
-   "prompt": "팔다",
-   "answer": "sell"
-  },
-  {
-   "id": "q16",
+   "id": "q6",
    "type": "word_write",
    "prompt": "좌석",
    "answer": "seat"
   },
   {
-   "id": "q17",
+   "id": "q7",
    "type": "word_write",
-   "prompt": "정책",
-   "answer": "policy"
+   "prompt": "규정",
+   "answer": "regulation"
   },
   {
-   "id": "q18",
+   "id": "q8",
    "type": "word_write",
-   "prompt": "점검하다",
-   "answer": "inspect"
+   "prompt": "승인",
+   "answer": "approval"
   },
   {
-   "id": "q19",
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "절차",
+   "answer": "procedure"
+  },
+  {
+   "id": "q10",
    "type": "grammar_choice",
    "prompt": "We ____ the bank last Monday.",
    "choices": [
@@ -981,31 +927,7 @@
    "answer": "C"
   },
   {
-   "id": "q20",
-   "type": "sentence",
-   "prompt": "나는 어제 새 열쇠를 샀다.",
-   "answer": "I bought a new key yesterday."
-  },
-  {
-   "id": "q21",
-   "type": "grammar_choice",
-   "prompt": "She is ____ a customer now.",
-   "choices": [
-    "A call",
-    "B calls",
-    "C called",
-    "D calling"
-   ],
-   "answer": "D"
-  },
-  {
-   "id": "q22",
-   "type": "sentence",
-   "prompt": "그녀는 지금 고객에게 전화하고 있다.",
-   "answer": "She is calling a customer now."
-  },
-  {
-   "id": "q23",
+   "id": "q11",
    "type": "grammar_choice",
    "prompt": "The company has a ____ policy on attire.",
    "choices": [
@@ -1017,31 +939,7 @@
    "answer": "A"
   },
   {
-   "id": "q24",
-   "type": "sentence",
-   "prompt": "우리는 월요일에 은행을 방문했다.",
-   "answer": "We visited the bank on Monday."
-  },
-  {
-   "id": "q25",
-   "type": "grammar_choice",
-   "prompt": "The meeting starts ____ 9 a.m.",
-   "choices": [
-    "A in",
-    "B on",
-    "C at",
-    "D to"
-   ],
-   "answer": "C"
-  },
-  {
-   "id": "q26",
-   "type": "sentence",
-   "prompt": "모든 직원은 규정을 따라야 한다.",
-   "answer": "All employees must obey the regulations."
-  },
-  {
-   "id": "q27",
+   "id": "q12",
    "type": "grammar_choice",
    "prompt": "He did not ____ the bill yesterday.",
    "choices": [
@@ -1053,31 +951,7 @@
    "answer": "A"
   },
   {
-   "id": "q28",
-   "type": "sentence",
-   "prompt": "그 식당은 3층에 있다.",
-   "answer": "The restaurant is on the third floor."
-  },
-  {
-   "id": "q29",
-   "type": "grammar_choice",
-   "prompt": "The store is closed ____ Sundays.",
-   "choices": [
-    "A at",
-    "B on",
-    "C in",
-    "D by"
-   ],
-   "answer": "B"
-  },
-  {
-   "id": "q30",
-   "type": "sentence",
-   "prompt": "이 양식을 작성해 주세요.",
-   "answer": "Please fill out this form."
-  },
-  {
-   "id": "q31",
+   "id": "q13",
    "type": "grammar_choice",
    "prompt": "They ____ working on the report at the moment.",
    "choices": [
@@ -1089,31 +963,7 @@
    "answer": "D"
   },
   {
-   "id": "q32",
-   "type": "sentence",
-   "prompt": "그는 계산서를 지불하지 않았다.",
-   "answer": "He did not pay the bill."
-  },
-  {
-   "id": "q33",
-   "type": "grammar_choice",
-   "prompt": "The new procedure is very ____.",
-   "choices": [
-    "A simply",
-    "B simple",
-    "C simplify",
-    "D simplicity"
-   ],
-   "answer": "B"
-  },
-  {
-   "id": "q34",
-   "type": "sentence",
-   "prompt": "관리자가 그 계획을 승인했다.",
-   "answer": "The manager approved the plan."
-  },
-  {
-   "id": "q35",
+   "id": "q14",
    "type": "grammar_choice",
    "prompt": "She ____ the form to the manager last week.",
    "choices": [
@@ -1125,25 +975,31 @@
    "answer": "C"
   },
   {
-   "id": "q36",
+   "id": "q15",
    "type": "sentence",
-   "prompt": "회의는 오전 9시에 시작한다.",
-   "answer": "The meeting starts at 9 a.m."
+   "prompt": "나는 어제 새 열쇠를 샀다.",
+   "answer": "I bought a new key yesterday."
   },
   {
-   "id": "q37",
-   "type": "grammar_choice",
-   "prompt": "The new regulation starts ____ May.",
-   "choices": [
-    "A at",
-    "B on",
-    "C in",
-    "D by"
-   ],
-   "answer": "C"
+   "id": "q16",
+   "type": "sentence",
+   "prompt": "우리는 월요일에 은행을 방문했다.",
+   "answer": "We visited the bank on Monday."
   },
   {
-   "id": "q38",
+   "id": "q17",
+   "type": "sentence",
+   "prompt": "그 식당은 3층에 있다.",
+   "answer": "The restaurant is on the third floor."
+  },
+  {
+   "id": "q18",
+   "type": "sentence",
+   "prompt": "그는 계산서를 지불하지 않았다.",
+   "answer": "He did not pay the bill."
+  },
+  {
+   "id": "q19",
    "type": "grammar_choice",
    "prompt": "Where is the meeting room?",
    "choices": [
@@ -1156,20 +1012,7 @@
    "lc": true
   },
   {
-   "id": "q39",
-   "type": "grammar_choice",
-   "prompt": "When does the store open?",
-   "choices": [
-    "A On Main Street.",
-    "B By card.",
-    "C At nine o'clock.",
-    "D It's a new store."
-   ],
-   "answer": "C",
-   "lc": true
-  },
-  {
-   "id": "q40",
+   "id": "q20",
    "type": "grammar_choice",
    "prompt": "A man is ____ a cup.",
    "choices": [
@@ -1181,5 +1024,6 @@
    "answer": "D",
    "lc": true
   }
- ]
+ ],
+ "reduced": true
 }
