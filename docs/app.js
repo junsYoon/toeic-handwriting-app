@@ -507,8 +507,9 @@ function getOCR() {
     ocrPromise = (async () => {
       if (!window.Tesseract) await loadScript('ocr/tesseract.min.js');
       const base = new URL('ocr/', location.href).href;
+      // 인식 데이터는 ocr/eng.json 안에 들어 있고, worker-wrap.js가 꺼내 준다.
       const worker = await window.Tesseract.createWorker('eng', 1, {
-        workerPath: base + 'worker.min.js', corePath: base, langPath: base, gzip: true, workerBlobURL: false
+        workerPath: base + 'worker-wrap.js', corePath: base, langPath: base, gzip: false, workerBlobURL: false, cacheMethod: 'none'
       });
       await worker.setParameters({
         tessedit_char_whitelist: "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 .,'?!-:",
@@ -842,7 +843,7 @@ async function closeExam() {
 }
 
 async function submitExam() {
-  if (!window.confirm('제출할까요?\n제출 파일(PDF + JSON)을 만듭니다. 제출한 뒤에도 고쳐서 다시 제출할 수 있어요.')) return;
+  if (!(await ask('제출할까요?', '제출 파일(PDF + JSON)을 만듭니다. 제출한 뒤에도 고쳐서 다시 제출할 수 있어요.', '제출', '계속 쓰기'))) return;
   const {task, layout, strokes} = exam;
   clearTimeout(exam.saveTimer);
   await idbSet('ink:' + task.date, strokes);
@@ -877,11 +878,45 @@ async function submitExam() {
   showSubmitDone(task, pdf, submit, read.ok);
 }
 
-function downloadBlob(blob, name) {
+// 파일 내보내기. Claude 페이지 안에서는 페이지의 저장 기능(아이패드 Claude 앱에서는 공유 창)을 쓰고,
+// 일반 웹 주소에서는 브라우저 다운로드를 쓴다.
+let claudeDownloads;
+async function getClaudeDownloads() {
+  if (claudeDownloads !== undefined) return claudeDownloads;
+  if (!window.claude || !window.claude.use) return (claudeDownloads = null);
+  try {
+    claudeDownloads = await Promise.race([window.claude.use('downloads'), new Promise(r => setTimeout(() => r(null), 4000))]);
+  } catch (e) { claudeDownloads = null; }
+  return claudeDownloads;
+}
+async function downloadBlob(blob, name) {
+  const dl = await getClaudeDownloads();
+  if (dl) {
+    try { await dl.save({filename: name, data: blob}); return true; }
+    catch (e) {
+      if (e && e.code === 'declined') return false;
+      toast('파일을 저장하지 못했어요' + (e && e.code ? ' (' + e.code + ')' : '') + '. 잠시 뒤 다시 눌러 주세요.');
+      return false;
+    }
+  }
   const url = URL.createObjectURL(blob);
   const a = h('a', {href: url, download: name});
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 60000);
+  return true;
+}
+// 확인 창(브라우저 기본 confirm은 Claude 페이지 안에서 막혀 있다)
+function ask(title, message, okLabel, cancelLabel) {
+  return new Promise(resolve => {
+    const close = v => { back.remove(); resolve(v); };
+    const back = h('div', {class: 'modal'}, h('div', {class: 'box'},
+      h('div', {style: 'font-size:20px;font-weight:700;margin-bottom:8px'}, title),
+      h('div', {class: 'sub'}, message),
+      h('div', {class: 'btns', style: 'justify-content:flex-end'},
+        h('button', {class: 'btn', onclick: () => close(false)}, cancelLabel),
+        h('button', {class: 'btn primary', onclick: () => close(true)}, okLabel))));
+    document.body.append(back);
+  });
 }
 async function shareFiles(files, title) {
   try {
@@ -923,7 +958,8 @@ function showSubmitDone(task, pdf, submit, ocrOk) {
           const files = [new File([pdf], pdfName, {type: 'application/pdf'}), new File([jsonBlob()], jsonName, {type: 'application/json'})];
           if (await shareFiles(files, titleFor(task.date))) return;
           if (await shareFiles([files[0]], titleFor(task.date))) { toast('PDF만 공유했어요. JSON은 "JSON 저장"으로 따로 보내 주세요.'); return; }
-          toast('이 브라우저에서는 공유 창을 열 수 없어요. 아래 저장 버튼을 써 주세요.');
+          // 공유 창을 못 여는 곳(Claude 페이지 등)에서는 두 파일을 차례로 내보낸다.
+          if (await downloadBlob(pdf, pdfName)) await downloadBlob(jsonBlob(), jsonName);
         }}, '메일·공유로 보내기'),
         h('button', {class: 'btn', onclick: () => downloadBlob(pdf, pdfName)}, 'PDF 저장'),
         h('button', {class: 'btn', onclick: () => downloadBlob(jsonBlob(), jsonName)}, 'JSON 저장'))),
@@ -1009,7 +1045,7 @@ async function openStoredPDF(key, name) {
   if (!blob) { toast('이 기기에 저장된 PDF를 찾지 못했어요. 다시 가져와 주세요.'); return; }
   const file = new File([blob], name, {type: 'application/pdf'});
   if (await shareFiles([file], name)) return;
-  window.open(URL.createObjectURL(blob), '_blank');
+  await downloadBlob(blob, name);
 }
 
 // 내 손글씨 시험지(+빨간 피드백)를 앱 안에서 보여준다.
