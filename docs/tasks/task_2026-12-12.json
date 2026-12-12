@@ -1,516 +1,686 @@
 {
-  "date": "2026-12-12",
-  "day": 1,
-  "study": {
-    "words_basic": [
-      {
-        "en": "apply",
-        "ko": "지원하다"
-      },
-      {
-        "en": "order",
-        "ko": "주문하다"
-      },
-      {
-        "en": "price",
-        "ko": "가격"
-      },
-      {
-        "en": "office",
-        "ko": "사무실"
-      },
-      {
-        "en": "meeting",
-        "ko": "회의"
-      },
-      {
-        "en": "customer",
-        "ko": "고객"
-      },
-      {
-        "en": "receipt",
-        "ko": "영수증"
-      },
-      {
-        "en": "schedule",
-        "ko": "일정"
-      },
-      {
-        "en": "deliver",
-        "ko": "배달하다"
-      },
-      {
-        "en": "discount",
-        "ko": "할인"
-      },
-      {
-        "en": "employee",
-        "ko": "직원"
-      },
-      {
-        "en": "manager",
-        "ko": "관리자"
-      },
-      {
-        "en": "product",
-        "ko": "제품"
-      },
-      {
-        "en": "service",
-        "ko": "서비스"
-      },
-      {
-        "en": "payment",
-        "ko": "지불"
-      },
-      {
-        "en": "report",
-        "ko": "보고서"
-      },
-      {
-        "en": "company",
-        "ko": "회사"
-      },
-      {
-        "en": "arrive",
-        "ko": "도착하다"
-      },
-      {
-        "en": "leave",
-        "ko": "떠나다"
-      },
-      {
-        "en": "open",
-        "ko": "열다"
-      },
-      {
-        "en": "close",
-        "ko": "닫다"
-      },
-      {
-        "en": "travel",
-        "ko": "여행하다"
-      },
-      {
-        "en": "ticket",
-        "ko": "표"
-      },
-      {
-        "en": "station",
-        "ko": "역"
-      },
-      {
-        "en": "airport",
-        "ko": "공항"
-      },
-      {
-        "en": "hotel",
-        "ko": "호텔"
-      },
-      {
-        "en": "reserve",
-        "ko": "예약하다"
-      },
-      {
-        "en": "cancel",
-        "ko": "취소하다"
-      },
-      {
-        "en": "change",
-        "ko": "바꾸다"
-      },
-      {
-        "en": "check",
-        "ko": "확인하다"
-      }
+ "date": "2026-12-12",
+ "day": 1,
+ "study": {
+  "words_basic": [
+   {
+    "en": "apply",
+    "ko": "지원하다",
+    "ex": "I want to apply for this job.",
+    "ex_ko": "나는 이 일자리에 지원하고 싶다."
+   },
+   {
+    "en": "order",
+    "ko": "주문하다",
+    "ex": "I ordered a new desk.",
+    "ex_ko": "나는 새 책상을 주문했다."
+   },
+   {
+    "en": "price",
+    "ko": "가격",
+    "ex": "The price is too high.",
+    "ex_ko": "가격이 너무 높다."
+   },
+   {
+    "en": "office",
+    "ko": "사무실",
+    "ex": "The office is on the second floor.",
+    "ex_ko": "사무실은 2층에 있다."
+   },
+   {
+    "en": "meeting",
+    "ko": "회의",
+    "ex": "We have a meeting at ten.",
+    "ex_ko": "우리는 10시에 회의가 있다."
+   },
+   {
+    "en": "customer",
+    "ko": "고객",
+    "ex": "The customer asked a question.",
+    "ex_ko": "고객이 질문을 했다."
+   },
+   {
+    "en": "receipt",
+    "ko": "영수증",
+    "ex": "Please keep your receipt.",
+    "ex_ko": "영수증을 보관해 주세요."
+   },
+   {
+    "en": "schedule",
+    "ko": "일정",
+    "ex": "Check the schedule first.",
+    "ex_ko": "먼저 일정을 확인하세요."
+   },
+   {
+    "en": "deliver",
+    "ko": "배달하다",
+    "ex": "We deliver every morning.",
+    "ex_ko": "우리는 매일 아침 배달한다."
+   },
+   {
+    "en": "discount",
+    "ko": "할인",
+    "ex": "Members get a 10% discount.",
+    "ex_ko": "회원은 10% 할인을 받는다."
+   },
+   {
+    "en": "employee",
+    "ko": "직원",
+    "ex": "She is a new employee.",
+    "ex_ko": "그녀는 신입 직원이다."
+   },
+   {
+    "en": "manager",
+    "ko": "관리자",
+    "ex": "The manager is in a meeting.",
+    "ex_ko": "관리자는 회의 중이다."
+   },
+   {
+    "en": "product",
+    "ko": "제품",
+    "ex": "This product sells well.",
+    "ex_ko": "이 제품은 잘 팔린다."
+   },
+   {
+    "en": "service",
+    "ko": "서비스",
+    "ex": "The service was fast.",
+    "ex_ko": "서비스가 빨랐다."
+   },
+   {
+    "en": "payment",
+    "ko": "지불",
+    "ex": "Payment is due on Friday.",
+    "ex_ko": "지불 기한은 금요일이다."
+   },
+   {
+    "en": "report",
+    "ko": "보고서",
+    "ex": "I finished the report.",
+    "ex_ko": "나는 보고서를 끝냈다."
+   },
+   {
+    "en": "company",
+    "ko": "회사",
+    "ex": "The company makes phones.",
+    "ex_ko": "그 회사는 전화기를 만든다."
+   },
+   {
+    "en": "arrive",
+    "ko": "도착하다",
+    "ex": "The train arrives at six.",
+    "ex_ko": "기차는 6시에 도착한다."
+   },
+   {
+    "en": "leave",
+    "ko": "떠나다",
+    "ex": "I leave the office at five.",
+    "ex_ko": "나는 5시에 사무실을 떠난다."
+   },
+   {
+    "en": "open",
+    "ko": "열다",
+    "ex": "The store opens at nine.",
+    "ex_ko": "가게는 9시에 연다."
+   },
+   {
+    "en": "close",
+    "ko": "닫다",
+    "ex": "The bank closes at four.",
+    "ex_ko": "은행은 4시에 닫는다."
+   },
+   {
+    "en": "travel",
+    "ko": "여행하다",
+    "ex": "He travels for work.",
+    "ex_ko": "그는 일 때문에 여행한다."
+   },
+   {
+    "en": "ticket",
+    "ko": "표",
+    "ex": "I bought a train ticket.",
+    "ex_ko": "나는 기차표를 샀다."
+   },
+   {
+    "en": "station",
+    "ko": "역",
+    "ex": "The station is near here.",
+    "ex_ko": "역은 이 근처에 있다."
+   },
+   {
+    "en": "airport",
+    "ko": "공항",
+    "ex": "We arrived at the airport.",
+    "ex_ko": "우리는 공항에 도착했다."
+   },
+   {
+    "en": "hotel",
+    "ko": "호텔",
+    "ex": "The hotel has a pool.",
+    "ex_ko": "그 호텔에는 수영장이 있다."
+   },
+   {
+    "en": "reserve",
+    "ko": "예약하다",
+    "ex": "I reserved a table for two.",
+    "ex_ko": "나는 2인용 자리를 예약했다."
+   },
+   {
+    "en": "cancel",
+    "ko": "취소하다",
+    "ex": "She canceled the meeting.",
+    "ex_ko": "그녀는 회의를 취소했다."
+   },
+   {
+    "en": "change",
+    "ko": "바꾸다",
+    "ex": "Can I change my order?",
+    "ex_ko": "주문을 바꿀 수 있나요?"
+   },
+   {
+    "en": "check",
+    "ko": "확인하다",
+    "ex": "Please check your email.",
+    "ex_ko": "이메일을 확인해 주세요."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "resume",
+    "ko": "이력서",
+    "ex": "Send your resume by email.",
+    "ex_ko": "이력서를 이메일로 보내세요."
+   },
+   {
+    "en": "applicant",
+    "ko": "지원자",
+    "ex": "Each applicant has an interview.",
+    "ex_ko": "지원자마다 면접을 본다."
+   },
+   {
+    "en": "requirement",
+    "ko": "자격 요건",
+    "ex": "A degree is a requirement.",
+    "ex_ko": "학위는 자격 요건이다."
+   },
+   {
+    "en": "qualified",
+    "ko": "자격을 갖춘",
+    "ex": "She is qualified for the job.",
+    "ex_ko": "그녀는 그 일에 자격을 갖췄다."
+   },
+   {
+    "en": "candidate",
+    "ko": "후보자",
+    "ex": "He is a strong candidate.",
+    "ex_ko": "그는 유력한 후보자다."
+   },
+   {
+    "en": "interview",
+    "ko": "면접",
+    "ex": "The interview is on Monday.",
+    "ex_ko": "면접은 월요일에 있다."
+   },
+   {
+    "en": "position",
+    "ko": "직책",
+    "ex": "The position is still open.",
+    "ex_ko": "그 직책은 아직 비어 있다."
+   },
+   {
+    "en": "hire",
+    "ko": "고용하다",
+    "ex": "We will hire two people.",
+    "ex_ko": "우리는 두 명을 고용할 것이다."
+   },
+   {
+    "en": "experience",
+    "ko": "경력",
+    "ex": "He has five years of experience.",
+    "ex_ko": "그는 5년의 경력이 있다."
+   },
+   {
+    "en": "opening",
+    "ko": "공석",
+    "ex": "There is a job opening in sales.",
+    "ex_ko": "영업부에 공석이 있다."
+   },
+   {
+    "en": "reference",
+    "ko": "추천서",
+    "ex": "Please include a reference.",
+    "ex_ko": "추천서를 포함해 주세요."
+   },
+   {
+    "en": "degree",
+    "ko": "학위",
+    "ex": "She has a degree in business.",
+    "ex_ko": "그녀는 경영학 학위가 있다."
+   },
+   {
+    "en": "proficiency",
+    "ko": "능숙함",
+    "ex": "The job requires proficiency in English.",
+    "ex_ko": "그 일은 영어 능숙함을 요구한다."
+   },
+   {
+    "en": "confidence",
+    "ko": "자신감",
+    "ex": "He spoke with confidence.",
+    "ex_ko": "그는 자신감 있게 말했다."
+   },
+   {
+    "en": "professional",
+    "ko": "전문적인",
+    "ex": "She gave a professional answer.",
+    "ex_ko": "그녀는 전문적인 답을 했다."
+   },
+   {
+    "en": "eligible",
+    "ko": "자격이 있는",
+    "ex": "Members are eligible for a discount.",
+    "ex_ko": "회원은 할인받을 자격이 있다."
+   },
+   {
+    "en": "submit",
+    "ko": "제출하다",
+    "ex": "Submit the form by Friday.",
+    "ex_ko": "금요일까지 양식을 제출하세요."
+   },
+   {
+    "en": "recruit",
+    "ko": "모집하다",
+    "ex": "The company recruits every spring.",
+    "ex_ko": "그 회사는 매년 봄에 모집한다."
+   },
+   {
+    "en": "salary",
+    "ko": "급여",
+    "ex": "The salary is paid monthly.",
+    "ex_ko": "급여는 매달 지급된다."
+   },
+   {
+    "en": "training",
+    "ko": "교육",
+    "ex": "New staff receive training.",
+    "ex_ko": "신입 직원은 교육을 받는다."
+   }
+  ],
+  "sentences": [
+   {
+    "ko": "나는 그 직책에 지원했다.",
+    "en": "I applied for the position."
+   },
+   {
+    "ko": "회의는 오전 10시에 시작한다.",
+    "en": "The meeting starts at 10 a.m."
+   },
+   {
+    "ko": "영수증을 보관해 주세요.",
+    "en": "Please keep your receipt."
+   },
+   {
+    "ko": "그녀는 매일 사무실에서 일한다.",
+    "en": "She works at the office every day."
+   },
+   {
+    "ko": "우리는 호텔 방을 예약했다.",
+    "en": "We reserved a hotel room."
+   },
+   {
+    "ko": "그 제품은 내일 배달될 것이다.",
+    "en": "The product will be delivered tomorrow."
+   },
+   {
+    "ko": "이력서를 금요일까지 제출해 주세요.",
+    "en": "Please submit your resume by Friday."
+   },
+   {
+    "ko": "그는 일정을 변경했다.",
+    "en": "He changed the schedule."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "be동사 현재형 (am / is / are)",
+    "explain": "be동사는 '~이다, ~에 있다'라는 뜻이고, 주어에 따라 모양이 달라집니다.\n토익에서는 주어가 단수인지 복수인지를 보고 is와 are 중 하나를 고르는 문제가 자주 나옵니다. 주어와 동사 사이에 긴 말이 끼어 있어도 맨 앞의 주어만 보세요.",
+    "points": [
+     "I → am",
+     "He / She / It / 단수 명사(The office, The manager) → is",
+     "You / We / They / 복수 명사(The reports) → are",
+     "부정문은 뒤에 not: is not(isn't), are not(aren't)",
+     "의문문은 be동사를 앞으로: Is the office open?"
     ],
-    "words_noraengi": [
-      {
-        "en": "resume",
-        "ko": "이력서"
-      },
-      {
-        "en": "applicant",
-        "ko": "지원자"
-      },
-      {
-        "en": "requirement",
-        "ko": "자격 요건"
-      },
-      {
-        "en": "qualified",
-        "ko": "자격을 갖춘"
-      },
-      {
-        "en": "candidate",
-        "ko": "후보자"
-      },
-      {
-        "en": "interview",
-        "ko": "면접"
-      },
-      {
-        "en": "position",
-        "ko": "직책"
-      },
-      {
-        "en": "hire",
-        "ko": "고용하다"
-      },
-      {
-        "en": "experience",
-        "ko": "경력"
-      },
-      {
-        "en": "opening",
-        "ko": "공석"
-      },
-      {
-        "en": "reference",
-        "ko": "추천서"
-      },
-      {
-        "en": "degree",
-        "ko": "학위"
-      },
-      {
-        "en": "proficiency",
-        "ko": "능숙함"
-      },
-      {
-        "en": "confidence",
-        "ko": "자신감"
-      },
-      {
-        "en": "professional",
-        "ko": "전문적인"
-      },
-      {
-        "en": "eligible",
-        "ko": "자격이 있는"
-      },
-      {
-        "en": "submit",
-        "ko": "제출하다"
-      },
-      {
-        "en": "recruit",
-        "ko": "모집하다"
-      },
-      {
-        "en": "salary",
-        "ko": "급여"
-      },
-      {
-        "en": "training",
-        "ko": "교육"
-      }
-    ],
-    "sentences": [
-      {
-        "ko": "나는 그 직책에 지원했다.",
-        "en": "I applied for the position."
-      },
-      {
-        "ko": "회의는 오전 10시에 시작한다.",
-        "en": "The meeting starts at 10 a.m."
-      },
-      {
-        "ko": "영수증을 보관해 주세요.",
-        "en": "Please keep your receipt."
-      },
-      {
-        "ko": "그녀는 매일 사무실에서 일한다.",
-        "en": "She works at the office every day."
-      },
-      {
-        "ko": "우리는 호텔 방을 예약했다.",
-        "en": "We reserved a hotel room."
-      },
-      {
-        "ko": "그 제품은 내일 배달될 것이다.",
-        "en": "The product will be delivered tomorrow."
-      },
-      {
-        "ko": "이력서를 금요일까지 제출해 주세요.",
-        "en": "Please submit your resume by Friday."
-      },
-      {
-        "ko": "그는 일정을 변경했다.",
-        "en": "He changed the schedule."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "be동사 현재형 (am / is / are)",
-        "explain": "주어에 따라 be동사가 달라집니다. I → am, He/She/It/단수 명사 → is, You/We/They/복수 명사 → are.",
-        "examples": [
-          "I am a new employee.",
-          "The office is closed today.",
-          "The reports are on the desk."
-        ]
-      },
-      {
-        "title": "일반동사 3인칭 단수 현재 (-s / -es)",
-        "explain": "주어가 He, She, It 또는 단수 명사이고 현재 시제이면 동사 끝에 -s나 -es를 붙입니다. 부정문과 의문문은 does를 쓰고 동사는 원형으로 돌아갑니다.",
-        "examples": [
-          "She works at a hotel.",
-          "The store opens at nine.",
-          "He does not work on Sundays."
-        ]
-      },
-      {
-        "title": "명사 자리: 관사(a / the) 뒤, 형용사 뒤",
-        "explain": "a, the, my 같은 말 뒤와 형용사 뒤에는 명사가 옵니다. 토익 Part 5에서 빈칸 앞에 the나 형용사가 있으면 명사를 고르세요.",
-        "examples": [
-          "the payment (O) / the pay (동사로는 X)",
-          "a new product",
-          "an important meeting"
-        ]
-      },
-      {
-        "title": "조동사 뒤에는 동사원형",
-        "explain": "will, can, must, should 뒤에는 항상 동사원형이 옵니다. -s, -ed, -ing를 붙이지 않습니다.",
-        "examples": [
-          "The manager will arrive tomorrow.",
-          "You must submit the report.",
-          "Customers can cancel the order."
-        ]
-      }
+    "examples": [
+     {
+      "en": "I am a new employee.",
+      "ko": "나는 신입 직원이다."
+     },
+     {
+      "en": "The office is closed today.",
+      "ko": "사무실은 오늘 닫혀 있다.",
+      "note": "The office = 단수 → is"
+     },
+     {
+      "en": "The reports are on the desk.",
+      "ko": "보고서들은 책상 위에 있다.",
+      "note": "The reports = 복수 → are"
+     }
     ]
-  },
-  "test": [
-    {
-      "id": "q1",
-      "type": "word_write",
-      "prompt": "지원하다",
-      "answer": "apply"
-    },
-    {
-      "id": "q2",
-      "type": "word_write",
-      "prompt": "영수증",
-      "answer": "receipt",
-      "review": true
-    },
-    {
-      "id": "q3",
-      "type": "word_write",
-      "prompt": "일정",
-      "answer": "schedule",
-      "review": true
-    },
-    {
-      "id": "q4",
-      "type": "word_write",
-      "prompt": "배달하다",
-      "answer": "deliver"
-    },
-    {
-      "id": "q5",
-      "type": "word_write",
-      "prompt": "할인",
-      "answer": "discount"
-    },
-    {
-      "id": "q6",
-      "type": "word_write",
-      "prompt": "직원",
-      "answer": "employee"
-    },
-    {
-      "id": "q7",
-      "type": "word_write",
-      "prompt": "지불",
-      "answer": "payment"
-    },
-    {
-      "id": "q8",
-      "type": "word_write",
-      "prompt": "예약하다",
-      "answer": "reserve"
-    },
-    {
-      "id": "q9",
-      "type": "word_write",
-      "prompt": "취소하다",
-      "answer": "cancel"
-    },
-    {
-      "id": "q10",
-      "type": "word_write",
-      "prompt": "이력서",
-      "answer": "resume"
-    },
-    {
-      "id": "q11",
-      "type": "word_write",
-      "prompt": "지원자",
-      "answer": "applicant"
-    },
-    {
-      "id": "q12",
-      "type": "word_write",
-      "prompt": "자격을 갖춘",
-      "answer": "qualified"
-    },
-    {
-      "id": "q13",
-      "type": "word_write",
-      "prompt": "면접",
-      "answer": "interview"
-    },
-    {
-      "id": "q14",
-      "type": "word_write",
-      "prompt": "경력",
-      "answer": "experience"
-    },
-    {
-      "id": "q15",
-      "type": "grammar_choice",
-      "prompt": "The office ____ closed on Sundays.",
-      "choices": [
-        "A am",
-        "B is",
-        "C are",
-        "D be"
-      ],
-      "answer": "B"
-    },
-    {
-      "id": "q16",
-      "type": "sentence",
-      "prompt": "나는 그 직책에 지원했다.",
-      "answer": "I applied for the position."
-    },
-    {
-      "id": "q17",
-      "type": "grammar_choice",
-      "prompt": "She ____ at a hotel near the airport.",
-      "choices": [
-        "A work",
-        "B works",
-        "C working",
-        "D to work"
-      ],
-      "answer": "B"
-    },
-    {
-      "id": "q18",
-      "type": "sentence",
-      "prompt": "회의는 오전 10시에 시작한다.",
-      "answer": "The meeting starts at 10 a.m."
-    },
-    {
-      "id": "q19",
-      "type": "grammar_choice",
-      "prompt": "The manager will ____ tomorrow morning.",
-      "choices": [
-        "A arrives",
-        "B arrived",
-        "C arrive",
-        "D arriving"
-      ],
-      "answer": "C"
-    },
-    {
-      "id": "q20",
-      "type": "sentence",
-      "prompt": "영수증을 보관해 주세요.",
-      "answer": "Please keep your receipt.",
-      "review": true
-    },
-    {
-      "id": "q21",
-      "type": "grammar_choice",
-      "prompt": "Please check the ____ before you leave.",
-      "choices": [
-        "A pay",
-        "B payment",
-        "C paid",
-        "D payable"
-      ],
-      "answer": "B"
-    },
-    {
-      "id": "q22",
-      "type": "sentence",
-      "prompt": "그녀는 매일 사무실에서 일한다.",
-      "answer": "She works at the office every day."
-    },
-    {
-      "id": "q23",
-      "type": "grammar_choice",
-      "prompt": "The reports ____ on the desk.",
-      "choices": [
-        "A is",
-        "B am",
-        "C be",
-        "D are"
-      ],
-      "answer": "D",
-      "review": true
-    },
-    {
-      "id": "q24",
-      "type": "sentence",
-      "prompt": "우리는 호텔 방을 예약했다.",
-      "answer": "We reserved a hotel room."
-    },
-    {
-      "id": "q25",
-      "type": "grammar_choice",
-      "prompt": "He does not ____ on Sundays.",
-      "choices": [
-        "A work",
-        "B works",
-        "C worked",
-        "D working"
-      ],
-      "answer": "A"
-    },
-    {
-      "id": "q26",
-      "type": "sentence",
-      "prompt": "그 제품은 내일 배달될 것이다.",
-      "answer": "The product will be delivered tomorrow."
-    },
-    {
-      "id": "q27",
-      "type": "grammar_choice",
-      "prompt": "We received an important ____ from the customer.",
-      "choices": [
-        "A order",
-        "B ordered",
-        "C ordering",
-        "D orderly"
-      ],
-      "answer": "A"
-    },
-    {
-      "id": "q28",
-      "type": "sentence",
-      "prompt": "이력서를 금요일까지 제출해 주세요.",
-      "answer": "Please submit your resume by Friday."
-    },
-    {
-      "id": "q29",
-      "type": "grammar_choice",
-      "prompt": "You must ____ the report by Friday.",
-      "choices": [
-        "A submits",
-        "B submitting",
-        "C submitted",
-        "D submit"
-      ],
-      "answer": "D"
-    },
-    {
-      "id": "q30",
-      "type": "sentence",
-      "prompt": "그는 일정을 변경했다.",
-      "answer": "He changed the schedule."
-    }
+   },
+   {
+    "title": "일반동사 3인칭 단수 현재 (-s / -es)",
+    "explain": "현재 시제에서 주어가 He, She, It 또는 단수 명사이면 동사 끝에 -s나 -es를 붙입니다. I, You, We, They와 복수 명사 뒤에서는 아무것도 붙이지 않습니다.\n부정문과 의문문에서는 does가 -s를 대신 가져가므로 뒤의 동사는 원형으로 돌아갑니다.",
+    "points": [
+     "대부분 -s: work → works, open → opens",
+     "-s, -sh, -ch, -x, -o로 끝나면 -es: watch → watches, go → goes",
+     "자음 + y는 y를 i로 바꾸고 -es: study → studies",
+     "부정문: does not(doesn't) + 동사원형",
+     "의문문: Does + 주어 + 동사원형?"
+    ],
+    "examples": [
+     {
+      "en": "She works at a hotel.",
+      "ko": "그녀는 호텔에서 일한다.",
+      "note": "She → works"
+     },
+     {
+      "en": "The store opens at nine.",
+      "ko": "그 가게는 9시에 연다."
+     },
+     {
+      "en": "He does not work on Sundays.",
+      "ko": "그는 일요일에는 일하지 않는다.",
+      "note": "does not 뒤는 원형 work"
+     }
+    ]
+   },
+   {
+    "title": "명사 자리: 관사(a / the) 뒤, 형용사 뒤",
+    "explain": "a, an, the, my, this 같은 말 뒤와 형용사 뒤에는 명사가 옵니다. 토익 Part 5에서는 보기 네 개가 같은 단어의 다른 모양(pay, payment, paid, payable)으로 나오고, 빈칸 자리에 맞는 품사를 고르게 합니다.\n빈칸 앞에 the나 형용사가 있고 뒤에 명사가 없으면 명사를 고르세요.",
+    "points": [
+     "명사를 만드는 끝말: -ment(payment), -tion(position), -ness, -ance, -ity",
+     "the + 명사: the payment",
+     "a/an + 형용사 + 명사: an important meeting",
+     "빈칸 뒤에 이미 명사가 있으면 그 자리는 형용사 자리"
+    ],
+    "examples": [
+     {
+      "en": "Please check the payment.",
+      "ko": "지불 내역을 확인해 주세요.",
+      "note": "the 뒤 → 명사 payment"
+     },
+     {
+      "en": "This is a new product.",
+      "ko": "이것은 신제품이다."
+     },
+     {
+      "en": "We have an important meeting.",
+      "ko": "우리는 중요한 회의가 있다.",
+      "note": "형용사 important 뒤 → 명사"
+     }
+    ]
+   },
+   {
+    "title": "조동사 뒤에는 동사원형",
+    "explain": "will, can, must, should, may 같은 조동사 뒤에는 항상 동사원형이 옵니다. 주어가 He나 She여도 -s를 붙이지 않고, -ed나 -ing도 붙이지 않습니다.\n토익에서는 빈칸 바로 앞에 조동사가 보이면 보기 중에서 아무것도 붙지 않은 원형을 고르면 됩니다.",
+    "points": [
+     "will: ~할 것이다 (미래)",
+     "can: ~할 수 있다",
+     "must: ~해야 한다",
+     "should: ~하는 것이 좋다",
+     "부정문은 조동사 뒤에 not: will not(won't), cannot(can't)"
+    ],
+    "examples": [
+     {
+      "en": "The manager will arrive tomorrow.",
+      "ko": "관리자는 내일 도착할 것이다.",
+      "note": "will 뒤 → 원형 arrive"
+     },
+     {
+      "en": "You must submit the report.",
+      "ko": "당신은 보고서를 제출해야 한다."
+     },
+     {
+      "en": "Customers can cancel the order.",
+      "ko": "고객은 주문을 취소할 수 있다."
+     }
+    ]
+   }
   ]
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "지원하다",
+   "answer": "apply"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "영수증",
+   "answer": "receipt",
+   "review": true
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "일정",
+   "answer": "schedule",
+   "review": true
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "배달하다",
+   "answer": "deliver"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "할인",
+   "answer": "discount"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "직원",
+   "answer": "employee"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "지불",
+   "answer": "payment"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "예약하다",
+   "answer": "reserve"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "취소하다",
+   "answer": "cancel"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "이력서",
+   "answer": "resume"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "지원자",
+   "answer": "applicant"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "자격을 갖춘",
+   "answer": "qualified"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "면접",
+   "answer": "interview"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "경력",
+   "answer": "experience"
+  },
+  {
+   "id": "q15",
+   "type": "grammar_choice",
+   "prompt": "The office ____ closed on Sundays.",
+   "choices": [
+    "A am",
+    "B is",
+    "C are",
+    "D be"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q16",
+   "type": "sentence",
+   "prompt": "나는 그 직책에 지원했다.",
+   "answer": "I applied for the position."
+  },
+  {
+   "id": "q17",
+   "type": "grammar_choice",
+   "prompt": "She ____ at a hotel near the airport.",
+   "choices": [
+    "A work",
+    "B works",
+    "C working",
+    "D to work"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q18",
+   "type": "sentence",
+   "prompt": "회의는 오전 10시에 시작한다.",
+   "answer": "The meeting starts at 10 a.m."
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "The manager will ____ tomorrow morning.",
+   "choices": [
+    "A arrives",
+    "B arrived",
+    "C arrive",
+    "D arriving"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q20",
+   "type": "sentence",
+   "prompt": "영수증을 보관해 주세요.",
+   "answer": "Please keep your receipt.",
+   "review": true
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "Please check the ____ before you leave.",
+   "choices": [
+    "A pay",
+    "B payment",
+    "C paid",
+    "D payable"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q22",
+   "type": "sentence",
+   "prompt": "그녀는 매일 사무실에서 일한다.",
+   "answer": "She works at the office every day."
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "The reports ____ on the desk.",
+   "choices": [
+    "A is",
+    "B am",
+    "C be",
+    "D are"
+   ],
+   "answer": "D",
+   "review": true
+  },
+  {
+   "id": "q24",
+   "type": "sentence",
+   "prompt": "우리는 호텔 방을 예약했다.",
+   "answer": "We reserved a hotel room."
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "He does not ____ on Sundays.",
+   "choices": [
+    "A work",
+    "B works",
+    "C worked",
+    "D working"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q26",
+   "type": "sentence",
+   "prompt": "그 제품은 내일 배달될 것이다.",
+   "answer": "The product will be delivered tomorrow."
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "We received an important ____ from the customer.",
+   "choices": [
+    "A order",
+    "B ordered",
+    "C ordering",
+    "D orderly"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q28",
+   "type": "sentence",
+   "prompt": "이력서를 금요일까지 제출해 주세요.",
+   "answer": "Please submit your resume by Friday."
+  },
+  {
+   "id": "q29",
+   "type": "grammar_choice",
+   "prompt": "You must ____ the report by Friday.",
+   "choices": [
+    "A submits",
+    "B submitting",
+    "C submitted",
+    "D submit"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "그는 일정을 변경했다.",
+   "answer": "He changed the schedule."
+  }
+ ]
 }

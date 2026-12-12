@@ -234,7 +234,7 @@ const OLD_STYLE = {title: [22, 28, 4], date: [14, 19, 26], partHd: [16, 22, 5], 
   wordH: 36, wordFb: 22, sentH: 72, sentFb: 36, choiceFb: 24, gap: 4, choiceGap: 8, blockGap: 12};
 const STYLE = {title: [17, 22, 2], date: [11, 15, 14], partHd: [13, 18, 3], partIns: [10.5, 14, 12], partGap: 6,
   ins: [10, 13, 2], prompt: [13.5, 19], indent: 26, choice: [13, 18], choiceIndent: 28, rowMin: 18, rowPad: 8, rowTop: 4,
-  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8};
+  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8, wordCols: 2, colGap: 26};
 
 function buildLayout(task, L) {
   L = L || STYLE;
@@ -253,7 +253,7 @@ function buildLayout(task, L) {
   const test = task.test || [];
   const words = seededShuffle(test.filter(q => q.type === 'word_write'), task.date + '#words');
   const mixed = seededShuffle(test.filter(q => q.type !== 'word_write'), task.date + '#mixed');
-  const indent = L.indent, textX = PAPER.left + indent, textW = PAPER.cw - indent;
+  const indent = L.indent;
 
   function partHeader(text, instruction) {
     const hd = block(text, L.partHd[0], 700, L.partHd[1], PAPER.cw), ins = block(instruction, L.partIns[0], 400, L.partIns[1], PAPER.cw);
@@ -263,35 +263,39 @@ function buildLayout(task, L) {
     put(ins.lines, PAPER.left, y, L.partIns[0], 400, L.partIns[1]); y += ins.h + L.partIns[2];
   }
 
-  function addQuestion(q, instruction) {
-    const ins = instruction ? block(instruction, L.ins[0], 400, L.ins[1], textW) : null;
+  // 한 문항의 높이를 잰다(폭 width 안에서).
+  function measure(q, instruction, width) {
+    const tw = width - indent;
+    const ins = instruction ? block(instruction, L.ins[0], 400, L.ins[1], tw) : null;
     const insH = ins ? ins.h + L.ins[2] : 0;
-    const prompt = block(q.prompt || '', L.prompt[0], 600, L.prompt[1], textW);
-    const choiceX = textX + L.choiceIndent, choiceW = textW - L.choiceIndent;
+    const prompt = block(q.prompt || '', L.prompt[0], 600, L.prompt[1], tw);
     const parts = q.type === 'grammar_choice'
-      ? (q.choices || []).map((c, i) => { const s = splitChoice(c, i); const b = block(s.body, L.choice[0], 400, L.choice[1], choiceW); return {letter: s.letter, lines: b.lines, h: b.h}; })
+      ? (q.choices || []).map((c, i) => { const s = splitChoice(c, i); const b = block(s.body, L.choice[0], 400, L.choice[1], tw - L.choiceIndent); return {letter: s.letter, lines: b.lines, h: b.h}; })
       : [];
     let answerH, feedbackH;
     if (q.type === 'word_write') { answerH = L.wordH; feedbackH = L.wordFb; }
     else if (q.type === 'sentence') { answerH = L.sentH; feedbackH = L.sentFb; }
     else { answerH = parts.reduce((s, p) => s + Math.max(p.h, L.rowMin) + L.rowPad, 0); feedbackH = L.choiceFb; }
     const gap = q.type === 'grammar_choice' ? L.choiceGap : L.gap;
-    ensure(insH + prompt.h + gap + answerH + feedbackH + L.blockGap);
-
-    if (ins) { put(ins.lines, textX, y, L.ins[0], 400, L.ins[1]); y += insH; }
-    put([number + '.'], PAPER.left, y, L.prompt[0], 600, L.prompt[1]);
-    put(prompt.lines, textX, y, L.prompt[0], 600, L.prompt[1]);
-    y += prompt.h + gap;
-
-    const rect = [textX, y, textW, answerH];
+    return {ins, insH, prompt, parts, answerH, feedbackH, gap, tw, h: insH + prompt.h + gap + answerH + feedbackH + L.blockGap};
+  }
+  // 잰 문항을 (x0, y0)에 놓는다. 답 쓰는 줄은 promptH 아래에 맞춘다(옆 칸과 줄을 맞추려고).
+  function place(q, m, x0, y0, promptH) {
+    const textX = x0 + indent, textW = m.tw, choiceX = textX + L.choiceIndent;
+    let yy = y0;
+    if (m.ins) { put(m.ins.lines, textX, yy, L.ins[0], 400, L.ins[1]); yy += m.insH; }
+    put([number + '.'], x0, yy, L.prompt[0], 600, L.prompt[1]);
+    put(m.prompt.lines, textX, yy, L.prompt[0], 600, L.prompt[1]);
+    yy += promptH + m.gap;
+    const rect = [textX, yy, textW, m.answerH];
     const choiceRects = [], letters = [];
     if (q.type === 'word_write') {
-      cur().rules.push([textX, y + answerH - 1, textW]);
+      cur().rules.push([textX, yy + m.answerH - 1, textW]);
     } else if (q.type === 'sentence') {
-      cur().rules.push([textX, y + answerH / 2 - 1, textW], [textX, y + answerH - 1, textW]);
+      cur().rules.push([textX, yy + m.answerH / 2 - 1, textW], [textX, yy + m.answerH - 1, textW]);
     } else {
-      let rowY = y;
-      for (const p of parts) {
+      let rowY = yy;
+      for (const p of m.parts) {
         const rowH = Math.max(p.h, L.rowMin) + L.rowPad;
         put(['(' + p.letter + ')'], textX, rowY + L.rowTop, L.choice[0], 400, L.choice[1]);
         put(p.lines, choiceX, rowY + L.rowTop, L.choice[0], 400, L.choice[1]);
@@ -300,18 +304,36 @@ function buildLayout(task, L) {
         rowY += rowH;
       }
     }
-    y += answerH;
-    const feedbackRect = [textX, y + 2, textW, feedbackH - 2];
-    y += feedbackH + L.blockGap;
+    yy += m.answerH;
+    const feedbackRect = [textX, yy + 2, textW, m.feedbackH - 2];
     boxes.push({id: q.id, type: q.type, number, page: pages.length, rect, choiceRects, letters, feedbackRect, prompt: q.prompt || '', answer: q.answer || ''});
     number++;
+  }
+  function addQuestion(q, instruction) {
+    const m = measure(q, instruction, PAPER.cw);
+    ensure(m.h);
+    place(q, m, PAPER.left, y, m.prompt.h);
+    y += m.h;
+  }
+  // 단어는 좌우 여러 단으로 놓는다(1 2 / 3 4 … 순서).
+  function addWordRows(list) {
+    const cols = L.wordCols || 1;
+    if (cols < 2) { list.forEach(q => addQuestion(q, null)); return; }
+    const colW = (PAPER.cw - L.colGap * (cols - 1)) / cols;
+    for (let i = 0; i < list.length; i += cols) {
+      const row = list.slice(i, i + cols), ms = row.map(q => measure(q, null, colW));
+      const ph = Math.max(...ms.map(m => m.prompt.h)), rowH = Math.max(...ms.map(m => m.h - m.prompt.h)) + ph;
+      ensure(rowH);
+      row.forEach((q, k) => place(q, ms[k], PAPER.left + k * (colW + L.colGap), y, ph));
+      y += rowH;
+    }
   }
 
   let part = 1;
   if (words.length) {
     partHeader('Part ' + part + '. Words (단어)', 'Write the word in English. (영어 단어를 쓰세요)');
     part++;
-    words.forEach(q => addQuestion(q, null));
+    addWordRows(words);
   }
   if (mixed.length) {
     partHeader('Part ' + part + '. Grammar & Sentences (문법·문장)', 'Follow the instruction above each question. (문제마다 위의 지시문을 따르세요)');
@@ -323,15 +345,17 @@ function buildLayout(task, L) {
 }
 
 // 저장된 필기를 읽는다. 예전 배치(큰 글자)로 쓴 필기는 문제 칸을 따라 새 배치로 옮긴다.
-const INK_V = 2;
+const INK_V = 3;
+const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1})};
 async function loadInk(task, layout) {
   const saved = await idbGet('ink:' + task.date);
   const out = layout.pages.map(() => []);
   if (!saved) return out;
-  if (!Array.isArray(saved)) { (saved.pages || []).forEach((p, i) => { if (out[i]) out[i] = p; }); return out; }
-  const old = buildLayout(task, OLD_STYLE);
+  const ver = Array.isArray(saved) ? 1 : saved.v, pagesIn = Array.isArray(saved) ? saved : (saved.pages || []);
+  if (!INK_STYLES[ver]) { pagesIn.forEach((p, i) => { if (out[i]) out[i] = p; }); return out; }
+  const old = buildLayout(task, INK_STYLES[ver]);
   const span = b => [b.rect[1] - 30, b.feedbackRect[1] + b.feedbackRect[3]];
-  saved.forEach((list, pi) => {
+  pagesIn.forEach((list, pi) => {
     const cands = old.boxes.filter(b => b.page === pi + 1);
     for (const s of (list || [])) {
       if (!s.pts || !s.pts.length || !cands.length) continue;
@@ -349,8 +373,8 @@ async function loadInk(task, layout) {
         best.choiceRects.forEach((r, i) => { const d = Math.abs(r[1] + r[3] / 2 - cy); if (d < kd) { kd = d; k = i; } });
         if (nb.choiceRects[k]) { from = best.choiceRects[k]; to = nb.choiceRects[k]; }
       }
-      const fy = (to[3]) / (from[3]), dx = to[0] - from[0];
-      out[nb.page - 1].push({pts: s.pts.map(p => [r2(p[0] + dx), r2(to[1] + (p[1] - from[1]) * fy)])});
+      const fy = to[3] / from[3], fx = Math.min(1, to[2] / from[2]);
+      out[nb.page - 1].push({pts: s.pts.map(p => { const q = [r2(to[0] + (p[0] - from[0]) * fx), r2(to[1] + (p[1] - from[1]) * fy)]; if (p[2] != null) q.push(p[2]); return q; })});
     }
   });
   await idbSet('ink:' + task.date, {v: INK_V, pages: out});
@@ -651,14 +675,20 @@ async function syncTasks() {
     const t = today();
     let dates = [t];
     try { dates = ((await getJSON('tasks/index.json')).dates || []).filter(d => d <= t).slice(-14).concat(t); } catch (e) {}
-    for (const d of new Set(dates)) {
+    dates = Array.from(new Set(dates)).sort();
+    const recent = dates.slice(-3);
+    for (const d of dates) {
       if (!parseDate(d)) continue;
-      const st = store.states[d] || {};
-      const started = st.submitted || (st.studied && Object.keys(st.studied).length);
-      if (store.tasks[d] && (started || d !== t)) continue;
+      const have = store.tasks[d];
+      if (have && !recent.includes(d)) continue;
       try {
         const task = await getJSON('tasks/task_' + d + '.json');
-        if (task && task.date === d && Array.isArray(task.test) && JSON.stringify(task) !== JSON.stringify(store.tasks[d])) { store.tasks[d] = task; changed = true; }
+        if (!task || task.date !== d || !Array.isArray(task.test) || JSON.stringify(task) === JSON.stringify(have)) continue;
+        const st = store.states[d] || {};
+        const started = st.submitted || (st.studied && st.studied.length);
+        // 이미 시작한 과제는 시험 문항이 그대로일 때만(공부 내용만 바뀐 경우) 새 것으로 바꾼다.
+        if (have && started && JSON.stringify(task.test) !== JSON.stringify(have.test)) continue;
+        store.tasks[d] = task; changed = true;
       } catch (e) {}
     }
     for (const d of Object.keys(store.states)) {
@@ -668,7 +698,7 @@ async function syncTasks() {
         if (r && typeof r.score === 'number') { r.total = r.total || 0; r.wrong = r.wrong || []; store.results[d] = r; LS.set('results', store.results); changed = true; }
       } catch (e) {}
     }
-    if (changed) { LS.set('tasks', store.tasks); if (!exam && view.name === 'home') render(); }
+    if (changed) { LS.set('tasks', store.tasks); if (!exam) render(); }
   } finally { syncing = false; }
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) syncTasks(); });
@@ -770,17 +800,27 @@ function studyView() {
   const isWords = sec.key.startsWith('words');
   root.append(h('div', {class: 'sechead'}, h('b', null, sec.title), h('span', {class: 'num'}, items.length + '개'),
     isWords && h('label', null, h('input', {type: 'checkbox', checked: !!view.hide, onchange: e => { view.hide = e.target.checked; render(); }}), ' 뜻 가리기')));
+  // 블록 없이 노트처럼: 가는 줄로만 나눈 목록
   if (isWords) {
-    root.append(h('div', {class: 'grid'}, items.map((w, i) => {
-      const ko = h('div', {class: 'ko' + (view.hide ? ' hide' : '')}, view.hide ? '눌러서 뜻 보기' : w.ko);
-      return h('div', {class: 'word', onclick: () => { if (view.hide) { const open = ko.classList.toggle('hide'); ko.textContent = open ? '눌러서 뜻 보기' : w.ko; } }},
-        h('div', {class: 'n'}, i + 1), h('div', {class: 'en'}, w.en), ko);
+    root.append(h('div', {class: 'list'}, items.map((w, i) => {
+      const ko = h('span', {class: 'ko' + (view.hide ? ' hide' : '')}, view.hide ? '뜻 보기' : w.ko);
+      return h('div', {class: 'wrow', onclick: () => { if (view.hide) { const shut = ko.classList.toggle('hide'); ko.textContent = shut ? '뜻 보기' : w.ko; } }},
+        h('span', {class: 'n'}, i + 1),
+        h('span', {class: 'en'}, w.en),
+        ko,
+        h('span', {class: 'ex'}, w.ex ? [w.ex, w.ex_ko && h('small', null, w.ex_ko)] : ''));
     })));
   } else if (sec.key === 'sentences') {
-    items.forEach((s, i) => root.append(h('div', {class: 'item'}, h('div', {class: 'en'}, (i + 1) + '. ' + s.en), h('div', {class: 'ko'}, s.ko))));
+    root.append(h('div', {class: 'list'}, items.map((x, i) => h('div', {class: 'srow'},
+      h('span', {class: 'n'}, i + 1), h('div', null, h('div', {class: 'en'}, x.en), h('div', {class: 'ko'}, x.ko))))));
   } else {
-    items.forEach((g, i) => root.append(h('div', {class: 'item'}, h('h3', null, (i + 1) + '. ' + (g.title || '')), h('p', null, g.explain || ''),
-      h('ul', null, (g.examples || []).map(x => h('li', null, x))))));
+    root.append(h('div', {class: 'list'}, items.map((g, i) => h('div', {class: 'grow2'},
+      h('h3', null, (i + 1) + '. ' + (g.title || '')),
+      String(g.explain || '').split('\n').map(p => h('p', null, p)),
+      (g.points || []).length ? h('ul', {class: 'pts'}, g.points.map(p => h('li', null, p))) : null,
+      h('div', {class: 'exs'}, (g.examples || []).map(x => typeof x === 'string'
+        ? h('div', {class: 'exl'}, h('div', {class: 'en'}, x))
+        : h('div', {class: 'exl'}, h('div', {class: 'en'}, x.en), x.ko && h('div', {class: 'ko'}, x.ko), x.note && h('div', {class: 'note'}, x.note))))))));
   }
   const studied = isStudied(task.date, sec.key);
   root.append(h('div', {style: 'margin-top:20px'},
@@ -1223,6 +1263,9 @@ async function showPaper(date, withFeedback) {
 render();
 syncTasks();
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
+  const hadSW = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).then(reg => reg.update()).catch(() => {});
+  // 새 버전이 깔리면 한 번 새로 연다(시험지를 쓰는 중이면 건드리지 않는다).
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSW && !exam && !window.__reloaded) { window.__reloaded = true; location.reload(); } });
 }
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});

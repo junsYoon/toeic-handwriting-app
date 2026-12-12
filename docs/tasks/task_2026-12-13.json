@@ -5,205 +5,305 @@
   "words_basic": [
    {
     "en": "buy",
-    "ko": "사다"
+    "ko": "사다",
+    "ex": "I buy coffee every morning.",
+    "ex_ko": "나는 매일 아침 커피를 산다."
    },
    {
     "en": "sell",
-    "ko": "팔다"
+    "ko": "팔다",
+    "ex": "They sell office supplies.",
+    "ex_ko": "그들은 사무용품을 판다."
    },
    {
     "en": "pay",
-    "ko": "지불하다"
+    "ko": "지불하다",
+    "ex": "You can pay by card.",
+    "ex_ko": "카드로 지불할 수 있다."
    },
    {
     "en": "send",
-    "ko": "보내다"
+    "ko": "보내다",
+    "ex": "I will send the file today.",
+    "ex_ko": "오늘 파일을 보내겠다."
    },
    {
     "en": "receive",
-    "ko": "받다"
+    "ko": "받다",
+    "ex": "Did you receive my email?",
+    "ex_ko": "내 이메일을 받았나요?"
    },
    {
     "en": "call",
-    "ko": "전화하다"
+    "ko": "전화하다",
+    "ex": "Please call me later.",
+    "ex_ko": "나중에 전화해 주세요."
    },
    {
     "en": "visit",
-    "ko": "방문하다"
+    "ko": "방문하다",
+    "ex": "Clients visit our office often.",
+    "ex_ko": "고객들이 우리 사무실을 자주 방문한다."
    },
    {
     "en": "meet",
-    "ko": "만나다"
+    "ko": "만나다",
+    "ex": "Let's meet at noon.",
+    "ex_ko": "정오에 만나자."
    },
    {
     "en": "start",
-    "ko": "시작하다"
+    "ko": "시작하다",
+    "ex": "The class starts at seven.",
+    "ex_ko": "수업은 7시에 시작한다."
    },
    {
     "en": "finish",
-    "ko": "끝내다"
+    "ko": "끝내다",
+    "ex": "I finished the work early.",
+    "ex_ko": "나는 일을 일찍 끝냈다."
    },
    {
     "en": "need",
-    "ko": "필요하다"
+    "ko": "필요하다",
+    "ex": "We need more chairs.",
+    "ex_ko": "우리는 의자가 더 필요하다."
    },
    {
     "en": "want",
-    "ko": "원하다"
+    "ko": "원하다",
+    "ex": "I want a window seat.",
+    "ex_ko": "나는 창가 좌석을 원한다."
    },
    {
     "en": "use",
-    "ko": "사용하다"
+    "ko": "사용하다",
+    "ex": "You can use this room.",
+    "ex_ko": "이 방을 사용해도 된다."
    },
    {
     "en": "make",
-    "ko": "만들다"
+    "ko": "만들다",
+    "ex": "She makes a list every day.",
+    "ex_ko": "그녀는 매일 목록을 만든다."
    },
    {
     "en": "work",
-    "ko": "일하다"
+    "ko": "일하다",
+    "ex": "He works at a bank.",
+    "ex_ko": "그는 은행에서 일한다."
    },
    {
     "en": "store",
-    "ko": "가게"
+    "ko": "가게",
+    "ex": "The store is open today.",
+    "ex_ko": "그 가게는 오늘 문을 연다."
    },
    {
     "en": "bank",
-    "ko": "은행"
+    "ko": "은행",
+    "ex": "The bank is across the street.",
+    "ex_ko": "은행은 길 건너편에 있다."
    },
    {
     "en": "market",
-    "ko": "시장"
+    "ko": "시장",
+    "ex": "We went to the market.",
+    "ex_ko": "우리는 시장에 갔다."
    },
    {
     "en": "restaurant",
-    "ko": "식당"
+    "ko": "식당",
+    "ex": "The restaurant is very busy.",
+    "ex_ko": "그 식당은 매우 붐빈다."
    },
    {
     "en": "menu",
-    "ko": "메뉴"
+    "ko": "메뉴",
+    "ex": "Can I see the menu?",
+    "ex_ko": "메뉴를 볼 수 있나요?"
    },
    {
     "en": "bill",
-    "ko": "계산서"
+    "ko": "계산서",
+    "ex": "He paid the bill.",
+    "ex_ko": "그가 계산서를 지불했다."
    },
    {
     "en": "table",
-    "ko": "탁자"
+    "ko": "탁자",
+    "ex": "Put it on the table.",
+    "ex_ko": "그것을 탁자 위에 두세요."
    },
    {
     "en": "seat",
-    "ko": "좌석"
+    "ko": "좌석",
+    "ex": "Please take a seat.",
+    "ex_ko": "자리에 앉으세요."
    },
    {
     "en": "floor",
-    "ko": "층"
+    "ko": "층",
+    "ex": "My office is on the fifth floor.",
+    "ex_ko": "내 사무실은 5층에 있다."
    },
    {
     "en": "building",
-    "ko": "건물"
+    "ko": "건물",
+    "ex": "The building is new.",
+    "ex_ko": "그 건물은 새것이다."
    },
    {
     "en": "door",
-    "ko": "문"
+    "ko": "문",
+    "ex": "Please close the door.",
+    "ex_ko": "문을 닫아 주세요."
    },
    {
     "en": "key",
-    "ko": "열쇠"
+    "ko": "열쇠",
+    "ex": "I lost my room key.",
+    "ex_ko": "나는 방 열쇠를 잃어버렸다."
    },
    {
     "en": "room",
-    "ko": "방"
+    "ko": "방",
+    "ex": "The meeting room is empty.",
+    "ex_ko": "회의실이 비어 있다."
    },
    {
     "en": "address",
-    "ko": "주소"
+    "ko": "주소",
+    "ex": "Write your address here.",
+    "ex_ko": "여기에 주소를 쓰세요."
    },
    {
     "en": "street",
-    "ko": "거리"
+    "ko": "거리",
+    "ex": "The shop is on Main Street.",
+    "ex_ko": "그 가게는 메인 스트리트에 있다."
    }
   ],
   "words_noraengi": [
    {
     "en": "comply",
-    "ko": "준수하다"
+    "ko": "준수하다",
+    "ex": "We must comply with the rules.",
+    "ex_ko": "우리는 규칙을 준수해야 한다."
    },
    {
     "en": "regulation",
-    "ko": "규정"
+    "ko": "규정",
+    "ex": "The new regulation starts in May.",
+    "ex_ko": "새 규정은 5월에 시작된다."
    },
    {
     "en": "policy",
-    "ko": "정책"
+    "ko": "정책",
+    "ex": "The company changed its policy.",
+    "ex_ko": "회사가 정책을 바꿨다."
    },
    {
     "en": "approval",
-    "ko": "승인"
+    "ko": "승인",
+    "ex": "You need approval from your manager.",
+    "ex_ko": "관리자의 승인이 필요하다."
    },
    {
     "en": "permit",
-    "ko": "허가하다"
+    "ko": "허가하다",
+    "ex": "Smoking is not permitted here.",
+    "ex_ko": "이곳에서는 흡연이 허가되지 않는다."
    },
    {
     "en": "prohibit",
-    "ko": "금지하다"
+    "ko": "금지하다",
+    "ex": "The law prohibits parking here.",
+    "ex_ko": "법은 이곳 주차를 금지한다."
    },
    {
     "en": "restrict",
-    "ko": "제한하다"
+    "ko": "제한하다",
+    "ex": "Access is restricted to staff.",
+    "ex_ko": "출입은 직원으로 제한된다."
    },
    {
     "en": "violate",
-    "ko": "위반하다"
+    "ko": "위반하다",
+    "ex": "He violated the safety rules.",
+    "ex_ko": "그는 안전 규칙을 위반했다."
    },
    {
     "en": "obey",
-    "ko": "따르다"
+    "ko": "따르다",
+    "ex": "Drivers must obey the law.",
+    "ex_ko": "운전자는 법을 따라야 한다."
    },
    {
     "en": "authorize",
-    "ko": "권한을 주다"
+    "ko": "권한을 주다",
+    "ex": "Only managers can authorize payments.",
+    "ex_ko": "관리자만 지불을 승인할 권한이 있다."
    },
    {
     "en": "procedure",
-    "ko": "절차"
+    "ko": "절차",
+    "ex": "Follow the safety procedure.",
+    "ex_ko": "안전 절차를 따르세요."
    },
    {
     "en": "standard",
-    "ko": "기준"
+    "ko": "기준",
+    "ex": "The product meets the standard.",
+    "ex_ko": "그 제품은 기준을 충족한다."
    },
    {
     "en": "inspect",
-    "ko": "점검하다"
+    "ko": "점검하다",
+    "ex": "They inspect the building every year.",
+    "ex_ko": "그들은 매년 건물을 점검한다."
    },
    {
     "en": "access",
-    "ko": "접근"
+    "ko": "접근",
+    "ex": "Staff have access to the files.",
+    "ex_ko": "직원은 파일에 접근할 수 있다."
    },
    {
     "en": "attire",
-    "ko": "복장"
+    "ko": "복장",
+    "ex": "Business attire is required.",
+    "ex_ko": "정장 복장이 요구된다."
    },
    {
     "en": "enforce",
-    "ko": "시행하다"
+    "ko": "시행하다",
+    "ex": "The city enforces the parking rules.",
+    "ex_ko": "시는 주차 규칙을 시행한다."
    },
    {
     "en": "exception",
-    "ko": "예외"
+    "ko": "예외",
+    "ex": "There is no exception to this rule.",
+    "ex_ko": "이 규칙에는 예외가 없다."
    },
    {
     "en": "require",
-    "ko": "요구하다"
+    "ko": "요구하다",
+    "ex": "The job requires a license.",
+    "ex_ko": "그 일은 면허를 요구한다."
    },
    {
     "en": "strictly",
-    "ko": "엄격하게"
+    "ko": "엄격하게",
+    "ex": "Smoking is strictly prohibited.",
+    "ex_ko": "흡연은 엄격하게 금지된다."
    },
    {
     "en": "form",
-    "ko": "양식"
+    "ko": "양식",
+    "ex": "Please fill out this form.",
+    "ex_ko": "이 양식을 작성해 주세요."
    }
   ],
   "sentences": [
@@ -243,38 +343,112 @@
   "grammar": [
    {
     "title": "과거시제 (-ed / 불규칙, did not + 동사원형)",
-    "explain": "지난 일은 동사에 -ed를 붙입니다(visit → visited). buy → bought, send → sent처럼 모양이 바뀌는 동사도 있습니다. 부정문은 did not 뒤에 동사원형을 씁니다.",
+    "explain": "지난 일을 말할 때는 동사를 과거형으로 씁니다. 대부분은 동사 끝에 -ed를 붙이지만, 자주 쓰는 동사 중에는 모양이 완전히 바뀌는 불규칙 동사가 많습니다.\nyesterday, last week, ~ ago처럼 지난 때를 나타내는 말이 있으면 과거형을 고르세요. 부정문과 의문문에서는 did가 과거를 나타내므로 뒤의 동사는 원형입니다.",
+    "points": [
+     "규칙: visit → visited, call → called, finish → finished",
+     "e로 끝나면 -d만: use → used, receive → received",
+     "불규칙: buy → bought, send → sent, pay → paid, sell → sold, meet → met, make → made",
+     "부정문: did not(didn't) + 동사원형",
+     "의문문: Did + 주어 + 동사원형?"
+    ],
     "examples": [
-     "We visited the bank yesterday.",
-     "She sent the form last week.",
-     "He did not pay the bill."
+     {
+      "en": "We visited the bank yesterday.",
+      "ko": "우리는 어제 은행을 방문했다.",
+      "note": "yesterday → 과거형"
+     },
+     {
+      "en": "She sent the form last week.",
+      "ko": "그녀는 지난주에 양식을 보냈다.",
+      "note": "send → sent"
+     },
+     {
+      "en": "He did not pay the bill.",
+      "ko": "그는 계산서를 지불하지 않았다.",
+      "note": "did not 뒤는 원형 pay"
+     }
     ]
    },
    {
     "title": "현재진행형 (be동사 + -ing)",
-    "explain": "지금 하고 있는 일은 am/is/are 뒤에 동사-ing를 씁니다. now, at the moment가 보이면 진행형을 고르세요.",
+    "explain": "지금 이 순간 하고 있는 일은 am / is / are 뒤에 동사-ing를 붙여 말합니다. be동사와 -ing 둘 다 있어야 하고, 하나라도 빠지면 틀린 문장입니다.\nnow, right now, at the moment, currently가 보이면 진행형을 고르세요.",
+    "points": [
+     "I am -ing / He, She, It is -ing / You, We, They are -ing",
+     "e로 끝나면 e를 빼고 -ing: make → making, use → using",
+     "짧은 모음 + 자음 하나로 끝나면 자음을 한 번 더: sit → sitting",
+     "부정문: is not calling",
+     "매일 하는 습관은 진행형이 아니라 현재형: She calls customers every day."
+    ],
     "examples": [
-     "She is calling a customer now.",
-     "They are working on the report.",
-     "I am using the meeting room."
+     {
+      "en": "She is calling a customer now.",
+      "ko": "그녀는 지금 고객에게 전화하고 있다.",
+      "note": "now → is + calling"
+     },
+     {
+      "en": "They are working on the report.",
+      "ko": "그들은 보고서 작업을 하고 있다."
+     },
+     {
+      "en": "I am using the meeting room.",
+      "ko": "나는 회의실을 사용하고 있다.",
+      "note": "use → using"
+     }
     ]
    },
    {
     "title": "형용사 자리: 명사 앞, be동사 뒤",
-    "explain": "명사를 꾸미는 자리(a ___ 명사)와 be동사 뒤에는 형용사가 옵니다. -ly로 끝나는 부사는 이 자리에 올 수 없습니다.",
+    "explain": "형용사는 명사를 꾸미거나 주어가 어떤 상태인지 설명하는 말입니다. 그래서 자리가 두 곳입니다. 명사 바로 앞, 그리고 be동사 뒤.\n-ly로 끝나는 말은 대부분 부사라서 이 두 자리에 올 수 없습니다. 토익에서 strict / strictly처럼 형용사와 부사를 같이 보기로 주면 자리를 보고 고르세요.",
+    "points": [
+     "a / the + 형용사 + 명사: a strict policy",
+     "be동사 + 형용사: The procedure is simple.",
+     "형용사를 만드는 끝말: -al(professional), -ful, -ous, -ive, -able",
+     "very 뒤에도 형용사: very simple",
+     "부사(-ly)는 동사를 꾸민다: The rule is strictly enforced."
+    ],
     "examples": [
-     "a strict policy (O) / a strictly policy (X)",
-     "The new building is large.",
-     "The procedure is simple."
+     {
+      "en": "The company has a strict policy.",
+      "ko": "그 회사는 엄격한 정책이 있다.",
+      "note": "명사 policy 앞 → 형용사 strict"
+     },
+     {
+      "en": "The new building is large.",
+      "ko": "새 건물은 크다.",
+      "note": "be동사 뒤 → 형용사"
+     },
+     {
+      "en": "The procedure is simple.",
+      "ko": "그 절차는 간단하다."
+     }
     ]
    },
    {
     "title": "시간 전치사 at / on / in",
-    "explain": "시각 앞에는 at, 요일·날짜 앞에는 on, 월·연도·오전/오후 앞에는 in을 씁니다.",
+    "explain": "시간 앞에 쓰는 전치사는 시간의 크기에 따라 달라집니다. 점처럼 짧은 시각에는 at, 하루 단위에는 on, 그보다 긴 기간에는 in을 씁니다.\n토익 Part 5에 거의 매번 나오니 세 가지를 통째로 외워 두세요.",
+    "points": [
+     "at + 시각: at 9 a.m., at noon, at night",
+     "on + 요일·날짜: on Monday, on May 3, on Sundays(일요일마다)",
+     "in + 월·연도·계절: in December, in 2026, in summer",
+     "in + 오전/오후/저녁: in the morning, in the afternoon",
+     "this, last, next, every 앞에는 전치사를 쓰지 않는다: next Monday"
+    ],
     "examples": [
-     "at 9 a.m.",
-     "on Monday / on May 3",
-     "in December / in the morning"
+     {
+      "en": "The meeting starts at 9 a.m.",
+      "ko": "회의는 오전 9시에 시작한다.",
+      "note": "시각 → at"
+     },
+     {
+      "en": "The store is closed on Sundays.",
+      "ko": "그 가게는 일요일마다 닫는다.",
+      "note": "요일 → on"
+     },
+     {
+      "en": "The new policy starts in December.",
+      "ko": "새 정책은 12월에 시작된다.",
+      "note": "월 → in"
+     }
     ]
    }
   ]
