@@ -881,8 +881,9 @@
   {
    "id": "q4",
    "type": "word_write",
-   "prompt": "건물",
-   "answer": "building"
+   "prompt": "영수증",
+   "answer": "receipt",
+   "review": true
   },
   {
    "id": "q5",
@@ -905,8 +906,9 @@
   {
    "id": "q8",
    "type": "word_write",
-   "prompt": "승인",
-   "answer": "approval"
+   "prompt": "자격을 갖춘",
+   "answer": "qualified",
+   "review": true
   },
   {
    "id": "q9",
@@ -965,14 +967,15 @@
   {
    "id": "q14",
    "type": "grammar_choice",
-   "prompt": "She ____ the form to the manager last week.",
+   "prompt": "Employees must ____ the form by Monday.",
    "choices": [
-    "A send",
-    "B sends",
-    "C sent",
-    "D sending"
+    "A submits",
+    "B submitted",
+    "C submit",
+    "D submitting"
    ],
-   "answer": "C"
+   "answer": "C",
+   "review": true
   },
   {
    "id": "q15",
