@@ -162,7 +162,7 @@ function latestResult() {
 }
 
 // ───────────────────────── 시험지 배치 ─────────────────────────
-const PAPER = {w: 595, h: 842, left: 50, right: 50, top: 54, bottom: 62};
+const PAPER = {w: 595, h: 842, left: 50, right: 50, top: 54, bottom: 50};
 PAPER.cw = PAPER.w - PAPER.left - PAPER.right;
 const FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif';
 const INK = '#111111', PAPER_COLOR = '#FBF7EE', RULE = '#BDBDBD', RED = '#C0392B';
@@ -233,8 +233,8 @@ const OLD_STYLE = {title: [22, 28, 4], date: [14, 19, 26], partHd: [16, 22, 5], 
   ins: [12, 16, 4], prompt: [18, 27], indent: 36, choice: [17, 25], choiceIndent: 36, rowMin: 22, rowPad: 12, rowTop: 6,
   wordH: 36, wordFb: 22, sentH: 72, sentFb: 36, choiceFb: 24, gap: 4, choiceGap: 8, blockGap: 12};
 const STYLE = {title: [17, 22, 2], date: [11, 15, 14], partHd: [13, 18, 3], partIns: [10.5, 14, 12], partGap: 6,
-  ins: [10, 13, 2], prompt: [13.5, 19], indent: 26, choice: [13, 18], choiceIndent: 28, rowMin: 18, rowPad: 8, rowTop: 4,
-  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8, wordCols: 2, colGap: 26};
+  ins: [10, 13, 2], prompt: [13.5, 19], indent: 26, choice: [13, 18], choiceIndent: 28, rowMin: 18, rowPad: 5, rowTop: 3,
+  wordH: 32, wordFb: 15, sentH: 64, sentFb: 28, choiceFb: 15, gap: 3, choiceGap: 4, blockGap: 8, wordCols: 2, mixedCols: 2, colGap: 26};
 
 function buildLayout(task, L) {
   L = L || STYLE;
@@ -283,7 +283,8 @@ function buildLayout(task, L) {
   function place(q, m, x0, y0, promptH) {
     const textX = x0 + indent, textW = m.tw, choiceX = textX + L.choiceIndent;
     let yy = y0;
-    if (m.ins) { put(m.ins.lines, textX, yy, L.ins[0], 400, L.ins[1]); yy += m.insH; }
+    if (m.ins) put(m.ins.lines, textX, yy, L.ins[0], 400, L.ins[1]);
+    yy += m.insH + (m.pad || 0);
     put([number + '.'], x0, yy, L.prompt[0], 600, L.prompt[1]);
     put(m.prompt.lines, textX, yy, L.prompt[0], 600, L.prompt[1]);
     yy += promptH + m.gap;
@@ -316,12 +317,13 @@ function buildLayout(task, L) {
     y += m.h;
   }
   // 단어는 좌우 여러 단으로 놓는다(1 2 / 3 4 … 순서).
-  function addWordRows(list) {
-    const cols = L.wordCols || 1;
-    if (cols < 2) { list.forEach(q => addQuestion(q, null)); return; }
+  function addRows(list, cols, insOf) {
+    if (!cols || cols < 2) { list.forEach(q => addQuestion(q, insOf(q))); return; }
     const colW = (PAPER.cw - L.colGap * (cols - 1)) / cols;
     for (let i = 0; i < list.length; i += cols) {
-      const row = list.slice(i, i + cols), ms = row.map(q => measure(q, null, colW));
+      const row = list.slice(i, i + cols), ms = row.map(q => measure(q, insOf(q), colW));
+      const ih = Math.max(...ms.map(m => m.insH));
+      ms.forEach(m => { m.h += ih - m.insH; m.pad = ih - m.insH; });
       const ph = Math.max(...ms.map(m => m.prompt.h)), rowH = Math.max(...ms.map(m => m.h - m.prompt.h)) + ph;
       ensure(rowH);
       row.forEach((q, k) => place(q, ms[k], PAPER.left + k * (colW + L.colGap), y, ph));
@@ -331,22 +333,20 @@ function buildLayout(task, L) {
 
   let part = 1;
   if (words.length) {
-    partHeader('Part ' + part + '. Words (단어)', 'Write the word in English. (영어 단어를 쓰세요)');
+    partHeader('Part ' + part + '. Words (단어)', '영어 단어를 쓰세요.');
     part++;
-    addWordRows(words);
+    addRows(words, L.wordCols, () => null);
   }
   if (mixed.length) {
-    partHeader('Part ' + part + '. Grammar & Sentences (문법·문장)', 'Follow the instruction above each question. (문제마다 위의 지시문을 따르세요)');
-    mixed.forEach(q => addQuestion(q, q.type === 'grammar_choice'
-      ? 'Circle the correct answer. (알맞은 답에 동그라미)'
-      : 'Translate into English. (영어로 옮기세요)'));
+    partHeader('Part ' + part + '. Grammar & Sentences (문법·문장)', '문제마다 위의 지시문을 따르세요.');
+    addRows(mixed, L.mixedCols, q => q.type === 'grammar_choice' ? '알맞은 답에 동그라미' : '영어로 옮기세요');
   }
   return {date: task.date, pages, boxes};
 }
 
 // 저장된 필기를 읽는다. 예전 배치(큰 글자)로 쓴 필기는 문제 칸을 따라 새 배치로 옮긴다.
-const INK_V = 3;
-const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1})};
+const INK_V = 4;
+const INK_STYLES = {1: OLD_STYLE, 2: Object.assign({}, STYLE, {wordCols: 1, mixedCols: 1}), 3: Object.assign({}, STYLE, {mixedCols: 1})};
 async function loadInk(task, layout) {
   const saved = await idbGet('ink:' + task.date);
   const out = layout.pages.map(() => []);
@@ -909,19 +909,37 @@ function scheduleSave() {
   e.saveTimer = setTimeout(() => idbSet('ink:' + e.task.date, {v: INK_V, pages: e.strokes}), 600);
 }
 
+const ERASE_R = 5;   // 지우개 반지름(시험지 단위)
 function attachInk(canvas, pageIndex) {
   let active = null; // {id, stroke}
-  const pos = e => {
+  const raw = e => {
     const r = canvas.getBoundingClientRect();
-    const p = [r2((e.clientX - r.left) / r.width * PAPER.w), r2((e.clientY - r.top) / r.height * PAPER.h)];
-    // 필압은 애플펜슬만 쓴다(마우스·손가락은 고른 굵기). 갑자기 튀지 않게 앞 값과 섞는다.
-    if (e.pointerType === 'pen' && e.pressure > 0) {
-      const last = active && active.stroke && active.stroke.pts[active.stroke.pts.length - 1];
-      const pr = Math.min(1, e.pressure * 1.6);
-      p.push(r2(last && last[2] != null ? last[2] * 0.6 + pr * 0.4 : pr));
-    }
-    return p;
+    return [(e.clientX - r.left) / r.width * PAPER.w, (e.clientY - r.top) / r.height * PAPER.h];
   };
+  const pos = e => raw(e).map(r2);
+  // 펜 점 하나: 손떨림을 줄이려고 앞 점 쪽으로 살짝 당기고, 굵기(0~1)는 빠르면 가늘게·느리면 굵게,
+  // 애플펜슬이면 필압도 섞는다. 만년필로 쓴 것처럼 굵기가 자연스럽게 변한다.
+  function penPoint(e) {
+    const q = raw(e), st = active.stroke, last = st.pts[st.pts.length - 1];
+    const x = st.sx + (q[0] - st.sx) * 0.55, y = st.sy + (q[1] - st.sy) * 0.55;
+    const dt = Math.max(1, e.timeStamp - st.t), v = Math.hypot(q[0] - st.rx, q[1] - st.ry) / dt;
+    let f = 1 / (1 + v * 3);
+    if (e.pointerType === 'pen' && e.pressure > 0) f = f * 0.45 + Math.min(1, e.pressure * 1.7) * 0.55;
+    f = last[2] * 0.75 + f * 0.25;
+    st.sx = x; st.sy = y; st.rx = q[0]; st.ry = q[1]; st.t = e.timeStamp;
+    return [r2(x), r2(y), r2(f)];
+  }
+  // 지우개가 지우는 범위를 점선 원으로 보여준다.
+  const ring = h('div', {class: 'ering'});
+  ring.hidden = true;
+  canvas.parentNode.append(ring);
+  const showRing = e => {
+    const r = canvas.getBoundingClientRect(), d = ERASE_R * 2 * r.width / PAPER.w;
+    ring.style.width = ring.style.height = d + 'px';
+    ring.style.left = (e.clientX - r.left - d / 2) + 'px'; ring.style.top = (e.clientY - r.top - d / 2) + 'px';
+    ring.hidden = false;
+  };
+  canvas.addEventListener('pointerleave', () => { ring.hidden = true; });
   const drawsWith = e => e.pointerType === 'pen' || e.pointerType === 'mouse' || (exam.finger && e.pointerType === 'touch');
 
   // 펜슬이 닿으면 화면이 스크롤되지 않게 막는다(손가락은 그대로 스크롤).
@@ -934,7 +952,6 @@ function attachInk(canvas, pageIndex) {
   canvas.addEventListener('touchmove', guard, {passive: false});
 
   // 부분 지우개: 지우개가 닿은 부분만 지우고, 획의 나머지는 남긴다.
-  const ERASE_R = 5;
   function eraseAt(p) {
     const list = exam.strokes[pageIndex];
     let changed = false;
@@ -970,19 +987,22 @@ function attachInk(canvas, pageIndex) {
     e.preventDefault();
     try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
     const p = pos(e);
-    if (exam.eraser) { active = {id: e.pointerId, erase: true, before: exam.strokes[pageIndex].slice()}; eraseAt(p); return; }
-    active = {id: e.pointerId, stroke: {pts: [p]}};
+    if (exam.eraser) { active = {id: e.pointerId, erase: true, before: exam.strokes[pageIndex].slice()}; showRing(e); eraseAt(p); return; }
+    const q = raw(e);
+    active = {id: e.pointerId, stroke: {pts: [[p[0], p[1], 0.35]], sx: q[0], sy: q[1], rx: q[0], ry: q[1], t: e.timeStamp}};
   });
   canvas.addEventListener('pointermove', e => {
+    if (exam.eraser && (active || e.pointerType !== 'touch' || exam.finger)) showRing(e); else ring.hidden = true;
     if (!active || e.pointerId !== active.id) return;
     e.preventDefault();
     const events = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
     const list = events.length ? events : [e];
     if (active.erase) { list.forEach(ev => eraseAt(pos(ev))); return; }
+    if (!active.stroke) return;
     const pts = active.stroke.pts, ctx = inkCtx(pageIndex);
     ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (const ev of list) {
-      const p = pos(ev), last = pts[pts.length - 1];
+      const p = penPoint(ev), last = pts[pts.length - 1];
       if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 0.25) continue;
       pts.push(p);
       // 쓰는 동안에도 완성본과 같은 곡선으로 그린다(끝점 바로 앞 토막까지).
@@ -997,9 +1017,15 @@ function attachInk(canvas, pageIndex) {
   const finish = e => {
     if (!active || e.pointerId !== active.id) return;
     const a = active; active = null;
-    if (a.erase) { if (a.changed) exam.history.push({type: 'snap', page: pageIndex, before: a.before}); return; }
-    exam.strokes[pageIndex].push(a.stroke);
-    exam.history.push({type: 'add', page: pageIndex, stroke: a.stroke});
+    if (a.erase) { if (e.pointerType !== 'mouse') ring.hidden = true; if (a.changed) exam.history.push({type: 'snap', page: pageIndex, before: a.before}); return; }
+    // 획 끝을 가늘게 뺀다(붓끝처럼). 그리고 저장할 것만 남긴다.
+    const lastP = a.stroke.pts[a.stroke.pts.length - 1];
+    if (Math.hypot(a.stroke.rx - lastP[0], a.stroke.ry - lastP[1]) > 0.25) a.stroke.pts.push([r2(a.stroke.rx), r2(a.stroke.ry), lastP[2]]);
+    const pts = a.stroke.pts, n = pts.length;
+    if (n > 3) [0.2, 0.4, 0.65, 0.85].forEach((k, i) => { const p = pts[n - 1 - i]; if (p && n - 1 - i > 0) p[2] = r2(p[2] * k); });
+    const stroke = {pts};
+    exam.strokes[pageIndex].push(stroke);
+    exam.history.push({type: 'add', page: pageIndex, stroke});
     redrawInk(pageIndex);
     scheduleSave();
   };

@@ -117,3 +117,4 @@ details.more { margin: 26px 4px 0; color: var(--sub); font-size: 14px; }
 details.more summary { cursor: pointer; list-style: none; padding: 6px 0; }
 details.more summary::-webkit-details-marker { display: none; }
 details.more .btns { margin-top: 10px; }
+.ering { position: absolute; border: 1.5px dashed var(--accent); border-radius: 50%; pointer-events: none; box-sizing: border-box; }
