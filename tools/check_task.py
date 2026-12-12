@@ -21,8 +21,12 @@ for f in sorted(root.glob("task_*.json")):
             errs.append("문항 형식: %s" % q.get("id"))
         if q.get("type") == "grammar_choice":
             c = q.get("choices", [])
-            if len(c) != 4 or [x[:2] for x in c] != ["A ", "B ", "C ", "D "] or q["answer"] not in "ABCD" or "____" not in q["prompt"]:
+            if len(c) != 4 or [x[:2] for x in c] != ["A ", "B ", "C ", "D "] or q["answer"] not in "ABCD" or ("____" not in q["prompt"] and not q.get("lc")):
                 errs.append("보기 형식: %s" % q.get("id"))
+    if not old:
+        lc = s.get("lc") or {}
+        if not (3 <= len(lc.get("sentences", [])) <= 5) or not lc.get("steps") or not lc.get("links"): errs.append("LC(study.lc: steps, links, sentences 3~5) 없음")
+        if not (3 <= sum(1 for q in test if q.get("lc")) <= 5): errs.append("LC 확인 문제 3~5개 필요")
     if any(not g.get("words") for g in s.get("grammar", [])): errs.append("문법 단어 뜻(words) 없음")
     if errs: bad += 1; print(f.name, "→", "; ".join(errs))
     else: dates.append(t["date"])

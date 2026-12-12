@@ -130,3 +130,4 @@ details.more .btns { margin-top: 10px; }
 .grow2 .gw span { display: flex; flex-direction: column; }
 .grow2 .gw b { font-size: 17px; font-weight: 600; }
 .grow2 .gw small { font-size: 13px; color: var(--sub); margin-top: 1px; }
+.lnk { color: var(--accent); font-size: 16px; font-weight: 600; text-decoration: none; }

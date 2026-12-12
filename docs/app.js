@@ -146,9 +146,11 @@ const SECTIONS = [
   {key: 'words_basic', title: '왕기초 영단어', short: '왕기초'},
   {key: 'words_noraengi', title: '노랭이', short: '노랭이'},
   {key: 'sentences', title: '기초 문장', short: '문장'},
-  {key: 'grammar', title: '기초 문법', short: '문법'}
+  {key: 'grammar', title: '기초 문법', short: '문법'},
+  {key: 'lc', title: 'LC 듣기', short: 'LC'}
 ];
-const sectionItems = (task, key) => ((task.study || {})[key]) || [];
+// LC는 {minutes, steps, links, sentences} 묶음이라 개수는 따라 말할 문장 수로 센다.
+const sectionItems = (task, key) => { const v = (task.study || {})[key]; return key === 'lc' ? ((v && v.sentences) || []) : (v || []); };
 const sectionsOf = task => SECTIONS.filter(s => sectionItems(task, s.key).length > 0);
 const stateOf = date => store.states[date] || {studied: [], submitted: false};
 const isStudied = (date, key) => stateOf(date).studied.includes(key);
@@ -357,7 +359,7 @@ function buildLayout(task, L) {
   }
   if (mixed.length) {
     partHeader('Part ' + part + '. Grammar & Sentences (문법·문장)', '문제마다 위의 지시문을 따르세요.');
-    addRows(mixed, L.mixedCols, q => q.type === 'grammar_choice' ? '알맞은 답에 동그라미' : '영어로 옮기세요');
+    addRows(mixed, L.mixedCols, q => q.lc ? 'LC 확인: 알맞은 것에 동그라미' : q.type === 'grammar_choice' ? '알맞은 답에 동그라미' : '영어로 옮기세요');
   }
   return {date: task.date, pages, boxes};
 }
@@ -550,7 +552,7 @@ function renderPageCanvas(layout, index, strokes, pxWidth, result, recognized) {
 }
 
 // ───────────────────────── PDF 만들기 (쪽마다 JPEG 한 장) ─────────────────────────
-const APP_VERSION = 'v15';   // 화면에 보이는 버전(올릴 때마다 올린다)
+const APP_VERSION = 'v16';   // 화면에 보이는 버전(올릴 때마다 올린다)
 const PDF_PX = 1785;   // 쪽 가로 픽셀(A4 기준 약 216dpi)
 function dataURLBytes(url) {
   const bin = atob(url.split(',')[1]);
@@ -776,7 +778,7 @@ function homeView() {
       h('div', {class: 'btns'},
         h('button', {class: 'btn', onclick: () => go('study', {date: task.date})}, '공부하기'),
         h('button', {class: 'btn primary', disabled: !complete, onclick: () => openExam(task)}, submitted ? '시험지 다시 열기' : '시험 보기')),
-      !complete && h('div', {class: 'sub', style: 'margin-top:12px'}, '네 섹션을 모두 "다 봤어요"로 체크하면 시험 보기가 열려요.')));
+      !complete && h('div', {class: 'sub', style: 'margin-top:12px'}, '섹션을 모두 "다 봤어요"로 체크하면 시험 보기가 열려요.')));
   } else {
     root.append(h('div', {class: 'card'}, h('div', {class: 'label'}, '오늘의 과제'), h('div', {class: 'sub'}, '아직 과제가 없어요. 인터넷에 연결된 상태로 앱을 다시 열면 오늘 과제가 자동으로 들어와요.')));
   }
@@ -865,6 +867,16 @@ function studyView() {
         ko,
         h('span', {class: 'ex'}, w.ex ? [w.ex, w.ex_ko && h('small', null, w.ex_ko)] : ''));
     })));
+  } else if (sec.key === 'lc') {
+    const lc = task.study.lc;
+    root.append(h('div', {class: 'list'},
+      h('div', {class: 'grow2'},
+        h('h3', null, (lc.title || '오늘의 LC') + (lc.minutes ? ' · ' + lc.minutes + '분' : '')),
+        (lc.steps || []).length ? h('ul', {class: 'pts'}, lc.steps.map(x => h('li', null, x))) : null,
+        (lc.links || []).map(l => h('div', {style: 'margin:8px 0'}, h('a', {href: l.url, target: '_blank', rel: 'noopener', class: 'lnk'}, l.label + ' ↗')))),
+      h('div', {class: 'grow2', style: 'padding-bottom:6px'}, h('h3', null, '따라 말하기 · 받아쓰기'),
+        h('p', null, '소리 내어 세 번씩 따라 말한 뒤, 뜻만 보고 옆에 펜슬로 받아써 보세요.')),
+      items.map((x, i) => h('div', {class: 'srow'}, h('span', {class: 'n'}, i + 1), h('div', null, h('div', {class: 'en'}, x.en), h('div', {class: 'ko'}, x.ko))))));
   } else if (sec.key === 'sentences') {
     root.append(h('div', {class: 'list'}, items.map((x, i) => h('div', {class: 'srow'},
       h('span', {class: 'n'}, i + 1), h('div', null, h('div', {class: 'en'}, x.en), h('div', {class: 'ko'}, x.ko))))));
@@ -893,7 +905,7 @@ function studyView() {
       const next = secs.find(s => !isStudied(task.date, s.key));
       if (!studied && next) go('study', {date: task.date, sec: next.key, hide: view.hide}); else render();
     }}, studied ? '다 봤어요 (체크됨)' : '다 봤어요'),
-    studyComplete(task) ? h('div', {class: 'sub', style: 'margin-top:10px;color:var(--accent)'}, '네 섹션을 모두 봤어요. 홈으로 돌아가면 "시험 보기"가 열려 있어요.')
+    studyComplete(task) ? h('div', {class: 'sub', style: 'margin-top:10px;color:var(--accent)'}, '섹션을 모두 봤어요. 홈으로 돌아가면 "시험 보기"가 열려 있어요.')
       : studied && h('div', {class: 'sub', style: 'margin-top:10px'}, '다시 누르면 체크가 풀려요.')));
   return root;
 }

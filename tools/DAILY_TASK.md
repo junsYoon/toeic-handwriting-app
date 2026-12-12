@@ -24,7 +24,7 @@
   같은 단어의 다른 모양은 하나도 빠짐없이, 품사가 다르면 뜻 뒤에 (명사)·(동사)·(형용사)·(부사)를 붙인다.
   예문 3개에 나오는 단어도 전부 훑어, 입문자가 모를 만한 것은 모두 넣는다(쉬워 보이는 today, at, every 같은 것도). 개수 제한 없음), `examples` 3개(`{"en", "ko", "note"}`: 영어 문장, 해석, 필요하면 한 줄 짚기)로 쓴다.
 - `study.sentences` 15개: 그날 단어를 쓰는 5~8단어짜리 쉬운 문장. `study.grammar` 4개: 기초 문법, 제목·설명·예문 3개.
-- `test` 40문항: `word_write` 18개(기초 11 + 빈출 7 안팎), `grammar_choice` 10개, `sentence` 12개.
+- `test` 40문항: `word_write` 18개(기초 11 + 빈출 7 안팎), `grammar_choice` 10개, `sentence` 9개, LC 확인 3개(아래 LC 참고).
   id는 q1~q40. 문법 보기는 `"A …"`~`"D …"` 4개, 빈칸은 `____`, 정답 위치는 고르게.
   시험 문항은 그날 `study`에 나온 것만 낸다(복습 문항 제외).
 - 수준: 토익 입문. 학습자가 손으로 쓰는 시험이라 답은 짧게.
@@ -63,7 +63,27 @@
   어디를 보고 푸는지, `points`는 풀이 순서와 함정, `examples` 3개는 실제 유형의 예제 문장(빈칸을 채운 문장)과 해석, `note`에 정답 근거.
 - 유형은 하루에 Part 5 세 가지 + Part 6 한 가지를 돌아가며 다룬다. Part 5: 품사 자리, 동사 형태(시제·태·수 일치), 대명사,
   전치사/접속사 구별, 관계사, 비교, 어휘(동사·명사·형용사·부사), 짝 표현. Part 6: 문맥에 맞는 시제, 접속부사(however/therefore/in addition), 문맥 어휘, 알맞은 문장 고르기.
-- `test` 40문항: `word_write` 16개, `grammar_choice` 16개, `sentence` 8개.
+- `test` 40문항: `word_write` 16개, `grammar_choice` 16개, `sentence` 5개, LC 확인 3개.
   `grammar_choice` 16개 중 12개는 Part 5 유형(한 문장 빈칸), 4개는 Part 6 유형(`prompt`에 2~3문장짜리 짧은 지문을 쓰고 빈칸 하나).
   문장과 보기는 실제 토익처럼 비즈니스 상황(공지, 이메일, 광고, 회의)으로, 길이는 Part 5 한 문장 12~18단어.
 - 전날 틀린 유형은 같은 유형의 새 문제로 다시 낸다(`review: true`).
+
+## LC 듣기 (매일 20~25분)
+
+음원은 앱에 넣지 않는다(저작권). 그날 들을 자료의 링크와 할 일, 따라 말할 문장을 `study.lc`에 넣는다.
+
+```
+"lc": {"title": "…", "minutes": 20, "steps": ["할 일 (몇 분)", …],
+       "links": [{"label": "…", "url": "…"}], "sentences": [{"en": "…", "ko": "…"}, … 3~5개]}
+```
+
+- **1~2주 (Day 1~14)**: Part 1 사진 묘사 6문항 + Part 2 의문문 핵심 10문항 쉐도잉. 20분.
+  링크: YBM북스 학습자료실 ETS 기출입문서 LC MP3 PART 1~2 — https://www.ybmbooks.com/book-detail?id=2920
+- **3~4주 (Day 15~28)**: Part 2 우회 답변·평서문 + Part 3·4 짧은 지문 하루 2지문(6문항) 끊어 듣기·패러프레이징. 25분. 링크는 같은 자료실의 해당 파트.
+- **5~8주 (Day 29~56)**: Part 1~4 기출 하루 15~20문항 실전 + 틀린 문제 스크립트 쉐도잉. 25분.
+  링크: YBM Books 유튜브 ETS 1000 Vol.5 LC 해설 재생목록 — https://www.youtube.com/playlist?list=PL2mUKRt8sXvgPMMWJYEbsTxgbu5ujmHxh
+- `sentences` 3~5개는 그 파트에서 자주 나오는 꼴의 문장을 직접 쓴다(교재 문장을 그대로 베끼지 않는다). Part 2는 "질문 — 대답" 한 쌍을 한 문장으로.
+- `steps`는 3~4줄, 줄마다 걸리는 시간을 괄호로 적고 합이 `minutes`와 맞게.
+- 시험의 LC 확인 3~5문항은 `grammar_choice`에 `"lc": true`를 붙여 낸다: 의문문 매칭(`prompt`가 질문, 보기가 대답 4개)이나
+  스크립트 빈칸(그날 `sentences`에서 한 단어를 비우고 보기 4개). 그날 `sentences`에 나온 것만 낸다.
+  LC 문항 수만큼 영작(`sentence`)을 줄여 40문항을 유지한다.
