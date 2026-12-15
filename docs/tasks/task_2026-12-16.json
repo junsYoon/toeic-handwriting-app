@@ -1,0 +1,1198 @@
+{
+ "date": "2026-12-16",
+ "day": 5,
+ "study": {
+  "words_basic": [
+   {
+    "en": "question",
+    "ko": "질문",
+    "ex": "I have a question.",
+    "ex_ko": "나는 질문이 하나 있다."
+   },
+   {
+    "en": "problem",
+    "ko": "문제",
+    "ex": "We have a small problem.",
+    "ex_ko": "우리는 작은 문제가 있다."
+   },
+   {
+    "en": "mistake",
+    "ko": "실수",
+    "ex": "I made a mistake.",
+    "ex_ko": "나는 실수를 했다."
+   },
+   {
+    "en": "sorry",
+    "ko": "미안한",
+    "ex": "I am sorry for the delay.",
+    "ex_ko": "지연되어 죄송합니다."
+   },
+   {
+    "en": "thank",
+    "ko": "감사하다",
+    "ex": "Thank you for your help.",
+    "ex_ko": "도와주셔서 감사합니다."
+   },
+   {
+    "en": "welcome",
+    "ko": "환영하다",
+    "ex": "Welcome to our store.",
+    "ex_ko": "우리 가게에 오신 것을 환영합니다."
+   },
+   {
+    "en": "kind",
+    "ko": "친절한",
+    "ex": "The staff is very kind.",
+    "ex_ko": "직원들이 아주 친절하다."
+   },
+   {
+    "en": "happy",
+    "ko": "기쁜",
+    "ex": "I am happy to help you.",
+    "ex_ko": "도와드리게 되어 기쁩니다."
+   },
+   {
+    "en": "angry",
+    "ko": "화난",
+    "ex": "The customer was angry.",
+    "ex_ko": "그 고객은 화가 났다."
+   },
+   {
+    "en": "wrong",
+    "ko": "잘못된",
+    "ex": "I got the wrong size.",
+    "ex_ko": "나는 잘못된 크기를 받았다."
+   },
+   {
+    "en": "right",
+    "ko": "올바른",
+    "ex": "Is this the right address?",
+    "ex_ko": "이것이 올바른 주소인가요?"
+   },
+   {
+    "en": "broken",
+    "ko": "고장 난",
+    "ex": "The screen is broken.",
+    "ex_ko": "화면이 고장 났다."
+   },
+   {
+    "en": "return",
+    "ko": "반품하다",
+    "ex": "I want to return this item.",
+    "ex_ko": "나는 이 물건을 반품하고 싶다."
+   },
+   {
+    "en": "exchange",
+    "ko": "교환하다",
+    "ex": "Can I exchange this shirt?",
+    "ex_ko": "이 셔츠를 교환할 수 있나요?"
+   },
+   {
+    "en": "fix",
+    "ko": "고치다",
+    "ex": "We will fix the problem.",
+    "ex_ko": "우리가 그 문제를 고치겠습니다."
+   },
+   {
+    "en": "explain",
+    "ko": "설명하다",
+    "ex": "Please explain the problem.",
+    "ex_ko": "그 문제를 설명해 주세요."
+   },
+   {
+    "en": "listen",
+    "ko": "듣다",
+    "ex": "Please listen carefully.",
+    "ex_ko": "주의 깊게 들어 주세요."
+   },
+   {
+    "en": "speak",
+    "ko": "말하다",
+    "ex": "Can I speak to the manager?",
+    "ex_ko": "관리자와 이야기할 수 있나요?"
+   },
+   {
+    "en": "contact",
+    "ko": "연락하다",
+    "ex": "Please contact us by email.",
+    "ex_ko": "이메일로 우리에게 연락해 주세요."
+   },
+   {
+    "en": "reply",
+    "ko": "답장",
+    "ex": "Thank you for your reply.",
+    "ex_ko": "답장해 주셔서 감사합니다."
+   },
+   {
+    "en": "item",
+    "ko": "물건",
+    "ex": "This item is on sale.",
+    "ex_ko": "이 물건은 할인 중이다."
+   },
+   {
+    "en": "staff",
+    "ko": "직원들",
+    "ex": "The staff is very busy.",
+    "ex_ko": "직원들이 아주 바쁘다."
+   },
+   {
+    "en": "counter",
+    "ko": "계산대",
+    "ex": "Please pay at the counter.",
+    "ex_ko": "계산대에서 계산해 주세요."
+   },
+   {
+    "en": "line",
+    "ko": "줄",
+    "ex": "Please wait in line.",
+    "ex_ko": "줄을 서서 기다려 주세요."
+   },
+   {
+    "en": "card",
+    "ko": "카드",
+    "ex": "Can I pay by card?",
+    "ex_ko": "카드로 계산할 수 있나요?"
+   },
+   {
+    "en": "cash",
+    "ko": "현금",
+    "ex": "I paid in cash.",
+    "ex_ko": "나는 현금으로 계산했다."
+   },
+   {
+    "en": "money",
+    "ko": "돈",
+    "ex": "I got my money back.",
+    "ex_ko": "나는 돈을 돌려받았다."
+   },
+   {
+    "en": "minute",
+    "ko": "분",
+    "ex": "Please wait five minutes.",
+    "ex_ko": "5분만 기다려 주세요."
+   },
+   {
+    "en": "hour",
+    "ko": "시간",
+    "ex": "The store opens in an hour.",
+    "ex_ko": "가게는 한 시간 뒤에 연다."
+   },
+   {
+    "en": "again",
+    "ko": "다시",
+    "ex": "Please try again later.",
+    "ex_ko": "나중에 다시 시도해 주세요."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "complaint",
+    "ko": "불만",
+    "ex": "We received a complaint.",
+    "ex_ko": "우리는 불만을 접수했다."
+   },
+   {
+    "en": "complain",
+    "ko": "불평하다",
+    "ex": "He complained about the service.",
+    "ex_ko": "그는 서비스에 대해 불평했다."
+   },
+   {
+    "en": "refund",
+    "ko": "환불",
+    "ex": "I would like a refund.",
+    "ex_ko": "환불을 받고 싶습니다."
+   },
+   {
+    "en": "apologize",
+    "ko": "사과하다",
+    "ex": "We apologize for the delay.",
+    "ex_ko": "지연에 대해 사과드립니다."
+   },
+   {
+    "en": "inquiry",
+    "ko": "문의",
+    "ex": "Thank you for your inquiry.",
+    "ex_ko": "문의해 주셔서 감사합니다."
+   },
+   {
+    "en": "respond",
+    "ko": "응답하다",
+    "ex": "We will respond within a day.",
+    "ex_ko": "하루 안에 응답하겠습니다."
+   },
+   {
+    "en": "resolve",
+    "ko": "해결하다",
+    "ex": "We resolved the problem quickly.",
+    "ex_ko": "우리는 그 문제를 빨리 해결했다."
+   },
+   {
+    "en": "satisfied",
+    "ko": "만족한",
+    "ex": "The customer was satisfied.",
+    "ex_ko": "그 고객은 만족했다."
+   },
+   {
+    "en": "satisfaction",
+    "ko": "만족",
+    "ex": "Customer satisfaction is important.",
+    "ex_ko": "고객 만족은 중요하다."
+   },
+   {
+    "en": "feedback",
+    "ko": "의견",
+    "ex": "Please give us your feedback.",
+    "ex_ko": "의견을 보내 주세요."
+   },
+   {
+    "en": "representative",
+    "ko": "담당 직원",
+    "ex": "A representative will call you.",
+    "ex_ko": "담당 직원이 전화드릴 것입니다."
+   },
+   {
+    "en": "warranty",
+    "ko": "보증",
+    "ex": "The warranty is for one year.",
+    "ex_ko": "보증 기간은 1년이다."
+   },
+   {
+    "en": "defective",
+    "ko": "결함 있는",
+    "ex": "The product was defective.",
+    "ex_ko": "그 제품은 결함이 있었다."
+   },
+   {
+    "en": "damaged",
+    "ko": "손상된",
+    "ex": "The box arrived damaged.",
+    "ex_ko": "상자가 손상된 채 도착했다."
+   },
+   {
+    "en": "replacement",
+    "ko": "교체품",
+    "ex": "We will send a replacement.",
+    "ex_ko": "교체품을 보내 드리겠습니다."
+   },
+   {
+    "en": "delay",
+    "ko": "지연",
+    "ex": "Sorry for the delay.",
+    "ex_ko": "지연되어 죄송합니다."
+   },
+   {
+    "en": "inconvenience",
+    "ko": "불편",
+    "ex": "We are sorry for the inconvenience.",
+    "ex_ko": "불편을 드려 죄송합니다."
+   },
+   {
+    "en": "assist",
+    "ko": "돕다",
+    "ex": "How can I assist you?",
+    "ex_ko": "어떻게 도와드릴까요?"
+   },
+   {
+    "en": "request",
+    "ko": "요청",
+    "ex": "We received your request.",
+    "ex_ko": "우리는 당신의 요청을 받았다."
+   },
+   {
+    "en": "polite",
+    "ko": "공손한",
+    "ex": "The staff was very polite.",
+    "ex_ko": "직원들이 아주 공손했다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have a question.",
+    "ko": "나는 질문이 하나 있다."
+   },
+   {
+    "en": "The customer was angry.",
+    "ko": "그 고객은 화가 났다."
+   },
+   {
+    "en": "I want to return this item.",
+    "ko": "나는 이 물건을 반품하고 싶다."
+   },
+   {
+    "en": "Please wait in line.",
+    "ko": "줄을 서서 기다려 주세요."
+   },
+   {
+    "en": "There is a problem with my order.",
+    "ko": "내 주문에 문제가 있다."
+   },
+   {
+    "en": "We apologize for the delay.",
+    "ko": "지연에 대해 사과드립니다."
+   },
+   {
+    "en": "I would like a refund.",
+    "ko": "환불을 받고 싶습니다."
+   },
+   {
+    "en": "The product was defective.",
+    "ko": "그 제품은 결함이 있었다."
+   },
+   {
+    "en": "Please contact us by email.",
+    "ko": "이메일로 우리에게 연락해 주세요."
+   },
+   {
+    "en": "We will send a replacement.",
+    "ko": "교체품을 보내 드리겠습니다."
+   },
+   {
+    "en": "These items are on sale.",
+    "ko": "이 물건들은 할인 중이다."
+   },
+   {
+    "en": "Thank you for your feedback.",
+    "ko": "의견을 주셔서 감사합니다."
+   },
+   {
+    "en": "Can I pay by card?",
+    "ko": "카드로 계산할 수 있나요?"
+   },
+   {
+    "en": "The staff was very polite.",
+    "ko": "직원들이 아주 공손했다."
+   },
+   {
+    "en": "We resolved the problem quickly.",
+    "ko": "우리는 그 문제를 빨리 해결했다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "be동사 과거형 (was / were)",
+    "explain": "am, is의 과거는 was, are의 과거는 were입니다. '~이었다, ~에 있었다'라는 뜻으로, 지난 일의 상태를 말할 때 씁니다.\n토익에서는 yesterday, last week 같은 과거 표시와 주어의 수를 함께 봐야 합니다. 주어가 단수이면 was, 복수이면 were를 고르세요.",
+    "points": [
+     "I / he / she / it / 단수 명사 + was",
+     "you / we / they / 복수 명사 + were",
+     "부정: was not(wasn't), were not(weren't)",
+     "의문문: Was / Were + 주어 ~?",
+     "과거 표시와 함께: yesterday, last week, ~ ago"
+    ],
+    "examples": [
+     {
+      "en": "The customer was angry yesterday.",
+      "ko": "그 고객은 어제 화가 났다.",
+      "note": "단수 주어 + 과거 → was"
+     },
+     {
+      "en": "The boxes were damaged.",
+      "ko": "그 상자들은 손상되어 있었다.",
+      "note": "복수 주어 → were"
+     },
+     {
+      "en": "The product was not defective.",
+      "ko": "그 제품은 결함이 없었다.",
+      "note": "부정은 was 뒤에 not"
+     }
+    ],
+    "words": [
+     {
+      "en": "am",
+      "ko": "~이다 (I와 함께)"
+     },
+     {
+      "en": "is",
+      "ko": "~이다 (단수)"
+     },
+     {
+      "en": "are",
+      "ko": "~이다 (복수)"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다 (단수)"
+     },
+     {
+      "en": "were",
+      "ko": "~이었다 (복수)"
+     },
+     {
+      "en": "was not",
+      "ko": "~이 아니었다"
+     },
+     {
+      "en": "wasn't",
+      "ko": "was not의 줄임말"
+     },
+     {
+      "en": "were not",
+      "ko": "~이 아니었다 (복수)"
+     },
+     {
+      "en": "weren't",
+      "ko": "were not의 줄임말"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "it",
+      "ko": "그것은"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "they",
+      "ko": "그들은"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "customer",
+      "ko": "고객"
+     },
+     {
+      "en": "angry",
+      "ko": "화난"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last week",
+      "ko": "지난주"
+     },
+     {
+      "en": "ago",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "boxes",
+      "ko": "상자들"
+     },
+     {
+      "en": "damaged",
+      "ko": "손상된"
+     },
+     {
+      "en": "product",
+      "ko": "제품"
+     },
+     {
+      "en": "defective",
+      "ko": "결함 있는"
+     }
+    ]
+   },
+   {
+    "title": "There is / There are (~이 있다)",
+    "explain": "'~이 있다'라고 처음 알려 줄 때 There is나 There are로 문장을 시작합니다. 이때 there는 '거기'라는 뜻이 없고, 진짜 주어는 be동사 뒤에 오는 명사입니다.\n그래서 동사는 뒤의 명사에 맞춥니다. 뒤가 단수이면 is, 복수이면 are입니다. 토익에서는 이 수 일치를 자주 묻습니다.",
+    "points": [
+     "There is + 단수 명사: There is a problem.",
+     "There are + 복수 명사: There are two questions.",
+     "과거: There was / There were",
+     "부정: There is not(isn't) / There are not(aren't)",
+     "의문문: Is there ~? / Are there ~?"
+    ],
+    "examples": [
+     {
+      "en": "There is a problem with my order.",
+      "ko": "내 주문에 문제가 있다.",
+      "note": "a problem 단수 → is"
+     },
+     {
+      "en": "There are many people in line.",
+      "ko": "줄에 사람이 많이 있다.",
+      "note": "people 복수 → are"
+     },
+     {
+      "en": "Is there a restroom on this floor?",
+      "ko": "이 층에 화장실이 있나요?",
+      "note": "의문문은 Is가 앞으로"
+     }
+    ],
+    "words": [
+     {
+      "en": "there is",
+      "ko": "~이 있다 (단수)"
+     },
+     {
+      "en": "there are",
+      "ko": "~이 있다 (복수)"
+     },
+     {
+      "en": "there was",
+      "ko": "~이 있었다 (단수)"
+     },
+     {
+      "en": "there were",
+      "ko": "~이 있었다 (복수)"
+     },
+     {
+      "en": "isn't",
+      "ko": "is not의 줄임말"
+     },
+     {
+      "en": "aren't",
+      "ko": "are not의 줄임말"
+     },
+     {
+      "en": "is there",
+      "ko": "~이 있나요?"
+     },
+     {
+      "en": "are there",
+      "ko": "~들이 있나요?"
+     },
+     {
+      "en": "a",
+      "ko": "하나의"
+     },
+     {
+      "en": "problem",
+      "ko": "문제"
+     },
+     {
+      "en": "two",
+      "ko": "둘"
+     },
+     {
+      "en": "questions",
+      "ko": "질문들"
+     },
+     {
+      "en": "with",
+      "ko": "~에, ~와 함께"
+     },
+     {
+      "en": "my",
+      "ko": "나의"
+     },
+     {
+      "en": "order",
+      "ko": "주문"
+     },
+     {
+      "en": "many",
+      "ko": "많은"
+     },
+     {
+      "en": "people",
+      "ko": "사람들"
+     },
+     {
+      "en": "in line",
+      "ko": "줄에 서서"
+     },
+     {
+      "en": "restroom",
+      "ko": "화장실"
+     },
+     {
+      "en": "on",
+      "ko": "~에"
+     },
+     {
+      "en": "this",
+      "ko": "이"
+     },
+     {
+      "en": "floor",
+      "ko": "층"
+     }
+    ]
+   },
+   {
+    "title": "지시어: this / that / these / those",
+    "explain": "가까이 있는 것은 this(이것), 멀리 있는 것은 that(저것)으로 가리킵니다. 여러 개이면 this는 these, that은 those로 바뀝니다.\n명사 앞에 붙여 쓸 때도 수를 맞춰야 합니다. this item, these items처럼 단수 명사 앞에는 this / that, 복수 명사 앞에는 these / those가 옵니다. 토익에서는 뒤 명사의 -s를 보고 고르게 합니다.",
+    "points": [
+     "this + 단수 명사: this item (이 물건)",
+     "these + 복수 명사: these items (이 물건들)",
+     "that + 단수 명사: that counter (저 계산대)",
+     "those + 복수 명사: those boxes (저 상자들)",
+     "혼자서도 쓴다: This is my receipt. / These are on sale."
+    ],
+    "examples": [
+     {
+      "en": "I want to return this item.",
+      "ko": "나는 이 물건을 반품하고 싶다.",
+      "note": "item 단수 → this"
+     },
+     {
+      "en": "These items are on sale.",
+      "ko": "이 물건들은 할인 중이다.",
+      "note": "items 복수 → These, 동사도 are"
+     },
+     {
+      "en": "Please pay at that counter.",
+      "ko": "저 계산대에서 계산해 주세요.",
+      "note": "counter 단수 → that"
+     }
+    ],
+    "words": [
+     {
+      "en": "this",
+      "ko": "이, 이것 (단수)"
+     },
+     {
+      "en": "these",
+      "ko": "이, 이것들 (복수)"
+     },
+     {
+      "en": "that",
+      "ko": "저, 저것 (단수)"
+     },
+     {
+      "en": "those",
+      "ko": "저, 저것들 (복수)"
+     },
+     {
+      "en": "item",
+      "ko": "물건"
+     },
+     {
+      "en": "items",
+      "ko": "물건들"
+     },
+     {
+      "en": "counter",
+      "ko": "계산대"
+     },
+     {
+      "en": "boxes",
+      "ko": "상자들"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "are",
+      "ko": "~이다 (복수)"
+     },
+     {
+      "en": "my",
+      "ko": "나의"
+     },
+     {
+      "en": "receipt",
+      "ko": "영수증"
+     },
+     {
+      "en": "on sale",
+      "ko": "할인 중인"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "want to",
+      "ko": "~하고 싶다"
+     },
+     {
+      "en": "return",
+      "ko": "반품하다"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "pay",
+      "ko": "계산하다"
+     },
+     {
+      "en": "at",
+      "ko": "~에서"
+     }
+    ]
+   },
+   {
+    "title": "명령문: (Please +) 동사원형",
+    "explain": "상대에게 '~하세요'라고 말할 때는 주어 없이 동사원형으로 문장을 시작합니다. 앞이나 뒤에 please를 붙이면 공손한 부탁이 됩니다.\n토익 안내문과 Part 5에 아주 자주 나옵니다. Please 바로 뒤 빈칸은 항상 동사원형입니다. '~하지 마세요'는 Do not(Don't) + 동사원형으로 씁니다.",
+    "points": [
+     "동사원형으로 시작: Wait here. / Contact us by email.",
+     "Please + 동사원형: Please wait in line.",
+     "Please 뒤에 -s, -ed, -ing는 올 수 없다: Please waits (X)",
+     "부정: Do not(Don't) + 동사원형 → Do not touch the screen.",
+     "be동사 명령문: Be + 형용사 → Please be polite."
+    ],
+    "examples": [
+     {
+      "en": "Please wait in line.",
+      "ko": "줄을 서서 기다려 주세요.",
+      "note": "Please + 원형 wait"
+     },
+     {
+      "en": "Please contact us by email.",
+      "ko": "이메일로 우리에게 연락해 주세요.",
+      "note": "Please + 원형 contact"
+     },
+     {
+      "en": "Do not touch the screen.",
+      "ko": "화면을 만지지 마세요.",
+      "note": "Do not + 원형 touch"
+     }
+    ],
+    "words": [
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "wait",
+      "ko": "기다리다"
+     },
+     {
+      "en": "waits",
+      "ko": "기다린다 (단수 주어)"
+     },
+     {
+      "en": "contact",
+      "ko": "연락하다"
+     },
+     {
+      "en": "touch",
+      "ko": "만지다"
+     },
+     {
+      "en": "be",
+      "ko": "~이 되다, ~하게 있다"
+     },
+     {
+      "en": "do not",
+      "ko": "~하지 마세요"
+     },
+     {
+      "en": "don't",
+      "ko": "do not의 줄임말"
+     },
+     {
+      "en": "here",
+      "ko": "여기"
+     },
+     {
+      "en": "us",
+      "ko": "우리에게"
+     },
+     {
+      "en": "by",
+      "ko": "~로 (수단)"
+     },
+     {
+      "en": "email",
+      "ko": "이메일"
+     },
+     {
+      "en": "in line",
+      "ko": "줄에 서서"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "screen",
+      "ko": "화면"
+     },
+     {
+      "en": "polite",
+      "ko": "공손한"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사 + Part 2 의문문 (How / Why)",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 두 사람이 서로 무엇을 하는지(talking, handing, shaking hands)에 집중한다. (5분)",
+    "Part 2 음원에서 How, Why로 시작하는 질문 10개를 듣고, How 뒤에 붙는 말(How much / How long / How can)을 받아 적는다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A woman is talking to a customer.",
+     "ko": "여자가 고객에게 이야기하고 있다."
+    },
+    {
+     "en": "A man is handing a receipt to her.",
+     "ko": "남자가 그녀에게 영수증을 건네고 있다."
+    },
+    {
+     "en": "How can I help you? — I'd like a refund.",
+     "ko": "어떻게 도와드릴까요? — 환불을 받고 싶어요."
+    },
+    {
+     "en": "How much is this item? — It's ten dollars.",
+     "ko": "이 물건은 얼마인가요? — 10달러예요."
+    },
+    {
+     "en": "Why was the order late? — There was a delay.",
+     "ko": "주문이 왜 늦었나요? — 지연이 있었어요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "질문",
+   "answer": "question"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "실수",
+   "answer": "mistake"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "친절한",
+   "answer": "kind"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "잘못된",
+   "answer": "wrong"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "고장 난",
+   "answer": "broken"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "반품하다",
+   "answer": "return"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "설명하다",
+   "answer": "explain"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "연락하다",
+   "answer": "contact"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "현금",
+   "answer": "cash"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "다시",
+   "answer": "again"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "불만",
+   "answer": "complaint"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "환불",
+   "answer": "refund"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "사과하다",
+   "answer": "apologize"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "해결하다",
+   "answer": "resolve"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "지연",
+   "answer": "delay"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "요청",
+   "answer": "request"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "전략",
+   "answer": "strategy",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "설문 조사",
+   "answer": "survey",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "The customer ____ angry yesterday.",
+   "choices": [
+    "A is",
+    "B were",
+    "C are",
+    "D was"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The boxes ____ damaged last week.",
+   "choices": [
+    "A were",
+    "B was",
+    "C is",
+    "D be"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "There ____ a problem with my order.",
+   "choices": [
+    "A are",
+    "B is",
+    "C were",
+    "D have"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "There ____ many people in line.",
+   "choices": [
+    "A is",
+    "B was",
+    "C are",
+    "D has"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I want to return ____ item.",
+   "choices": [
+    "A these",
+    "B those",
+    "C this",
+    "D them"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "____ items are on sale.",
+   "choices": [
+    "A This",
+    "B That",
+    "C It",
+    "D These"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "Please ____ in line.",
+   "choices": [
+    "A wait",
+    "B waits",
+    "C waited",
+    "D waiting"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "Please ____ us by email.",
+   "choices": [
+    "A contacts",
+    "B contact",
+    "C contacted",
+    "D contacting"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "Do not ____ the screen.",
+   "choices": [
+    "A touches",
+    "B touching",
+    "C touched",
+    "D touch"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "The prices of this brand ____ very high.",
+   "choices": [
+    "A is",
+    "B are",
+    "C has",
+    "D was"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "나는 질문이 하나 있다.",
+   "answer": "I have a question."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "그 고객은 화가 났다.",
+   "answer": "The customer was angry."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "줄을 서서 기다려 주세요.",
+   "answer": "Please wait in line."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "환불을 받고 싶습니다.",
+   "answer": "I would like a refund."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "그 제품은 결함이 있었다.",
+   "answer": "The product was defective."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "이 물건들은 할인 중이다.",
+   "answer": "These items are on sale."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "카드로 계산할 수 있나요?",
+   "answer": "Can I pay by card?"
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "지난달에 판매량이 늘었다.",
+   "answer": "Sales increased last month.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "How can I help you?",
+   "choices": [
+    "A It's ten dollars.",
+    "B There was a delay.",
+    "C I'd like a refund.",
+    "D Yes, I can."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "How much is this item?",
+   "choices": [
+    "A It's ten dollars.",
+    "B By card.",
+    "C In an hour.",
+    "D I'd like a refund."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "A woman is ____ to a customer.",
+   "choices": [
+    "A talk",
+    "B talking",
+    "C talked",
+    "D talks"
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A man is ____ a receipt to her.",
+   "choices": [
+    "A hand",
+    "B hands",
+    "C handed",
+    "D handing"
+   ],
+   "answer": "D",
+   "lc": true
+  }
+ ]
+}
