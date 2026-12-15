@@ -47,7 +47,10 @@ function dotted(s) {
   if (!d) return s;
   return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate()) + ' (' + WD[d.getDay()] + ')';
 }
-const today = () => ymd(new Date());
+// 하루는 새벽 4시에 바뀐다(0~4시는 아직 전날). 과제 파일은 그 전(새벽 3시쯤)에 올라온다.
+const DAY_START_HOUR = 4;
+const appNow = () => new Date(Date.now() - DAY_START_HOUR * 3600 * 1000);
+const today = () => ymd(appNow());
 
 // ───────────────────────── 저장소 ─────────────────────────
 // 작은 데이터(과제, 진행, 결과)는 localStorage, 큰 데이터(손글씨, PDF)는 IndexedDB.
@@ -124,7 +127,7 @@ const isPreview = date => !!preview && preview.date === date;
 const taskOf = date => isPreview(date) ? preview : store.tasks[date];
 const inkKey = date => (isPreview(date) ? 'pvink:' : 'ink:') + date;
 async function openPreview() {
-  const d = new Date(); d.setDate(d.getDate() + 1);
+  const d = appNow(); d.setDate(d.getDate() + 1);
   const date = ymd(d);
   if (store.tasks[date]) { preview = null; go('study', {date}); return; }
   try {
