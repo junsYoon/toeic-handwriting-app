@@ -1,0 +1,1218 @@
+{
+ "date": "2026-12-18",
+ "day": 6,
+ "study": {
+  "words_basic": [
+   {
+    "en": "shop",
+    "ko": "가게",
+    "ex": "The shop closes at nine.",
+    "ex_ko": "그 가게는 9시에 닫는다."
+   },
+   {
+    "en": "bag",
+    "ko": "가방",
+    "ex": "I need a bigger bag.",
+    "ex_ko": "나는 더 큰 가방이 필요하다."
+   },
+   {
+    "en": "shirt",
+    "ko": "셔츠",
+    "ex": "This shirt is too small.",
+    "ex_ko": "이 셔츠는 너무 작다."
+   },
+   {
+    "en": "shoes",
+    "ko": "신발",
+    "ex": "These shoes are comfortable.",
+    "ex_ko": "이 신발은 편하다."
+   },
+   {
+    "en": "book",
+    "ko": "책",
+    "ex": "I ordered a book online.",
+    "ex_ko": "나는 온라인으로 책을 주문했다."
+   },
+   {
+    "en": "list",
+    "ko": "목록",
+    "ex": "Here is the price list.",
+    "ex_ko": "여기 가격 목록이 있습니다."
+   },
+   {
+    "en": "cost",
+    "ko": "비용이 들다",
+    "ex": "It costs ten dollars.",
+    "ex_ko": "그것은 10달러가 든다."
+   },
+   {
+    "en": "spend",
+    "ko": "쓰다",
+    "ex": "I spent too much money.",
+    "ex_ko": "나는 돈을 너무 많이 썼다."
+   },
+   {
+    "en": "save",
+    "ko": "절약하다",
+    "ex": "You can save ten percent.",
+    "ex_ko": "당신은 10퍼센트를 절약할 수 있다."
+   },
+   {
+    "en": "add",
+    "ko": "추가하다",
+    "ex": "Please add it to my order.",
+    "ex_ko": "그것을 내 주문에 추가해 주세요."
+   },
+   {
+    "en": "count",
+    "ko": "세다",
+    "ex": "Please count the boxes.",
+    "ex_ko": "상자를 세어 주세요."
+   },
+   {
+    "en": "carry",
+    "ko": "나르다",
+    "ex": "He carried the boxes upstairs.",
+    "ex_ko": "그는 상자들을 위층으로 날랐다."
+   },
+   {
+    "en": "pick",
+    "ko": "고르다",
+    "ex": "Pick any color you like.",
+    "ex_ko": "좋아하는 색을 아무거나 고르세요."
+   },
+   {
+    "en": "keep",
+    "ko": "보관하다",
+    "ex": "Keep the receipt, please.",
+    "ex_ko": "영수증을 보관해 주세요."
+   },
+   {
+    "en": "move",
+    "ko": "옮기다",
+    "ex": "We moved the desk yesterday.",
+    "ex_ko": "우리는 어제 책상을 옮겼다."
+   },
+   {
+    "en": "pack",
+    "ko": "포장하다",
+    "ex": "Please pack these items.",
+    "ex_ko": "이 물건들을 포장해 주세요."
+   },
+   {
+    "en": "full",
+    "ko": "가득 찬",
+    "ex": "The box is full.",
+    "ex_ko": "그 상자는 가득 찼다."
+   },
+   {
+    "en": "empty",
+    "ko": "비어 있는",
+    "ex": "The shelf is empty.",
+    "ex_ko": "선반이 비어 있다."
+   },
+   {
+    "en": "heavy",
+    "ko": "무거운",
+    "ex": "This bag is too heavy.",
+    "ex_ko": "이 가방은 너무 무겁다."
+   },
+   {
+    "en": "light",
+    "ko": "가벼운",
+    "ex": "The laptop is very light.",
+    "ex_ko": "그 노트북은 아주 가볍다."
+   },
+   {
+    "en": "long",
+    "ko": "긴",
+    "ex": "The line is very long.",
+    "ex_ko": "줄이 아주 길다."
+   },
+   {
+    "en": "short",
+    "ko": "짧은",
+    "ex": "It was a short meeting.",
+    "ex_ko": "짧은 회의였다."
+   },
+   {
+    "en": "same",
+    "ko": "같은",
+    "ex": "I want the same color.",
+    "ex_ko": "나는 같은 색을 원한다."
+   },
+   {
+    "en": "different",
+    "ko": "다른",
+    "ex": "Do you have a different size?",
+    "ex_ko": "다른 크기가 있나요?"
+   },
+   {
+    "en": "enough",
+    "ko": "충분한",
+    "ex": "We have enough paper.",
+    "ex_ko": "우리는 종이가 충분히 있다."
+   },
+   {
+    "en": "only",
+    "ko": "오직",
+    "ex": "We have only two left.",
+    "ex_ko": "두 개만 남아 있다."
+   },
+   {
+    "en": "total",
+    "ko": "합계",
+    "ex": "The total is fifty dollars.",
+    "ex_ko": "합계는 50달러다."
+   },
+   {
+    "en": "half",
+    "ko": "절반",
+    "ex": "It is half price today.",
+    "ex_ko": "오늘은 반값이다."
+   },
+   {
+    "en": "online",
+    "ko": "온라인으로",
+    "ex": "I usually shop online.",
+    "ex_ko": "나는 보통 온라인으로 쇼핑한다."
+   },
+   {
+    "en": "soon",
+    "ko": "곧",
+    "ex": "Your order will arrive soon.",
+    "ex_ko": "당신의 주문은 곧 도착할 것이다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "purchase",
+    "ko": "구매하다",
+    "ex": "You can purchase tickets online.",
+    "ex_ko": "표는 온라인으로 구매할 수 있다."
+   },
+   {
+    "en": "shipment",
+    "ko": "배송품",
+    "ex": "The shipment arrived on time.",
+    "ex_ko": "배송품이 제시간에 도착했다."
+   },
+   {
+    "en": "ship",
+    "ko": "배송하다",
+    "ex": "We ship orders within two days.",
+    "ex_ko": "우리는 이틀 안에 주문품을 배송한다."
+   },
+   {
+    "en": "delivery",
+    "ko": "배달",
+    "ex": "Delivery takes three days.",
+    "ex_ko": "배달은 3일이 걸린다."
+   },
+   {
+    "en": "invoice",
+    "ko": "청구서",
+    "ex": "Please check the invoice.",
+    "ex_ko": "청구서를 확인해 주세요."
+   },
+   {
+    "en": "quantity",
+    "ko": "수량",
+    "ex": "Please check the quantity.",
+    "ex_ko": "수량을 확인해 주세요."
+   },
+   {
+    "en": "stock",
+    "ko": "재고",
+    "ex": "This item is in stock.",
+    "ex_ko": "이 물건은 재고가 있다."
+   },
+   {
+    "en": "inventory",
+    "ko": "재고 목록",
+    "ex": "We check the inventory every week.",
+    "ex_ko": "우리는 매주 재고 목록을 확인한다."
+   },
+   {
+    "en": "supplier",
+    "ko": "공급업체",
+    "ex": "We found a new supplier.",
+    "ex_ko": "우리는 새 공급업체를 찾았다."
+   },
+   {
+    "en": "warehouse",
+    "ko": "창고",
+    "ex": "The items are in the warehouse.",
+    "ex_ko": "물건들은 창고에 있다."
+   },
+   {
+    "en": "package",
+    "ko": "소포",
+    "ex": "Your package arrived today.",
+    "ex_ko": "당신의 소포가 오늘 도착했다."
+   },
+   {
+    "en": "charge",
+    "ko": "요금",
+    "ex": "There is no delivery charge.",
+    "ex_ko": "배달 요금은 없다."
+   },
+   {
+    "en": "estimate",
+    "ko": "견적",
+    "ex": "Please send us an estimate.",
+    "ex_ko": "견적을 보내 주세요."
+   },
+   {
+    "en": "confirm",
+    "ko": "확인하다",
+    "ex": "Please confirm your order.",
+    "ex_ko": "주문을 확인해 주세요."
+   },
+   {
+    "en": "track",
+    "ko": "추적하다",
+    "ex": "You can track your order online.",
+    "ex_ko": "주문은 온라인으로 추적할 수 있다."
+   },
+   {
+    "en": "bulk",
+    "ko": "대량",
+    "ex": "We offer discounts on bulk orders.",
+    "ex_ko": "우리는 대량 주문에 할인을 제공한다."
+   },
+   {
+    "en": "retail",
+    "ko": "소매",
+    "ex": "The retail price is twenty dollars.",
+    "ex_ko": "소매 가격은 20달러다."
+   },
+   {
+    "en": "merchandise",
+    "ko": "상품",
+    "ex": "All merchandise is on sale.",
+    "ex_ko": "모든 상품이 할인 중이다."
+   },
+   {
+    "en": "affordable",
+    "ko": "저렴한",
+    "ex": "The price is very affordable.",
+    "ex_ko": "가격이 아주 저렴하다."
+   },
+   {
+    "en": "additional",
+    "ko": "추가의",
+    "ex": "There is an additional charge.",
+    "ex_ko": "추가 요금이 있다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "This shirt is too small.",
+    "ko": "이 셔츠는 너무 작다."
+   },
+   {
+    "en": "It costs ten dollars.",
+    "ko": "그것은 10달러가 든다."
+   },
+   {
+    "en": "Please add it to my order.",
+    "ko": "그것을 내 주문에 추가해 주세요."
+   },
+   {
+    "en": "The total is fifty dollars.",
+    "ko": "합계는 50달러다."
+   },
+   {
+    "en": "Your order will arrive soon.",
+    "ko": "당신의 주문은 곧 도착할 것이다."
+   },
+   {
+    "en": "Where is my package?",
+    "ko": "내 소포는 어디에 있나요?"
+   },
+   {
+    "en": "When will you ship my order?",
+    "ko": "내 주문을 언제 배송할 건가요?"
+   },
+   {
+    "en": "This item is in stock.",
+    "ko": "이 물건은 재고가 있다."
+   },
+   {
+    "en": "Please confirm your order.",
+    "ko": "주문을 확인해 주세요."
+   },
+   {
+    "en": "The items are in the warehouse.",
+    "ko": "물건들은 창고에 있다."
+   },
+   {
+    "en": "This bag is mine.",
+    "ko": "이 가방은 내 것이다."
+   },
+   {
+    "en": "It is heavy, but I can carry it.",
+    "ko": "그것은 무겁지만 내가 나를 수 있다."
+   },
+   {
+    "en": "There is no delivery charge.",
+    "ko": "배달 요금은 없다."
+   },
+   {
+    "en": "The shipment arrived on time.",
+    "ko": "배송품이 제시간에 도착했다."
+   },
+   {
+    "en": "Do you have a different size?",
+    "ko": "다른 크기가 있나요?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "의문사 의문문 (what / when / where / who / how)",
+    "explain": "'무엇, 언제, 어디서, 누가, 어떻게'를 물을 때는 의문사를 문장 맨 앞에 둡니다. 그 뒤는 Day 3·5에서 배운 의문문 순서(do / does / did, be동사, 조동사 + 주어) 그대로입니다.\n토익 LC Part 2는 첫 단어인 의문사만 잘 들어도 답을 고를 수 있습니다. When에는 시간, Where에는 장소, Who에는 사람, How much에는 가격으로 대답합니다.",
+    "points": [
+     "의문사 + do / does / did + 주어 + 동사원형?: When do you open?",
+     "의문사 + be동사 + 주어?: Where is my package?",
+     "의문사 + 조동사 + 주어 + 동사원형?: When will you ship my order?",
+     "how much(얼마), how many(몇 개), how long(얼마나 오래)",
+     "Who가 주어이면 바로 동사: Who has the invoice?"
+    ],
+    "examples": [
+     {
+      "en": "Where is my package?",
+      "ko": "내 소포는 어디에 있나요?",
+      "note": "Where + be동사 + 주어"
+     },
+     {
+      "en": "When will you ship my order?",
+      "ko": "내 주문을 언제 배송할 건가요?",
+      "note": "When + will + 주어 + 원형 ship"
+     },
+     {
+      "en": "How much does it cost?",
+      "ko": "그것은 얼마인가요?",
+      "note": "does 뒤는 원형 cost"
+     }
+    ],
+    "words": [
+     {
+      "en": "what",
+      "ko": "무엇"
+     },
+     {
+      "en": "when",
+      "ko": "언제"
+     },
+     {
+      "en": "where",
+      "ko": "어디에"
+     },
+     {
+      "en": "who",
+      "ko": "누가"
+     },
+     {
+      "en": "how",
+      "ko": "어떻게"
+     },
+     {
+      "en": "how much",
+      "ko": "얼마"
+     },
+     {
+      "en": "how many",
+      "ko": "몇 개"
+     },
+     {
+      "en": "how long",
+      "ko": "얼마나 오래"
+     },
+     {
+      "en": "do",
+      "ko": "(의문문을 만드는 말)"
+     },
+     {
+      "en": "does",
+      "ko": "(의문문을 만드는 말, he / she / it)"
+     },
+     {
+      "en": "did",
+      "ko": "(과거 의문문을 만드는 말)"
+     },
+     {
+      "en": "is",
+      "ko": "~이다, ~에 있다"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "it",
+      "ko": "그것은"
+     },
+     {
+      "en": "my",
+      "ko": "나의"
+     },
+     {
+      "en": "open",
+      "ko": "열다"
+     },
+     {
+      "en": "ship",
+      "ko": "배송하다"
+     },
+     {
+      "en": "cost",
+      "ko": "비용이 들다"
+     },
+     {
+      "en": "has",
+      "ko": "가지고 있다"
+     },
+     {
+      "en": "package",
+      "ko": "소포"
+     },
+     {
+      "en": "order",
+      "ko": "주문"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "invoice",
+      "ko": "청구서"
+     }
+    ]
+   },
+   {
+    "title": "소유대명사 (mine / yours / his / hers / ours / theirs)",
+    "explain": "'나의 것, 당신의 것'처럼 '소유격 + 명사'를 한 단어로 줄인 말이 소유대명사입니다. my bag을 mine으로 바꿔 쓰는 식입니다.\nDay 3의 소유격(my, your)은 뒤에 명사가 꼭 있어야 하지만, 소유대명사는 뒤에 명사가 오지 않습니다. 토익에서는 빈칸 뒤에 명사가 있는지 없는지로 둘을 구별합니다.",
+    "points": [
+     "my → mine, your → yours, his → his, her → hers, our → ours, their → theirs",
+     "소유격 + 명사: This is my bag.",
+     "소유대명사는 혼자: This bag is mine.",
+     "빈칸 뒤에 명사가 있으면 소유격, 없으면 소유대명사",
+     "its에는 소유대명사 형태를 쓰지 않는다"
+    ],
+    "examples": [
+     {
+      "en": "This bag is mine.",
+      "ko": "이 가방은 내 것이다.",
+      "note": "뒤에 명사 없음 → mine"
+     },
+     {
+      "en": "Is this package yours?",
+      "ko": "이 소포는 당신의 것인가요?",
+      "note": "yours = your package"
+     },
+     {
+      "en": "Our price is lower than theirs.",
+      "ko": "우리 가격은 그들의 것보다 낮다.",
+      "note": "theirs = their price"
+     }
+    ],
+    "words": [
+     {
+      "en": "my",
+      "ko": "나의"
+     },
+     {
+      "en": "mine",
+      "ko": "나의 것"
+     },
+     {
+      "en": "your",
+      "ko": "당신의"
+     },
+     {
+      "en": "yours",
+      "ko": "당신의 것"
+     },
+     {
+      "en": "his",
+      "ko": "그의 / 그의 것"
+     },
+     {
+      "en": "her",
+      "ko": "그녀의"
+     },
+     {
+      "en": "hers",
+      "ko": "그녀의 것"
+     },
+     {
+      "en": "our",
+      "ko": "우리의"
+     },
+     {
+      "en": "ours",
+      "ko": "우리의 것"
+     },
+     {
+      "en": "their",
+      "ko": "그들의"
+     },
+     {
+      "en": "theirs",
+      "ko": "그들의 것"
+     },
+     {
+      "en": "its",
+      "ko": "그것의"
+     },
+     {
+      "en": "this",
+      "ko": "이, 이것"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "bag",
+      "ko": "가방"
+     },
+     {
+      "en": "package",
+      "ko": "소포"
+     },
+     {
+      "en": "price",
+      "ko": "가격"
+     },
+     {
+      "en": "lower",
+      "ko": "더 낮은"
+     },
+     {
+      "en": "than",
+      "ko": "~보다"
+     }
+    ]
+   },
+   {
+    "title": "장소 전치사 at / on / in (+ next to, near)",
+    "explain": "Day 2에서 시간 앞의 at / on / in을 배웠습니다. 장소 앞에서도 같은 세 단어를 씁니다. at은 한 지점, on은 표면 위, in은 공간 안입니다.\n토익 Part 1 사진 묘사에서 물건의 위치를 말할 때 계속 나옵니다. on the shelf(선반 위에), in the box(상자 안에), at the counter(계산대에서)처럼 덩어리로 외우세요.",
+    "points": [
+     "at + 지점: at the counter, at the door, at the station",
+     "on + 표면·층: on the shelf, on the desk, on the second floor",
+     "in + 안: in the box, in the warehouse, in the bag",
+     "next to(~옆에), near(~근처에), in front of(~앞에)",
+     "전치사 뒤는 명사: in the warehouse (O), in warehoused (X)"
+    ],
+    "examples": [
+     {
+      "en": "The items are in the warehouse.",
+      "ko": "물건들은 창고에 있다.",
+      "note": "공간 안 → in"
+     },
+     {
+      "en": "The boxes are on the shelf.",
+      "ko": "상자들은 선반 위에 있다.",
+      "note": "표면 위 → on"
+     },
+     {
+      "en": "Please pay at the counter.",
+      "ko": "계산대에서 계산해 주세요.",
+      "note": "한 지점 → at"
+     }
+    ],
+    "words": [
+     {
+      "en": "at",
+      "ko": "~에서 (지점)"
+     },
+     {
+      "en": "on",
+      "ko": "~위에"
+     },
+     {
+      "en": "in",
+      "ko": "~안에"
+     },
+     {
+      "en": "next to",
+      "ko": "~옆에"
+     },
+     {
+      "en": "near",
+      "ko": "~근처에"
+     },
+     {
+      "en": "in front of",
+      "ko": "~앞에"
+     },
+     {
+      "en": "counter",
+      "ko": "계산대"
+     },
+     {
+      "en": "door",
+      "ko": "문"
+     },
+     {
+      "en": "station",
+      "ko": "역"
+     },
+     {
+      "en": "shelf",
+      "ko": "선반"
+     },
+     {
+      "en": "desk",
+      "ko": "책상"
+     },
+     {
+      "en": "second floor",
+      "ko": "2층"
+     },
+     {
+      "en": "box",
+      "ko": "상자"
+     },
+     {
+      "en": "boxes",
+      "ko": "상자들"
+     },
+     {
+      "en": "warehouse",
+      "ko": "창고"
+     },
+     {
+      "en": "bag",
+      "ko": "가방"
+     },
+     {
+      "en": "items",
+      "ko": "물건들"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "are",
+      "ko": "~에 있다"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "pay",
+      "ko": "계산하다"
+     }
+    ]
+   },
+   {
+    "title": "접속사 and / but / or / so",
+    "explain": "두 단어나 두 문장을 이어 주는 말입니다. and는 '그리고', but은 '하지만', or는 '또는', so는 '그래서'입니다.\n토익에서는 앞뒤 내용의 관계를 보고 고릅니다. 내용이 비슷하게 이어지면 and, 반대이면 but, 둘 중 하나를 고르면 or, 앞이 원인이고 뒤가 결과이면 so입니다.",
+    "points": [
+     "and(그리고): 비슷한 것을 더한다 → pen and paper",
+     "but(하지만): 앞뒤가 반대 → heavy, but I can carry it",
+     "or(또는): 둘 중 하나 → by card or in cash",
+     "so(그래서): 원인, so 결과 → It was broken, so I returned it.",
+     "이어지는 두 말은 같은 모양으로: fast and cheap (형용사 and 형용사)"
+    ],
+    "examples": [
+     {
+      "en": "The box is heavy, but I can carry it.",
+      "ko": "상자가 무겁지만 내가 나를 수 있다.",
+      "note": "앞뒤가 반대 → but"
+     },
+     {
+      "en": "You can pay by card or in cash.",
+      "ko": "카드나 현금으로 계산할 수 있다.",
+      "note": "둘 중 하나 → or"
+     },
+     {
+      "en": "The item was broken, so I returned it.",
+      "ko": "물건이 고장 나서 나는 그것을 반품했다.",
+      "note": "원인, so 결과"
+     }
+    ],
+    "words": [
+     {
+      "en": "and",
+      "ko": "그리고"
+     },
+     {
+      "en": "but",
+      "ko": "하지만"
+     },
+     {
+      "en": "or",
+      "ko": "또는"
+     },
+     {
+      "en": "so",
+      "ko": "그래서"
+     },
+     {
+      "en": "pen",
+      "ko": "펜"
+     },
+     {
+      "en": "paper",
+      "ko": "종이"
+     },
+     {
+      "en": "heavy",
+      "ko": "무거운"
+     },
+     {
+      "en": "fast",
+      "ko": "빠른"
+     },
+     {
+      "en": "cheap",
+      "ko": "값싼"
+     },
+     {
+      "en": "box",
+      "ko": "상자"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "it",
+      "ko": "그것을"
+     },
+     {
+      "en": "can",
+      "ko": "~할 수 있다"
+     },
+     {
+      "en": "carry",
+      "ko": "나르다"
+     },
+     {
+      "en": "pay",
+      "ko": "계산하다"
+     },
+     {
+      "en": "by card",
+      "ko": "카드로"
+     },
+     {
+      "en": "in cash",
+      "ko": "현금으로"
+     },
+     {
+      "en": "item",
+      "ko": "물건"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다"
+     },
+     {
+      "en": "broken",
+      "ko": "고장 난"
+     },
+     {
+      "en": "returned",
+      "ko": "반품했다"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(물건 위치) + Part 2 의문문 종합",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. on / in / at / next to 같은 위치 표현이 들리면 표시한다. (5분)",
+    "Part 2 음원 10문항을 듣고, 질문의 첫 단어(Who / When / Where / What / How)만 받아 적은 뒤 답을 고른다. (5분)",
+    "틀리거나 헷갈린 문항을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Some boxes are placed on the shelf.",
+     "ko": "상자 몇 개가 선반 위에 놓여 있다."
+    },
+    {
+     "en": "A man is carrying a package.",
+     "ko": "남자가 소포를 나르고 있다."
+    },
+    {
+     "en": "Where is my package? — It's at the front door.",
+     "ko": "내 소포는 어디에 있나요? — 현관 앞에 있어요."
+    },
+    {
+     "en": "When will my order arrive? — Tomorrow morning.",
+     "ko": "내 주문은 언제 도착하나요? — 내일 아침에요."
+    },
+    {
+     "en": "How many boxes do you need? — Just two.",
+     "ko": "상자가 몇 개 필요한가요? — 두 개만요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "가방",
+   "answer": "bag"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "목록",
+   "answer": "list"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "절약하다",
+   "answer": "save"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "추가하다",
+   "answer": "add"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "나르다",
+   "answer": "carry"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "비어 있는",
+   "answer": "empty"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "무거운",
+   "answer": "heavy"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "다른",
+   "answer": "different"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "충분한",
+   "answer": "enough"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "합계",
+   "answer": "total"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "구매하다",
+   "answer": "purchase"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "청구서",
+   "answer": "invoice"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "수량",
+   "answer": "quantity"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "재고",
+   "answer": "stock"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "창고",
+   "answer": "warehouse"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "확인하다",
+   "answer": "confirm"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "환불",
+   "answer": "refund",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "사과하다",
+   "answer": "apologize",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "____ is my package?",
+   "choices": [
+    "A Who",
+    "B Where",
+    "C How much",
+    "D What time"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "When will you ____ my order?",
+   "choices": [
+    "A ships",
+    "B shipped",
+    "C shipping",
+    "D ship"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "How much ____ it cost?",
+   "choices": [
+    "A does",
+    "B is",
+    "C do",
+    "D are"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "This bag is ____.",
+   "choices": [
+    "A my",
+    "B me",
+    "C mine",
+    "D I"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "Our price is lower than ____.",
+   "choices": [
+    "A their",
+    "B them",
+    "C they",
+    "D theirs"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "The items are ____ the warehouse.",
+   "choices": [
+    "A in",
+    "B on",
+    "C at",
+    "D to"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "The boxes are ____ the shelf.",
+   "choices": [
+    "A in",
+    "B at",
+    "C on",
+    "D of"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The box is heavy, ____ I can carry it.",
+   "choices": [
+    "A or",
+    "B so",
+    "C and",
+    "D but"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "You can pay by card ____ in cash.",
+   "choices": [
+    "A but",
+    "B or",
+    "C so",
+    "D at"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "There ____ two packages at the door.",
+   "choices": [
+    "A is",
+    "B are",
+    "C was",
+    "D has"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "이 셔츠는 너무 작다.",
+   "answer": "This shirt is too small."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "그것은 10달러가 든다.",
+   "answer": "It costs ten dollars."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "합계는 50달러다.",
+   "answer": "The total is fifty dollars."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "내 소포는 어디에 있나요?",
+   "answer": "Where is my package?"
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "이 물건은 재고가 있다.",
+   "answer": "This item is in stock."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "주문을 확인해 주세요.",
+   "answer": "Please confirm your order."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "이 가방은 내 것이다.",
+   "answer": "This bag is mine."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "환불을 받고 싶습니다.",
+   "answer": "I would like a refund.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Where is my package?",
+   "choices": [
+    "A Tomorrow morning.",
+    "B Just two.",
+    "C It's at the front door.",
+    "D Yes, it is."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "When will my order arrive?",
+   "choices": [
+    "A Tomorrow morning.",
+    "B At the front door.",
+    "C Just two.",
+    "D By card."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Some boxes are ____ on the shelf.",
+   "choices": [
+    "A place",
+    "B placing",
+    "C places",
+    "D placed"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A man is ____ a package.",
+   "choices": [
+    "A carry",
+    "B carrying",
+    "C carried",
+    "D carries"
+   ],
+   "answer": "B",
+   "lc": true
+  }
+ ]
+}
