@@ -1,0 +1,1158 @@
+{
+ "date": "2026-12-19",
+ "day": 7,
+ "study": {
+  "words_basic": [
+   {
+    "en": "time",
+    "ko": "시간",
+    "ex": "What time is it now?",
+    "ex_ko": "지금 몇 시인가요?"
+   },
+   {
+    "en": "day",
+    "ko": "날",
+    "ex": "Have a nice day.",
+    "ex_ko": "좋은 하루 보내세요."
+   },
+   {
+    "en": "morning",
+    "ko": "아침",
+    "ex": "I have a meeting this morning.",
+    "ex_ko": "나는 오늘 아침에 회의가 있다."
+   },
+   {
+    "en": "afternoon",
+    "ko": "오후",
+    "ex": "Let's meet this afternoon.",
+    "ex_ko": "오늘 오후에 만납시다."
+   },
+   {
+    "en": "evening",
+    "ko": "저녁",
+    "ex": "The event is in the evening.",
+    "ex_ko": "그 행사는 저녁에 있다."
+   },
+   {
+    "en": "night",
+    "ko": "밤",
+    "ex": "He works at night.",
+    "ex_ko": "그는 밤에 일한다."
+   },
+   {
+    "en": "weekend",
+    "ko": "주말",
+    "ex": "I am free this weekend.",
+    "ex_ko": "나는 이번 주말에 한가하다."
+   },
+   {
+    "en": "year",
+    "ko": "해",
+    "ex": "We met last year.",
+    "ex_ko": "우리는 작년에 만났다."
+   },
+   {
+    "en": "date",
+    "ko": "날짜",
+    "ex": "Please check the date.",
+    "ex_ko": "날짜를 확인해 주세요."
+   },
+   {
+    "en": "lunch",
+    "ko": "점심",
+    "ex": "Let's have lunch together.",
+    "ex_ko": "같이 점심을 먹읍시다."
+   },
+   {
+    "en": "break",
+    "ko": "휴식",
+    "ex": "Let's take a short break.",
+    "ex_ko": "잠깐 쉽시다."
+   },
+   {
+    "en": "talk",
+    "ko": "이야기하다",
+    "ex": "We need to talk about it.",
+    "ex_ko": "우리는 그것에 대해 이야기해야 한다."
+   },
+   {
+    "en": "join",
+    "ko": "참여하다",
+    "ex": "Can you join the meeting?",
+    "ex_ko": "회의에 참여할 수 있나요?"
+   },
+   {
+    "en": "begin",
+    "ko": "시작하다",
+    "ex": "The class begins at nine.",
+    "ex_ko": "수업은 9시에 시작한다."
+   },
+   {
+    "en": "end",
+    "ko": "끝나다",
+    "ex": "The meeting ends at noon.",
+    "ex_ko": "회의는 정오에 끝난다."
+   },
+   {
+    "en": "come",
+    "ko": "오다",
+    "ex": "Please come to my office.",
+    "ex_ko": "내 사무실로 와 주세요."
+   },
+   {
+    "en": "go",
+    "ko": "가다",
+    "ex": "I go to work by bus.",
+    "ex_ko": "나는 버스로 출근한다."
+   },
+   {
+    "en": "stay",
+    "ko": "머무르다",
+    "ex": "Please stay in your seat.",
+    "ex_ko": "자리에 머물러 주세요."
+   },
+   {
+    "en": "sit",
+    "ko": "앉다",
+    "ex": "Please sit here.",
+    "ex_ko": "여기에 앉아 주세요."
+   },
+   {
+    "en": "forget",
+    "ko": "잊다",
+    "ex": "Do not forget the meeting.",
+    "ex_ko": "회의를 잊지 마세요."
+   },
+   {
+    "en": "remember",
+    "ko": "기억하다",
+    "ex": "I remember his name.",
+    "ex_ko": "나는 그의 이름을 기억한다."
+   },
+   {
+    "en": "first",
+    "ko": "첫 번째의",
+    "ex": "This is my first visit.",
+    "ex_ko": "이번이 나의 첫 방문이다."
+   },
+   {
+    "en": "last",
+    "ko": "마지막의",
+    "ex": "This is the last page.",
+    "ex_ko": "이것이 마지막 페이지다."
+   },
+   {
+    "en": "next",
+    "ko": "다음의",
+    "ex": "See you next week.",
+    "ex_ko": "다음 주에 봅시다."
+   },
+   {
+    "en": "always",
+    "ko": "항상",
+    "ex": "She is always on time.",
+    "ex_ko": "그녀는 항상 제시간에 온다."
+   },
+   {
+    "en": "usually",
+    "ko": "보통",
+    "ex": "I usually leave at six.",
+    "ex_ko": "나는 보통 6시에 퇴근한다."
+   },
+   {
+    "en": "often",
+    "ko": "자주",
+    "ex": "We often work together.",
+    "ex_ko": "우리는 자주 함께 일한다."
+   },
+   {
+    "en": "sometimes",
+    "ko": "가끔",
+    "ex": "He sometimes works at home.",
+    "ex_ko": "그는 가끔 집에서 일한다."
+   },
+   {
+    "en": "never",
+    "ko": "결코 ~않다",
+    "ex": "She is never late.",
+    "ex_ko": "그녀는 절대 늦지 않는다."
+   },
+   {
+    "en": "together",
+    "ko": "함께",
+    "ex": "Let's work together.",
+    "ex_ko": "함께 일합시다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "agenda",
+    "ko": "안건",
+    "ex": "Please read the agenda first.",
+    "ex_ko": "먼저 안건을 읽어 주세요."
+   },
+   {
+    "en": "attend",
+    "ko": "참석하다",
+    "ex": "All staff must attend the meeting.",
+    "ex_ko": "모든 직원은 회의에 참석해야 한다."
+   },
+   {
+    "en": "attendance",
+    "ko": "참석",
+    "ex": "Attendance is required.",
+    "ex_ko": "참석은 필수다."
+   },
+   {
+    "en": "conference",
+    "ko": "회의",
+    "ex": "The conference is in Seoul.",
+    "ex_ko": "그 회의는 서울에서 열린다."
+   },
+   {
+    "en": "presentation",
+    "ko": "발표",
+    "ex": "Her presentation was very clear.",
+    "ex_ko": "그녀의 발표는 아주 명확했다."
+   },
+   {
+    "en": "postpone",
+    "ko": "연기하다",
+    "ex": "We postponed the meeting.",
+    "ex_ko": "우리는 회의를 연기했다."
+   },
+   {
+    "en": "reschedule",
+    "ko": "일정을 다시 잡다",
+    "ex": "Can we reschedule the meeting?",
+    "ex_ko": "회의 일정을 다시 잡을 수 있나요?"
+   },
+   {
+    "en": "appointment",
+    "ko": "약속",
+    "ex": "I have an appointment at three.",
+    "ex_ko": "나는 3시에 약속이 있다."
+   },
+   {
+    "en": "participant",
+    "ko": "참가자",
+    "ex": "There were fifty participants.",
+    "ex_ko": "참가자가 50명 있었다."
+   },
+   {
+    "en": "discuss",
+    "ko": "논의하다",
+    "ex": "We discussed the new plan.",
+    "ex_ko": "우리는 새 계획을 논의했다."
+   },
+   {
+    "en": "suggest",
+    "ko": "제안하다",
+    "ex": "She suggested a new idea.",
+    "ex_ko": "그녀는 새로운 생각을 제안했다."
+   },
+   {
+    "en": "proposal",
+    "ko": "제안서",
+    "ex": "Please review the proposal.",
+    "ex_ko": "제안서를 검토해 주세요."
+   },
+   {
+    "en": "decision",
+    "ko": "결정",
+    "ex": "We made a decision today.",
+    "ex_ko": "우리는 오늘 결정을 내렸다."
+   },
+   {
+    "en": "agree",
+    "ko": "동의하다",
+    "ex": "I agree with you.",
+    "ex_ko": "나는 당신에게 동의한다."
+   },
+   {
+    "en": "summary",
+    "ko": "요약",
+    "ex": "Please send me a summary.",
+    "ex_ko": "요약본을 보내 주세요."
+   },
+   {
+    "en": "handout",
+    "ko": "유인물",
+    "ex": "Please take a handout.",
+    "ex_ko": "유인물을 가져가세요."
+   },
+   {
+    "en": "session",
+    "ko": "시간",
+    "ex": "The morning session starts at nine.",
+    "ex_ko": "오전 시간은 9시에 시작한다."
+   },
+   {
+    "en": "upcoming",
+    "ko": "다가오는",
+    "ex": "The upcoming event is on Friday.",
+    "ex_ko": "다가오는 행사는 금요일에 있다."
+   },
+   {
+    "en": "brief",
+    "ko": "간단한",
+    "ex": "The meeting was very brief.",
+    "ex_ko": "회의는 아주 간단했다."
+   },
+   {
+    "en": "remind",
+    "ko": "상기시키다",
+    "ex": "Please remind me tomorrow.",
+    "ex_ko": "내일 나에게 다시 알려 주세요."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have a meeting this morning.",
+    "ko": "나는 오늘 아침에 회의가 있다."
+   },
+   {
+    "en": "The meeting ends at noon.",
+    "ko": "회의는 정오에 끝난다."
+   },
+   {
+    "en": "Can you join the meeting?",
+    "ko": "회의에 참여할 수 있나요?"
+   },
+   {
+    "en": "She is always on time.",
+    "ko": "그녀는 항상 제시간에 온다."
+   },
+   {
+    "en": "I usually leave at six.",
+    "ko": "나는 보통 6시에 퇴근한다."
+   },
+   {
+    "en": "We postponed the meeting.",
+    "ko": "우리는 회의를 연기했다."
+   },
+   {
+    "en": "I have an appointment at three.",
+    "ko": "나는 3시에 약속이 있다."
+   },
+   {
+    "en": "We discussed the new plan.",
+    "ko": "우리는 새 계획을 논의했다."
+   },
+   {
+    "en": "Please read the agenda first.",
+    "ko": "먼저 안건을 읽어 주세요."
+   },
+   {
+    "en": "It is Friday today.",
+    "ko": "오늘은 금요일이다."
+   },
+   {
+    "en": "We do not have much time.",
+    "ko": "우리는 시간이 많지 않다."
+   },
+   {
+    "en": "Do you have any questions?",
+    "ko": "질문이 있나요?"
+   },
+   {
+    "en": "Her presentation was very clear.",
+    "ko": "그녀의 발표는 아주 명확했다."
+   },
+   {
+    "en": "We made a decision today.",
+    "ko": "우리는 오늘 결정을 내렸다."
+   },
+   {
+    "en": "Let's take a short break.",
+    "ko": "잠깐 쉽시다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수량 표현: many / much / some / any",
+    "explain": "'많은'은 셀 수 있는 명사 앞에서는 many, 셀 수 없는 명사 앞에서는 much를 씁니다. some과 any는 둘 다 '약간의, 몇몇의'이지만, 긍정문에는 some, 부정문과 의문문에는 주로 any를 씁니다.\n토익에서는 빈칸 뒤 명사가 복수형인지(-s), 셀 수 없는 명사인지(time, money, information)를 보고 고릅니다. a lot of는 양쪽 모두에 쓸 수 있습니다.",
+    "points": [
+     "many + 복수 명사: many questions, many participants",
+     "much + 셀 수 없는 명사: much time, much money",
+     "some: 긍정문 → We have some questions.",
+     "any: 부정문·의문문 → Do you have any questions?",
+     "a lot of: 둘 다 가능 → a lot of time, a lot of people"
+    ],
+    "examples": [
+     {
+      "en": "We do not have much time.",
+      "ko": "우리는 시간이 많지 않다.",
+      "note": "time은 셀 수 없음 → much"
+     },
+     {
+      "en": "Do you have any questions?",
+      "ko": "질문이 있나요?",
+      "note": "의문문 → any"
+     },
+     {
+      "en": "There were many participants.",
+      "ko": "참가자가 많이 있었다.",
+      "note": "participants 복수 → many"
+     }
+    ],
+    "words": [
+     {
+      "en": "many",
+      "ko": "많은 (셀 수 있는 것)"
+     },
+     {
+      "en": "much",
+      "ko": "많은 (셀 수 없는 것)"
+     },
+     {
+      "en": "some",
+      "ko": "약간의, 몇몇의"
+     },
+     {
+      "en": "any",
+      "ko": "약간의, 어떤 (부정문·의문문)"
+     },
+     {
+      "en": "a lot of",
+      "ko": "많은"
+     },
+     {
+      "en": "questions",
+      "ko": "질문들"
+     },
+     {
+      "en": "participants",
+      "ko": "참가자들"
+     },
+     {
+      "en": "time",
+      "ko": "시간"
+     },
+     {
+      "en": "money",
+      "ko": "돈"
+     },
+     {
+      "en": "information",
+      "ko": "정보"
+     },
+     {
+      "en": "people",
+      "ko": "사람들"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "do not",
+      "ko": "~하지 않는다"
+     },
+     {
+      "en": "have",
+      "ko": "가지고 있다"
+     },
+     {
+      "en": "there were",
+      "ko": "~들이 있었다"
+     }
+    ]
+   },
+   {
+    "title": "빈도부사의 자리 (always / usually / often / sometimes / never)",
+    "explain": "'얼마나 자주'를 나타내는 부사입니다. always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(결코 ~않다) 순서로 횟수가 줄어듭니다.\n자리가 정해져 있습니다. 일반동사 앞, be동사와 조동사 뒤에 옵니다. 토익에서는 이 자리를 묻거나, never가 이미 부정이므로 not과 함께 쓰지 않는다는 점을 묻습니다.",
+    "points": [
+     "일반동사 앞: I usually leave at six.",
+     "be동사 뒤: She is always on time.",
+     "조동사 뒤: You should always check the date.",
+     "never는 그 자체로 부정: She is never late. (not을 또 쓰지 않는다)",
+     "주어가 he / she / it이면 동사의 -s는 그대로: He sometimes works at home."
+    ],
+    "examples": [
+     {
+      "en": "She is always on time.",
+      "ko": "그녀는 항상 제시간에 온다.",
+      "note": "be동사 is 뒤"
+     },
+     {
+      "en": "I usually leave at six.",
+      "ko": "나는 보통 6시에 퇴근한다.",
+      "note": "일반동사 leave 앞"
+     },
+     {
+      "en": "He sometimes works at home.",
+      "ko": "그는 가끔 집에서 일한다.",
+      "note": "works 앞, -s는 그대로"
+     }
+    ],
+    "words": [
+     {
+      "en": "always",
+      "ko": "항상"
+     },
+     {
+      "en": "usually",
+      "ko": "보통"
+     },
+     {
+      "en": "often",
+      "ko": "자주"
+     },
+     {
+      "en": "sometimes",
+      "ko": "가끔"
+     },
+     {
+      "en": "never",
+      "ko": "결코 ~않다"
+     },
+     {
+      "en": "not",
+      "ko": "~않다"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "should",
+      "ko": "~해야 한다"
+     },
+     {
+      "en": "check",
+      "ko": "확인하다"
+     },
+     {
+      "en": "date",
+      "ko": "날짜"
+     },
+     {
+      "en": "leave",
+      "ko": "떠나다, 퇴근하다"
+     },
+     {
+      "en": "works",
+      "ko": "일한다 (he / she / it)"
+     },
+     {
+      "en": "on time",
+      "ko": "제시간에"
+     },
+     {
+      "en": "late",
+      "ko": "늦은"
+     },
+     {
+      "en": "at six",
+      "ko": "6시에"
+     },
+     {
+      "en": "at home",
+      "ko": "집에서"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     }
+    ]
+   },
+   {
+    "title": "시간·요일·날씨의 it",
+    "explain": "시간, 요일, 날짜, 날씨를 말할 때는 주어 자리에 it을 씁니다. 이때 it은 '그것'이라는 뜻이 없고, 주어 자리를 채우기 위한 말입니다.\n영어 문장에는 주어가 꼭 있어야 하기 때문입니다. 토익에서는 주어 자리가 비어 있고 뒤에 시간이나 요일이 나오면 It을 고릅니다.",
+    "points": [
+     "시간: It is three o'clock.",
+     "요일·날짜: It is Friday today. / It is December 19.",
+     "날씨: It is cold today. / It is raining.",
+     "걸리는 시간: It takes ten minutes.",
+     "의문문: What time is it? / What day is it today?"
+    ],
+    "examples": [
+     {
+      "en": "It is Friday today.",
+      "ko": "오늘은 금요일이다.",
+      "note": "요일 → It"
+     },
+     {
+      "en": "What time is it now?",
+      "ko": "지금 몇 시인가요?",
+      "note": "시간을 물을 때도 it"
+     },
+     {
+      "en": "It takes ten minutes by bus.",
+      "ko": "버스로 10분 걸린다.",
+      "note": "걸리는 시간 → It takes"
+     }
+    ],
+    "words": [
+     {
+      "en": "it",
+      "ko": "(시간·요일·날씨의 주어, 뜻 없음)"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "three o'clock",
+      "ko": "3시"
+     },
+     {
+      "en": "Friday",
+      "ko": "금요일"
+     },
+     {
+      "en": "December",
+      "ko": "12월"
+     },
+     {
+      "en": "today",
+      "ko": "오늘"
+     },
+     {
+      "en": "cold",
+      "ko": "추운"
+     },
+     {
+      "en": "raining",
+      "ko": "비가 오는"
+     },
+     {
+      "en": "takes",
+      "ko": "(시간이) 걸린다"
+     },
+     {
+      "en": "ten minutes",
+      "ko": "10분"
+     },
+     {
+      "en": "what time",
+      "ko": "몇 시"
+     },
+     {
+      "en": "what day",
+      "ko": "무슨 요일"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "by bus",
+      "ko": "버스로"
+     }
+    ]
+   },
+   {
+    "title": "1주차 정리: 품사 자리 한눈에 보기",
+    "explain": "이번 주에 배운 네 가지 품사의 자리를 한 번에 정리합니다. 명사는 주어·목적어 자리와 관사·형용사 뒤, 동사는 주어 뒤, 형용사는 명사 앞과 be동사 뒤, 부사는 동사를 꾸미는 자리입니다.\n토익 Part 5의 첫 유형이 바로 이 '품사 자리' 문제입니다. 보기 네 개가 같은 단어의 다른 모양(decide / decision / decisive / decisively)이면 뜻보다 빈칸의 자리를 먼저 보세요.",
+    "points": [
+     "관사(a / the)·소유격 뒤 → 명사: a decision, our proposal",
+     "주어 뒤, 조동사 뒤 → 동사: We discussed it. / We will discuss it.",
+     "명사 앞, be동사 뒤 → 형용사: a brief meeting / The meeting was brief.",
+     "동사를 꾸밈 → 부사: She spoke briefly.",
+     "끝 모양으로 구별: -tion / -ment / -ance는 명사, -ly는 부사"
+    ],
+    "examples": [
+     {
+      "en": "We made a decision today.",
+      "ko": "우리는 오늘 결정을 내렸다.",
+      "note": "a 뒤 → 명사 decision"
+     },
+     {
+      "en": "The meeting was very brief.",
+      "ko": "회의는 아주 간단했다.",
+      "note": "be동사 뒤 → 형용사 brief"
+     },
+     {
+      "en": "She explained the plan briefly.",
+      "ko": "그녀는 그 계획을 간단히 설명했다.",
+      "note": "동사 explained를 꾸밈 → 부사 briefly"
+     }
+    ],
+    "words": [
+     {
+      "en": "decide",
+      "ko": "결정하다 (동사)"
+     },
+     {
+      "en": "decision",
+      "ko": "결정 (명사)"
+     },
+     {
+      "en": "decisive",
+      "ko": "결정적인 (형용사)"
+     },
+     {
+      "en": "decisively",
+      "ko": "결정적으로 (부사)"
+     },
+     {
+      "en": "brief",
+      "ko": "간단한 (형용사)"
+     },
+     {
+      "en": "briefly",
+      "ko": "간단히 (부사)"
+     },
+     {
+      "en": "discuss",
+      "ko": "논의하다 (동사)"
+     },
+     {
+      "en": "discussed",
+      "ko": "논의했다"
+     },
+     {
+      "en": "proposal",
+      "ko": "제안서 (명사)"
+     },
+     {
+      "en": "meeting",
+      "ko": "회의"
+     },
+     {
+      "en": "made",
+      "ko": "만들었다, (결정을) 내렸다"
+     },
+     {
+      "en": "spoke",
+      "ko": "말했다"
+     },
+     {
+      "en": "explained",
+      "ko": "설명했다"
+     },
+     {
+      "en": "plan",
+      "ko": "계획"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다"
+     },
+     {
+      "en": "very",
+      "ko": "매우"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "our",
+      "ko": "우리의"
+     },
+     {
+      "en": "a",
+      "ko": "하나의"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "today",
+      "ko": "오늘"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(여러 사람) + Part 2 Yes/No 의문문",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 여러 사람이 함께 하는 동작(sitting, attending, looking at)에 집중한다. (5분)",
+    "Part 2 음원에서 Do / Does / Can / Is로 시작하는 질문 10개를 듣고, 대답이 Yes / No 뒤에 무엇을 덧붙이는지 받아 적는다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "People are sitting around a table.",
+     "ko": "사람들이 탁자 주위에 앉아 있다."
+    },
+    {
+     "en": "A woman is giving a presentation.",
+     "ko": "여자가 발표를 하고 있다."
+    },
+    {
+     "en": "Can you join the meeting? — Sure, I can.",
+     "ko": "회의에 참여할 수 있나요? — 물론이죠."
+    },
+    {
+     "en": "Does the meeting start at nine? — No, at ten.",
+     "ko": "회의는 9시에 시작하나요? — 아니요, 10시에요."
+    },
+    {
+     "en": "Is the room available? — Yes, it's free now.",
+     "ko": "그 방은 이용 가능한가요? — 네, 지금 비어 있어요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "아침",
+   "answer": "morning"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "오후",
+   "answer": "afternoon"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "주말",
+   "answer": "weekend"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "점심",
+   "answer": "lunch"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "참여하다",
+   "answer": "join"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "끝나다",
+   "answer": "end"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "잊다",
+   "answer": "forget"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "기억하다",
+   "answer": "remember"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "항상",
+   "answer": "always"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "함께",
+   "answer": "together"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "안건",
+   "answer": "agenda"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "참석하다",
+   "answer": "attend"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "발표",
+   "answer": "presentation"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "연기하다",
+   "answer": "postpone"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "약속",
+   "answer": "appointment"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "결정",
+   "answer": "decision"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "청구서",
+   "answer": "invoice",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "수량",
+   "answer": "quantity",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "We do not have ____ time.",
+   "choices": [
+    "A many",
+    "B much",
+    "C any of",
+    "D a few"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "Do you have ____ questions?",
+   "choices": [
+    "A much",
+    "B a",
+    "C any",
+    "D this"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "There were ____ participants at the conference.",
+   "choices": [
+    "A many",
+    "B much",
+    "C any",
+    "D a"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "She is ____ on time.",
+   "choices": [
+    "A alway",
+    "B always is",
+    "C is always",
+    "D always"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I usually ____ at six.",
+   "choices": [
+    "A leave",
+    "B leaves",
+    "C leaving",
+    "D to leave"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "____ is Friday today.",
+   "choices": [
+    "A This",
+    "B There",
+    "C It",
+    "D That"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "____ takes ten minutes by bus.",
+   "choices": [
+    "A There",
+    "B It",
+    "C They",
+    "D We"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "We made a ____ today.",
+   "choices": [
+    "A decide",
+    "B decisive",
+    "C decisively",
+    "D decision"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "She explained the plan ____.",
+   "choices": [
+    "A brief",
+    "B briefly",
+    "C briefs",
+    "D briefing"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "This package is not ____.",
+   "choices": [
+    "A your",
+    "B you",
+    "C yours",
+    "D yourself"
+   ],
+   "answer": "C",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "나는 오늘 아침에 회의가 있다.",
+   "answer": "I have a meeting this morning."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "회의는 정오에 끝난다.",
+   "answer": "The meeting ends at noon."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "그녀는 항상 제시간에 온다.",
+   "answer": "She is always on time."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "우리는 회의를 연기했다.",
+   "answer": "We postponed the meeting."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "나는 3시에 약속이 있다.",
+   "answer": "I have an appointment at three."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "질문이 있나요?",
+   "answer": "Do you have any questions?"
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "우리는 오늘 결정을 내렸다.",
+   "answer": "We made a decision today."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "이 물건은 재고가 있다.",
+   "answer": "This item is in stock.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Can you join the meeting?",
+   "choices": [
+    "A No, at ten.",
+    "B Sure, I can.",
+    "C Around a table.",
+    "D It's free now."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Does the meeting start at nine?",
+   "choices": [
+    "A Sure, I can.",
+    "B A presentation.",
+    "C Yes, it's free now.",
+    "D No, at ten."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "People are ____ around a table.",
+   "choices": [
+    "A sitting",
+    "B sit",
+    "C sat",
+    "D sits"
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A woman is ____ a presentation.",
+   "choices": [
+    "A give",
+    "B gave",
+    "C giving",
+    "D gives"
+   ],
+   "answer": "C",
+   "lc": true
+  }
+ ]
+}
