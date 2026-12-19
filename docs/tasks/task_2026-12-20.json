@@ -1,0 +1,1218 @@
+{
+ "date": "2026-12-20",
+ "day": 8,
+ "study": {
+  "words_basic": [
+   {
+    "en": "bus",
+    "ko": "버스",
+    "ex": "I take the bus to work.",
+    "ex_ko": "나는 버스를 타고 출근한다."
+   },
+   {
+    "en": "train",
+    "ko": "기차",
+    "ex": "The train leaves at seven.",
+    "ex_ko": "기차는 7시에 떠난다."
+   },
+   {
+    "en": "car",
+    "ko": "자동차",
+    "ex": "He drives a small car.",
+    "ex_ko": "그는 작은 차를 운전한다."
+   },
+   {
+    "en": "taxi",
+    "ko": "택시",
+    "ex": "Let's take a taxi.",
+    "ex_ko": "택시를 탑시다."
+   },
+   {
+    "en": "plane",
+    "ko": "비행기",
+    "ex": "The plane arrived late.",
+    "ex_ko": "비행기가 늦게 도착했다."
+   },
+   {
+    "en": "flight",
+    "ko": "항공편",
+    "ex": "My flight is at noon.",
+    "ex_ko": "내 항공편은 정오에 있다."
+   },
+   {
+    "en": "trip",
+    "ko": "여행",
+    "ex": "Have a nice trip.",
+    "ex_ko": "즐거운 여행 되세요."
+   },
+   {
+    "en": "map",
+    "ko": "지도",
+    "ex": "Do you have a map?",
+    "ex_ko": "지도가 있나요?"
+   },
+   {
+    "en": "road",
+    "ko": "도로",
+    "ex": "The road is closed today.",
+    "ex_ko": "그 도로는 오늘 폐쇄되었다."
+   },
+   {
+    "en": "bridge",
+    "ko": "다리",
+    "ex": "We crossed the bridge.",
+    "ex_ko": "우리는 다리를 건넜다."
+   },
+   {
+    "en": "city",
+    "ko": "도시",
+    "ex": "Seoul is a big city.",
+    "ex_ko": "서울은 큰 도시다."
+   },
+   {
+    "en": "country",
+    "ko": "나라",
+    "ex": "She visited three countries.",
+    "ex_ko": "그녀는 세 나라를 방문했다."
+   },
+   {
+    "en": "drive",
+    "ko": "운전하다",
+    "ex": "I drive to work.",
+    "ex_ko": "나는 운전해서 출근한다."
+   },
+   {
+    "en": "ride",
+    "ko": "타다",
+    "ex": "She rides a bike to work.",
+    "ex_ko": "그녀는 자전거를 타고 출근한다."
+   },
+   {
+    "en": "walk",
+    "ko": "걷다",
+    "ex": "We walked to the station.",
+    "ex_ko": "우리는 역까지 걸었다."
+   },
+   {
+    "en": "take",
+    "ko": "타다, 가져가다",
+    "ex": "Take the subway to the airport.",
+    "ex_ko": "공항까지 지하철을 타세요."
+   },
+   {
+    "en": "stop",
+    "ko": "멈추다",
+    "ex": "The bus stops here.",
+    "ex_ko": "버스는 여기에 선다."
+   },
+   {
+    "en": "turn",
+    "ko": "돌다",
+    "ex": "Turn left at the corner.",
+    "ex_ko": "모퉁이에서 왼쪽으로 도세요."
+   },
+   {
+    "en": "cross",
+    "ko": "건너다",
+    "ex": "Cross the street here.",
+    "ex_ko": "여기서 길을 건너세요."
+   },
+   {
+    "en": "miss",
+    "ko": "놓치다",
+    "ex": "I missed the last train.",
+    "ex_ko": "나는 마지막 기차를 놓쳤다."
+   },
+   {
+    "en": "fly",
+    "ko": "비행기로 가다",
+    "ex": "I fly to Tokyo tomorrow.",
+    "ex_ko": "나는 내일 비행기로 도쿄에 간다."
+   },
+   {
+    "en": "far",
+    "ko": "먼",
+    "ex": "The hotel is not far.",
+    "ex_ko": "호텔은 멀지 않다."
+   },
+   {
+    "en": "near",
+    "ko": "가까운",
+    "ex": "The station is near here.",
+    "ex_ko": "역은 여기서 가깝다."
+   },
+   {
+    "en": "left",
+    "ko": "왼쪽",
+    "ex": "Turn left here.",
+    "ex_ko": "여기서 왼쪽으로 도세요."
+   },
+   {
+    "en": "corner",
+    "ko": "모퉁이",
+    "ex": "The shop is on the corner.",
+    "ex_ko": "그 가게는 모퉁이에 있다."
+   },
+   {
+    "en": "straight",
+    "ko": "곧장",
+    "ex": "Go straight for two blocks.",
+    "ex_ko": "두 블록을 곧장 가세요."
+   },
+   {
+    "en": "quickly",
+    "ko": "빨리",
+    "ex": "Please come quickly.",
+    "ex_ko": "빨리 와 주세요."
+   },
+   {
+    "en": "yesterday",
+    "ko": "어제",
+    "ex": "I arrived yesterday.",
+    "ex_ko": "나는 어제 도착했다."
+   },
+   {
+    "en": "now",
+    "ko": "지금",
+    "ex": "The bus is coming now.",
+    "ex_ko": "버스가 지금 오고 있다."
+   },
+   {
+    "en": "later",
+    "ko": "나중에",
+    "ex": "I will call you later.",
+    "ex_ko": "나중에 전화할게요."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "itinerary",
+    "ko": "여행 일정표",
+    "ex": "Please check your itinerary.",
+    "ex_ko": "여행 일정표를 확인해 주세요."
+   },
+   {
+    "en": "depart",
+    "ko": "출발하다",
+    "ex": "The train departs at six.",
+    "ex_ko": "기차는 6시에 출발한다."
+   },
+   {
+    "en": "departure",
+    "ko": "출발",
+    "ex": "The departure time is 9 a.m.",
+    "ex_ko": "출발 시간은 오전 9시다."
+   },
+   {
+    "en": "arrival",
+    "ko": "도착",
+    "ex": "The arrival time changed.",
+    "ex_ko": "도착 시간이 바뀌었다."
+   },
+   {
+    "en": "destination",
+    "ko": "목적지",
+    "ex": "What is your destination?",
+    "ex_ko": "목적지가 어디인가요?"
+   },
+   {
+    "en": "passenger",
+    "ko": "승객",
+    "ex": "All passengers must wait here.",
+    "ex_ko": "모든 승객은 여기서 기다려야 한다."
+   },
+   {
+    "en": "luggage",
+    "ko": "짐",
+    "ex": "Where is my luggage?",
+    "ex_ko": "내 짐은 어디에 있나요?"
+   },
+   {
+    "en": "boarding",
+    "ko": "탑승",
+    "ex": "Boarding starts at ten.",
+    "ex_ko": "탑승은 10시에 시작한다."
+   },
+   {
+    "en": "fare",
+    "ko": "요금",
+    "ex": "The bus fare is two dollars.",
+    "ex_ko": "버스 요금은 2달러다."
+   },
+   {
+    "en": "delayed",
+    "ko": "지연된",
+    "ex": "The flight is delayed.",
+    "ex_ko": "항공편이 지연되었다."
+   },
+   {
+    "en": "accommodation",
+    "ko": "숙소",
+    "ex": "We booked our accommodation.",
+    "ex_ko": "우리는 숙소를 예약했다."
+   },
+   {
+    "en": "board",
+    "ko": "탑승하다",
+    "ex": "Please board the plane now.",
+    "ex_ko": "지금 비행기에 탑승해 주세요."
+   },
+   {
+    "en": "reservation",
+    "ko": "예약",
+    "ex": "I have a reservation for tonight.",
+    "ex_ko": "오늘 밤 예약이 있다."
+   },
+   {
+    "en": "transportation",
+    "ko": "교통수단",
+    "ex": "Public transportation is cheap.",
+    "ex_ko": "대중교통은 싸다."
+   },
+   {
+    "en": "commute",
+    "ko": "통근하다",
+    "ex": "I commute by subway.",
+    "ex_ko": "나는 지하철로 통근한다."
+   },
+   {
+    "en": "route",
+    "ko": "경로",
+    "ex": "This is the fastest route.",
+    "ex_ko": "이것이 가장 빠른 경로다."
+   },
+   {
+    "en": "direct",
+    "ko": "직행의",
+    "ex": "Is this a direct flight?",
+    "ex_ko": "이것은 직항편인가요?"
+   },
+   {
+    "en": "expense",
+    "ko": "경비",
+    "ex": "The company pays travel expenses.",
+    "ex_ko": "회사가 출장 경비를 낸다."
+   },
+   {
+    "en": "reimburse",
+    "ko": "환급하다",
+    "ex": "We will reimburse your expenses.",
+    "ex_ko": "우리가 경비를 환급해 드리겠습니다."
+   },
+   {
+    "en": "abroad",
+    "ko": "해외로",
+    "ex": "She often travels abroad.",
+    "ex_ko": "그녀는 자주 해외로 출장 간다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I take the bus to work.",
+    "ko": "나는 버스를 타고 출근한다."
+   },
+   {
+    "en": "The train leaves at seven.",
+    "ko": "기차는 7시에 떠난다."
+   },
+   {
+    "en": "I missed the last train.",
+    "ko": "나는 마지막 기차를 놓쳤다."
+   },
+   {
+    "en": "The hotel is not far.",
+    "ko": "호텔은 멀지 않다."
+   },
+   {
+    "en": "Turn left at the corner.",
+    "ko": "모퉁이에서 왼쪽으로 도세요."
+   },
+   {
+    "en": "The flight is delayed.",
+    "ko": "항공편이 지연되었다."
+   },
+   {
+    "en": "I booked a flight to Busan.",
+    "ko": "나는 부산행 항공편을 예약했다."
+   },
+   {
+    "en": "Where is my luggage?",
+    "ko": "내 짐은 어디에 있나요?"
+   },
+   {
+    "en": "The train departs at six.",
+    "ko": "기차는 6시에 출발한다."
+   },
+   {
+    "en": "I am going to visit Busan.",
+    "ko": "나는 부산을 방문할 예정이다."
+   },
+   {
+    "en": "I was waiting for the bus.",
+    "ko": "나는 버스를 기다리고 있었다."
+   },
+   {
+    "en": "He will return next Friday.",
+    "ko": "그는 다음 주 금요일에 돌아올 것이다."
+   },
+   {
+    "en": "She often travels abroad.",
+    "ko": "그녀는 자주 해외로 출장 간다."
+   },
+   {
+    "en": "I commute by subway.",
+    "ko": "나는 지하철로 통근한다."
+   },
+   {
+    "en": "We walked to the station yesterday.",
+    "ko": "우리는 어제 역까지 걸었다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "시제 정리: 현재 / 과거 / 미래",
+    "explain": "1주차에 배운 세 가지 시제를 나란히 놓고 봅니다. 늘 하는 일은 현재형, 이미 끝난 일은 과거형, 앞으로 할 일은 will + 동사원형입니다.\n토익 시제 문제는 뜻보다 '때를 알려 주는 말'을 찾는 문제입니다. every day가 있으면 현재, yesterday나 last ~가 있으면 과거, tomorrow나 next ~가 있으면 미래를 고르세요.",
+    "points": [
+     "현재(늘 하는 일): I take the bus every day. / She takes the bus.",
+     "과거(끝난 일): I took the bus yesterday.",
+     "미래(앞으로 할 일): I will take the bus tomorrow.",
+     "현재 표시: every day, usually, always",
+     "과거 표시: yesterday, last week, ~ ago / 미래 표시: tomorrow, next week, soon"
+    ],
+    "examples": [
+     {
+      "en": "She takes the bus every day.",
+      "ko": "그녀는 매일 버스를 탄다.",
+      "note": "every day → 현재, she → takes"
+     },
+     {
+      "en": "I missed the last train yesterday.",
+      "ko": "나는 어제 마지막 기차를 놓쳤다.",
+      "note": "yesterday → 과거 missed"
+     },
+     {
+      "en": "He will return next Friday.",
+      "ko": "그는 다음 주 금요일에 돌아올 것이다.",
+      "note": "next Friday → will + 원형"
+     }
+    ],
+    "words": [
+     {
+      "en": "take",
+      "ko": "타다"
+     },
+     {
+      "en": "takes",
+      "ko": "탄다 (he / she / it)"
+     },
+     {
+      "en": "took",
+      "ko": "탔다"
+     },
+     {
+      "en": "will take",
+      "ko": "탈 것이다"
+     },
+     {
+      "en": "miss",
+      "ko": "놓치다"
+     },
+     {
+      "en": "missed",
+      "ko": "놓쳤다"
+     },
+     {
+      "en": "return",
+      "ko": "돌아오다"
+     },
+     {
+      "en": "will return",
+      "ko": "돌아올 것이다"
+     },
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "usually",
+      "ko": "보통"
+     },
+     {
+      "en": "always",
+      "ko": "항상"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last week",
+      "ko": "지난주"
+     },
+     {
+      "en": "ago",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "tomorrow",
+      "ko": "내일"
+     },
+     {
+      "en": "next week",
+      "ko": "다음 주"
+     },
+     {
+      "en": "next Friday",
+      "ko": "다음 주 금요일"
+     },
+     {
+      "en": "soon",
+      "ko": "곧"
+     },
+     {
+      "en": "bus",
+      "ko": "버스"
+     },
+     {
+      "en": "last train",
+      "ko": "마지막 기차"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     }
+    ]
+   },
+   {
+    "title": "미래 표현: will / be going to",
+    "explain": "미래를 말하는 방법은 두 가지입니다. will은 지금 정했거나 예상하는 일에, be going to는 이미 계획해 둔 일에 주로 씁니다. 뜻은 둘 다 '~할 것이다'입니다.\nbe going to에서는 be동사를 주어에 맞추고(am / is / are), to 뒤에는 동사원형을 씁니다. 토익에서는 going to 뒤의 동사 모양과 be동사의 수 일치를 묻습니다.",
+    "points": [
+     "will + 동사원형: I will call you later.",
+     "am / is / are + going to + 동사원형: I am going to visit Busan.",
+     "주어에 맞춰 be동사: She is going to / They are going to",
+     "부정: will not(won't) / am not going to",
+     "going to 뒤는 항상 원형: is going to visits (X)"
+    ],
+    "examples": [
+     {
+      "en": "I am going to visit Busan next week.",
+      "ko": "나는 다음 주에 부산을 방문할 예정이다.",
+      "note": "am going to + 원형 visit"
+     },
+     {
+      "en": "She is going to book a flight.",
+      "ko": "그녀는 항공편을 예약할 예정이다.",
+      "note": "she → is going to"
+     },
+     {
+      "en": "I will call you later.",
+      "ko": "나중에 전화할게요.",
+      "note": "will + 원형 call"
+     }
+    ],
+    "words": [
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "will not",
+      "ko": "~하지 않을 것이다"
+     },
+     {
+      "en": "won't",
+      "ko": "will not의 줄임말"
+     },
+     {
+      "en": "am going to",
+      "ko": "~할 예정이다 (I)"
+     },
+     {
+      "en": "is going to",
+      "ko": "~할 예정이다 (he / she / it)"
+     },
+     {
+      "en": "are going to",
+      "ko": "~할 예정이다 (you / we / they)"
+     },
+     {
+      "en": "am not going to",
+      "ko": "~하지 않을 예정이다"
+     },
+     {
+      "en": "visit",
+      "ko": "방문하다"
+     },
+     {
+      "en": "visits",
+      "ko": "방문한다 (he / she / it)"
+     },
+     {
+      "en": "book",
+      "ko": "예약하다"
+     },
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "flight",
+      "ko": "항공편"
+     },
+     {
+      "en": "next week",
+      "ko": "다음 주"
+     },
+     {
+      "en": "later",
+      "ko": "나중에"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "they",
+      "ko": "그들은"
+     },
+     {
+      "en": "you",
+      "ko": "당신에게"
+     },
+     {
+      "en": "a",
+      "ko": "하나의"
+     }
+    ]
+   },
+   {
+    "title": "과거진행형 (was / were + -ing)",
+    "explain": "과거의 어느 때에 '~하고 있었다'라고 말할 때 씁니다. Day 2의 현재진행형(am / is / are + -ing)에서 be동사만 과거로 바꾸면 됩니다.\n주어가 단수이면 was, 복수이면 were입니다. 토익에서는 'when + 과거 문장'과 함께 나와서, 그때 진행 중이던 일을 묻습니다.",
+    "points": [
+     "I / he / she / it + was + -ing",
+     "you / we / they + were + -ing",
+     "부정: was not(wasn't) / were not(weren't) + -ing",
+     "When + 과거, 과거진행: When he called, I was driving.",
+     "at that time(그때), at 7 p.m. yesterday 같은 말과 함께"
+    ],
+    "examples": [
+     {
+      "en": "I was waiting for the bus.",
+      "ko": "나는 버스를 기다리고 있었다.",
+      "note": "I → was + waiting"
+     },
+     {
+      "en": "They were driving to the airport.",
+      "ko": "그들은 공항으로 운전해 가고 있었다.",
+      "note": "they → were + driving"
+     },
+     {
+      "en": "When he called, I was walking to the station.",
+      "ko": "그가 전화했을 때 나는 역으로 걸어가고 있었다.",
+      "note": "전화한 그때 진행 중이던 일"
+     }
+    ],
+    "words": [
+     {
+      "en": "was",
+      "ko": "~이었다 (단수)"
+     },
+     {
+      "en": "were",
+      "ko": "~이었다 (복수)"
+     },
+     {
+      "en": "wasn't",
+      "ko": "was not의 줄임말"
+     },
+     {
+      "en": "weren't",
+      "ko": "were not의 줄임말"
+     },
+     {
+      "en": "wait",
+      "ko": "기다리다"
+     },
+     {
+      "en": "waiting",
+      "ko": "기다리는 중"
+     },
+     {
+      "en": "drive",
+      "ko": "운전하다"
+     },
+     {
+      "en": "driving",
+      "ko": "운전하는 중"
+     },
+     {
+      "en": "walk",
+      "ko": "걷다"
+     },
+     {
+      "en": "walking",
+      "ko": "걷는 중"
+     },
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "called",
+      "ko": "전화했다"
+     },
+     {
+      "en": "when",
+      "ko": "~할 때"
+     },
+     {
+      "en": "at that time",
+      "ko": "그때"
+     },
+     {
+      "en": "for",
+      "ko": "~을"
+     },
+     {
+      "en": "to",
+      "ko": "~으로"
+     },
+     {
+      "en": "bus",
+      "ko": "버스"
+     },
+     {
+      "en": "airport",
+      "ko": "공항"
+     },
+     {
+      "en": "station",
+      "ko": "역"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "they",
+      "ko": "그들은"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     }
+    ]
+   },
+   {
+    "title": "시제를 알려 주는 말 모아 보기",
+    "explain": "토익 시제 문제의 정답은 문장 안의 '시간 표현'이 정해 줍니다. 오늘은 그 표현들을 시제별로 모아서 외웁니다.\n빈칸 문제를 풀 때는 먼저 문장 끝과 맨 앞에서 시간 표현을 찾으세요. now나 at the moment는 현재진행, every나 usually는 현재, yesterday·last·ago는 과거, tomorrow·next·soon은 미래입니다.",
+    "points": [
+     "현재: every day / week, usually, often, always",
+     "현재진행: now, right now, at the moment",
+     "과거: yesterday, last night / week / year, two days ago",
+     "미래: tomorrow, next week / month, soon, later",
+     "시간 표현은 보통 문장 맨 끝이나 맨 앞에 있다"
+    ],
+    "examples": [
+     {
+      "en": "The bus is coming now.",
+      "ko": "버스가 지금 오고 있다.",
+      "note": "now → 현재진행 is coming"
+     },
+     {
+      "en": "I arrived two days ago.",
+      "ko": "나는 이틀 전에 도착했다.",
+      "note": "ago → 과거 arrived"
+     },
+     {
+      "en": "The train will depart soon.",
+      "ko": "기차는 곧 출발할 것이다.",
+      "note": "soon → will depart"
+     }
+    ],
+    "words": [
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "every week",
+      "ko": "매주"
+     },
+     {
+      "en": "usually",
+      "ko": "보통"
+     },
+     {
+      "en": "often",
+      "ko": "자주"
+     },
+     {
+      "en": "always",
+      "ko": "항상"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "right now",
+      "ko": "지금 바로"
+     },
+     {
+      "en": "at the moment",
+      "ko": "지금"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last night",
+      "ko": "어젯밤"
+     },
+     {
+      "en": "last year",
+      "ko": "작년"
+     },
+     {
+      "en": "two days ago",
+      "ko": "이틀 전에"
+     },
+     {
+      "en": "tomorrow",
+      "ko": "내일"
+     },
+     {
+      "en": "next month",
+      "ko": "다음 달"
+     },
+     {
+      "en": "soon",
+      "ko": "곧"
+     },
+     {
+      "en": "later",
+      "ko": "나중에"
+     },
+     {
+      "en": "is coming",
+      "ko": "오고 있다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "arrived",
+      "ko": "도착했다"
+     },
+     {
+      "en": "depart",
+      "ko": "출발하다"
+     },
+     {
+      "en": "will depart",
+      "ko": "출발할 것이다"
+     },
+     {
+      "en": "bus",
+      "ko": "버스"
+     },
+     {
+      "en": "train",
+      "ko": "기차"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(교통·거리) + Part 2 의문문 (제안·요청)",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 탈것과 거리 풍경(getting on, crossing, parked)에 집중한다. (5분)",
+    "Part 2 음원에서 Why don't we / Could you / Would you로 시작하는 질문 10개를 듣고, 수락하는 대답(Sure / Of course / That's a good idea)에 표시한다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Passengers are getting on the bus.",
+     "ko": "승객들이 버스에 타고 있다."
+    },
+    {
+     "en": "Some cars are parked on the street.",
+     "ko": "차 몇 대가 길에 주차되어 있다."
+    },
+    {
+     "en": "Why don't we take a taxi? — That's a good idea.",
+     "ko": "택시를 타는 게 어때요? — 좋은 생각이에요."
+    },
+    {
+     "en": "Could you book a flight for me? — Sure, no problem.",
+     "ko": "항공편을 예약해 주시겠어요? — 그럼요, 문제없어요."
+    },
+    {
+     "en": "When does the train depart? — In ten minutes.",
+     "ko": "기차는 언제 출발하나요? — 10분 뒤에요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "기차",
+   "answer": "train"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "항공편",
+   "answer": "flight"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "지도",
+   "answer": "map"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "도시",
+   "answer": "city"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "운전하다",
+   "answer": "drive"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "걷다",
+   "answer": "walk"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "놓치다",
+   "answer": "miss"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "먼",
+   "answer": "far"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "곧장",
+   "answer": "straight"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "어제",
+   "answer": "yesterday"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "출발하다",
+   "answer": "depart"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "목적지",
+   "answer": "destination"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "승객",
+   "answer": "passenger"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "짐",
+   "answer": "luggage"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "예약",
+   "answer": "reservation"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "경비",
+   "answer": "expense"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "안건",
+   "answer": "agenda",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "연기하다",
+   "answer": "postpone",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "She ____ the bus every day.",
+   "choices": [
+    "A take",
+    "B took",
+    "C taking",
+    "D takes"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "I ____ the last train yesterday.",
+   "choices": [
+    "A miss",
+    "B missed",
+    "C will miss",
+    "D missing"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "He ____ next Friday.",
+   "choices": [
+    "A will return",
+    "B returned",
+    "C returns yesterday",
+    "D returning"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "I am going to ____ Busan next week.",
+   "choices": [
+    "A visits",
+    "B visited",
+    "C visit",
+    "D visiting"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "She ____ going to book a flight.",
+   "choices": [
+    "A are",
+    "B am",
+    "C be",
+    "D is"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "I ____ waiting for the bus at that time.",
+   "choices": [
+    "A was",
+    "B were",
+    "C am",
+    "D will"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "They ____ driving to the airport.",
+   "choices": [
+    "A was",
+    "B is",
+    "C were",
+    "D be"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The bus ____ now.",
+   "choices": [
+    "A came",
+    "B is coming",
+    "C will came",
+    "D come"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "I arrived two days ____.",
+   "choices": [
+    "A later",
+    "B soon",
+    "C next",
+    "D ago"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "We do not have ____ luggage.",
+   "choices": [
+    "A many",
+    "B much",
+    "C a",
+    "D few"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "나는 버스를 타고 출근한다.",
+   "answer": "I take the bus to work."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "나는 마지막 기차를 놓쳤다.",
+   "answer": "I missed the last train."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "호텔은 멀지 않다.",
+   "answer": "The hotel is not far."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "항공편이 지연되었다.",
+   "answer": "The flight is delayed."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "내 짐은 어디에 있나요?",
+   "answer": "Where is my luggage?"
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "나는 부산을 방문할 예정이다.",
+   "answer": "I am going to visit Busan."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "나는 버스를 기다리고 있었다.",
+   "answer": "I was waiting for the bus."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "우리는 회의를 연기했다.",
+   "answer": "We postponed the meeting.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Why don't we take a taxi?",
+   "choices": [
+    "A In ten minutes.",
+    "B That's a good idea.",
+    "C On the street.",
+    "D Yes, I did."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Could you book a flight for me?",
+   "choices": [
+    "A Sure, no problem.",
+    "B In ten minutes.",
+    "C It's a direct flight.",
+    "D On the bus."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Passengers are ____ on the bus.",
+   "choices": [
+    "A get",
+    "B got",
+    "C gets",
+    "D getting"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "Some cars are ____ on the street.",
+   "choices": [
+    "A park",
+    "B parking",
+    "C parked",
+    "D parks"
+   ],
+   "answer": "C",
+   "lc": true
+  }
+ ]
+}
