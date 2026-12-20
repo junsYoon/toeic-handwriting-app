@@ -1,0 +1,1230 @@
+{
+ "date": "2026-12-21",
+ "day": 9,
+ "study": {
+  "words_basic": [
+   {
+    "en": "borrow",
+    "ko": "빌리다",
+    "ex": "Can I borrow your pen?",
+    "ex_ko": "펜을 빌릴 수 있을까요?"
+   },
+   {
+    "en": "lend",
+    "ko": "빌려주다",
+    "ex": "I can lend you some money.",
+    "ex_ko": "내가 돈을 좀 빌려줄 수 있다."
+   },
+   {
+    "en": "sign",
+    "ko": "서명하다",
+    "ex": "Please sign here.",
+    "ex_ko": "여기에 서명해 주세요."
+   },
+   {
+    "en": "earn",
+    "ko": "벌다",
+    "ex": "She earns a good salary.",
+    "ex_ko": "그녀는 급여를 많이 번다."
+   },
+   {
+    "en": "lose",
+    "ko": "잃다",
+    "ex": "I lost my card yesterday.",
+    "ex_ko": "나는 어제 카드를 잃어버렸다."
+   },
+   {
+    "en": "grow",
+    "ko": "자라다",
+    "ex": "The company is growing fast.",
+    "ex_ko": "그 회사는 빠르게 성장하고 있다."
+   },
+   {
+    "en": "rise",
+    "ko": "오르다",
+    "ex": "Prices rise every year.",
+    "ex_ko": "가격은 매년 오른다."
+   },
+   {
+    "en": "fall",
+    "ko": "떨어지다",
+    "ex": "Sales fell last month.",
+    "ex_ko": "지난달에 판매량이 떨어졌다."
+   },
+   {
+    "en": "drop",
+    "ko": "떨어뜨리다",
+    "ex": "He dropped his phone.",
+    "ex_ko": "그는 전화기를 떨어뜨렸다."
+   },
+   {
+    "en": "win",
+    "ko": "이기다",
+    "ex": "We won the contract.",
+    "ex_ko": "우리는 그 계약을 따냈다."
+   },
+   {
+    "en": "own",
+    "ko": "소유하다",
+    "ex": "He owns a small shop.",
+    "ex_ko": "그는 작은 가게를 소유하고 있다."
+   },
+   {
+    "en": "share",
+    "ko": "나누다",
+    "ex": "Please share the file with me.",
+    "ex_ko": "그 파일을 나와 공유해 주세요."
+   },
+   {
+    "en": "low",
+    "ko": "낮은",
+    "ex": "The price is very low.",
+    "ex_ko": "가격이 아주 낮다."
+   },
+   {
+    "en": "high",
+    "ko": "높은",
+    "ex": "The cost is too high.",
+    "ex_ko": "비용이 너무 높다."
+   },
+   {
+    "en": "safe",
+    "ko": "안전한",
+    "ex": "Your money is safe here.",
+    "ex_ko": "당신의 돈은 여기서 안전하다."
+   },
+   {
+    "en": "sure",
+    "ko": "확실한",
+    "ex": "Are you sure about that?",
+    "ex_ko": "그것에 대해 확실한가요?"
+   },
+   {
+    "en": "rich",
+    "ko": "부유한",
+    "ex": "He is a rich man.",
+    "ex_ko": "그는 부유한 사람이다."
+   },
+   {
+    "en": "poor",
+    "ko": "가난한",
+    "ex": "The service was poor.",
+    "ex_ko": "서비스가 형편없었다."
+   },
+   {
+    "en": "simple",
+    "ko": "간단한",
+    "ex": "The form is very simple.",
+    "ex_ko": "그 양식은 아주 간단하다."
+   },
+   {
+    "en": "clear",
+    "ko": "분명한",
+    "ex": "The rule is very clear.",
+    "ex_ko": "그 규칙은 아주 분명하다."
+   },
+   {
+    "en": "extra",
+    "ko": "추가의",
+    "ex": "There is no extra cost.",
+    "ex_ko": "추가 비용은 없다."
+   },
+   {
+    "en": "less",
+    "ko": "더 적은",
+    "ex": "We spent less money this year.",
+    "ex_ko": "우리는 올해 돈을 덜 썼다."
+   },
+   {
+    "en": "more",
+    "ko": "더 많은",
+    "ex": "We need more time.",
+    "ex_ko": "우리는 시간이 더 필요하다."
+   },
+   {
+    "en": "most",
+    "ko": "대부분의",
+    "ex": "Most customers pay by card.",
+    "ex_ko": "대부분의 고객은 카드로 계산한다."
+   },
+   {
+    "en": "already",
+    "ko": "이미",
+    "ex": "I have already paid.",
+    "ex_ko": "나는 이미 지불했다."
+   },
+   {
+    "en": "yet",
+    "ko": "아직",
+    "ex": "I have not paid yet.",
+    "ex_ko": "나는 아직 지불하지 않았다."
+   },
+   {
+    "en": "just",
+    "ko": "방금",
+    "ex": "He has just left.",
+    "ex_ko": "그는 방금 떠났다."
+   },
+   {
+    "en": "since",
+    "ko": "~이후로",
+    "ex": "I have worked here since 2020.",
+    "ex_ko": "나는 2020년부터 여기서 일해 왔다."
+   },
+   {
+    "en": "ever",
+    "ko": "지금까지",
+    "ex": "Have you ever visited Busan?",
+    "ex_ko": "부산에 가 본 적이 있나요?"
+   },
+   {
+    "en": "still",
+    "ko": "여전히",
+    "ex": "He is still at the bank.",
+    "ex_ko": "그는 아직 은행에 있다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "account",
+    "ko": "계좌",
+    "ex": "I opened a bank account.",
+    "ex_ko": "나는 은행 계좌를 개설했다."
+   },
+   {
+    "en": "deposit",
+    "ko": "입금하다",
+    "ex": "I deposited the check today.",
+    "ex_ko": "나는 오늘 수표를 입금했다."
+   },
+   {
+    "en": "withdraw",
+    "ko": "인출하다",
+    "ex": "I need to withdraw some cash.",
+    "ex_ko": "나는 현금을 좀 인출해야 한다."
+   },
+   {
+    "en": "balance",
+    "ko": "잔액",
+    "ex": "Please check your account balance.",
+    "ex_ko": "계좌 잔액을 확인해 주세요."
+   },
+   {
+    "en": "transfer",
+    "ko": "송금하다",
+    "ex": "I transferred the money yesterday.",
+    "ex_ko": "나는 어제 돈을 송금했다."
+   },
+   {
+    "en": "loan",
+    "ko": "대출",
+    "ex": "She applied for a loan.",
+    "ex_ko": "그녀는 대출을 신청했다."
+   },
+   {
+    "en": "interest",
+    "ko": "이자",
+    "ex": "The interest rate is low.",
+    "ex_ko": "이자율이 낮다."
+   },
+   {
+    "en": "budget",
+    "ko": "예산",
+    "ex": "We have a small budget.",
+    "ex_ko": "우리는 예산이 적다."
+   },
+   {
+    "en": "profit",
+    "ko": "이익",
+    "ex": "The company made a profit.",
+    "ex_ko": "그 회사는 이익을 냈다."
+   },
+   {
+    "en": "revenue",
+    "ko": "수익",
+    "ex": "Revenue has increased this year.",
+    "ex_ko": "올해 수익이 증가했다."
+   },
+   {
+    "en": "invest",
+    "ko": "투자하다",
+    "ex": "They invest in new companies.",
+    "ex_ko": "그들은 새 회사에 투자한다."
+   },
+   {
+    "en": "investment",
+    "ko": "투자",
+    "ex": "It was a good investment.",
+    "ex_ko": "그것은 좋은 투자였다."
+   },
+   {
+    "en": "fund",
+    "ko": "자금",
+    "ex": "We need more funds.",
+    "ex_ko": "우리는 자금이 더 필요하다."
+   },
+   {
+    "en": "tax",
+    "ko": "세금",
+    "ex": "The price includes tax.",
+    "ex_ko": "가격에 세금이 포함되어 있다."
+   },
+   {
+    "en": "fee",
+    "ko": "수수료",
+    "ex": "There is a small fee.",
+    "ex_ko": "수수료가 조금 있다."
+   },
+   {
+    "en": "currency",
+    "ko": "통화",
+    "ex": "You can exchange currency here.",
+    "ex_ko": "여기서 환전할 수 있다."
+   },
+   {
+    "en": "statement",
+    "ko": "명세서",
+    "ex": "I received my bank statement.",
+    "ex_ko": "나는 은행 명세서를 받았다."
+   },
+   {
+    "en": "transaction",
+    "ko": "거래",
+    "ex": "The transaction was completed.",
+    "ex_ko": "거래가 완료되었다."
+   },
+   {
+    "en": "financial",
+    "ko": "재정의",
+    "ex": "We need a financial report.",
+    "ex_ko": "우리는 재정 보고서가 필요하다."
+   },
+   {
+    "en": "due",
+    "ko": "지불 기한이 된",
+    "ex": "The payment is due on Friday.",
+    "ex_ko": "지불 기한은 금요일이다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "Please sign your name here.",
+    "ko": "여기에 이름을 서명해 주세요."
+   },
+   {
+    "en": "I lost my card yesterday.",
+    "ko": "나는 어제 카드를 잃어버렸다."
+   },
+   {
+    "en": "The price is very low.",
+    "ko": "가격이 아주 낮다."
+   },
+   {
+    "en": "We need more time.",
+    "ko": "우리는 시간이 더 필요하다."
+   },
+   {
+    "en": "I have already paid.",
+    "ko": "나는 이미 지불했다."
+   },
+   {
+    "en": "I have not paid yet.",
+    "ko": "나는 아직 지불하지 않았다."
+   },
+   {
+    "en": "He has just left.",
+    "ko": "그는 방금 떠났다."
+   },
+   {
+    "en": "I have worked here since 2020.",
+    "ko": "나는 2020년부터 여기서 일해 왔다."
+   },
+   {
+    "en": "She has lived here for five years.",
+    "ko": "그녀는 5년 동안 여기서 살아 왔다."
+   },
+   {
+    "en": "I opened a bank account.",
+    "ko": "나는 은행 계좌를 개설했다."
+   },
+   {
+    "en": "She applied for a loan.",
+    "ko": "그녀는 대출을 신청했다."
+   },
+   {
+    "en": "The interest rate is low.",
+    "ko": "이자율이 낮다."
+   },
+   {
+    "en": "The payment is due on Friday.",
+    "ko": "지불 기한은 금요일이다."
+   },
+   {
+    "en": "Revenue has increased this year.",
+    "ko": "올해 수익이 증가했다."
+   },
+   {
+    "en": "Have you ever visited Busan?",
+    "ko": "부산에 가 본 적이 있나요?"
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재완료 (have / has + 과거분사)",
+    "explain": "과거에 시작된 일이 지금까지 이어지거나 지금과 관련이 있을 때 'have + 과거분사(p.p.)'를 씁니다. '~해 왔다, ~한 적이 있다, 이미 ~했다'로 해석합니다.\n주어가 he, she, it이나 단수 명사이면 has, 나머지는 have입니다. 과거분사는 규칙 동사라면 과거형과 똑같이 -ed이고, 불규칙 동사는 따로 외워야 합니다. 토익에서는 has / have의 수 일치와 뒤의 동사 모양을 묻습니다.",
+    "points": [
+     "I / you / we / they + have + p.p.",
+     "he / she / it + has + p.p.",
+     "규칙 동사의 p.p.는 과거형과 같다: worked, increased, visited",
+     "불규칙 p.p.: pay → paid, leave → left, lose → lost, send → sent, be → been",
+     "부정: have not(haven't) / has not(hasn't) + p.p."
+    ],
+    "examples": [
+     {
+      "en": "I have worked here since 2020.",
+      "ko": "나는 2020년부터 여기서 일해 왔다.",
+      "note": "지금까지 이어지는 일"
+     },
+     {
+      "en": "Revenue has increased this year.",
+      "ko": "올해 수익이 증가했다.",
+      "note": "단수 주어 → has"
+     },
+     {
+      "en": "She has not paid the fee.",
+      "ko": "그녀는 수수료를 내지 않았다.",
+      "note": "has not + p.p. paid"
+     }
+    ],
+    "words": [
+     {
+      "en": "have",
+      "ko": "(현재완료를 만드는 말)"
+     },
+     {
+      "en": "has",
+      "ko": "(현재완료를 만드는 말, he / she / it)"
+     },
+     {
+      "en": "have not",
+      "ko": "~하지 않았다"
+     },
+     {
+      "en": "haven't",
+      "ko": "have not의 줄임말"
+     },
+     {
+      "en": "has not",
+      "ko": "~하지 않았다 (he / she / it)"
+     },
+     {
+      "en": "hasn't",
+      "ko": "has not의 줄임말"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "worked",
+      "ko": "일했다 / 일해 온"
+     },
+     {
+      "en": "increase",
+      "ko": "증가하다"
+     },
+     {
+      "en": "increased",
+      "ko": "증가했다 / 증가한"
+     },
+     {
+      "en": "visit",
+      "ko": "방문하다"
+     },
+     {
+      "en": "visited",
+      "ko": "방문했다 / 방문한"
+     },
+     {
+      "en": "pay",
+      "ko": "지불하다"
+     },
+     {
+      "en": "paid",
+      "ko": "지불했다 / 지불한"
+     },
+     {
+      "en": "leave",
+      "ko": "떠나다"
+     },
+     {
+      "en": "left",
+      "ko": "떠났다 / 떠난"
+     },
+     {
+      "en": "lose",
+      "ko": "잃다"
+     },
+     {
+      "en": "lost",
+      "ko": "잃었다 / 잃은"
+     },
+     {
+      "en": "send",
+      "ko": "보내다"
+     },
+     {
+      "en": "sent",
+      "ko": "보냈다 / 보낸"
+     },
+     {
+      "en": "be",
+      "ko": "~이다"
+     },
+     {
+      "en": "been",
+      "ko": "be의 과거분사"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "since",
+      "ko": "~이후로"
+     },
+     {
+      "en": "revenue",
+      "ko": "수익"
+     },
+     {
+      "en": "this year",
+      "ko": "올해"
+     },
+     {
+      "en": "fee",
+      "ko": "수수료"
+     }
+    ]
+   },
+   {
+    "title": "since / for: 얼마 동안 이어졌는지",
+    "explain": "현재완료와 가장 자주 함께 쓰는 말입니다. since 뒤에는 '시작한 때'(since 2020, since Monday), for 뒤에는 '걸린 기간'(for five years, for two hours)이 옵니다.\n토익에서는 빈칸 뒤를 보면 됩니다. 뒤에 연도·요일·날짜 같은 한 시점이 오면 since, 숫자 + years / months / days 같은 길이가 오면 for입니다. 문장에 since나 for가 보이면 동사는 현재완료를 고르세요.",
+    "points": [
+     "since + 시작 시점: since 2020, since last month, since Monday",
+     "for + 기간: for five years, for two weeks, for a long time",
+     "since / for가 있으면 동사는 have / has + p.p.",
+     "How long have you worked here? — For three years.",
+     "since 뒤에 문장도 올 수 있다: since I joined the company"
+    ],
+    "examples": [
+     {
+      "en": "She has lived here for five years.",
+      "ko": "그녀는 5년 동안 여기서 살아 왔다.",
+      "note": "five years는 기간 → for"
+     },
+     {
+      "en": "I have had this account since 2020.",
+      "ko": "나는 2020년부터 이 계좌를 가지고 있다.",
+      "note": "2020은 시작 시점 → since"
+     },
+     {
+      "en": "We have waited for two hours.",
+      "ko": "우리는 두 시간 동안 기다렸다.",
+      "note": "two hours는 기간 → for"
+     }
+    ],
+    "words": [
+     {
+      "en": "since",
+      "ko": "~이후로, ~부터"
+     },
+     {
+      "en": "for",
+      "ko": "~동안"
+     },
+     {
+      "en": "how long",
+      "ko": "얼마나 오래"
+     },
+     {
+      "en": "last month",
+      "ko": "지난달"
+     },
+     {
+      "en": "Monday",
+      "ko": "월요일"
+     },
+     {
+      "en": "five years",
+      "ko": "5년"
+     },
+     {
+      "en": "two weeks",
+      "ko": "2주"
+     },
+     {
+      "en": "two hours",
+      "ko": "두 시간"
+     },
+     {
+      "en": "a long time",
+      "ko": "오랫동안"
+     },
+     {
+      "en": "lived",
+      "ko": "살았다 / 살아 온"
+     },
+     {
+      "en": "had",
+      "ko": "가졌다 / 가져 온"
+     },
+     {
+      "en": "waited",
+      "ko": "기다렸다 / 기다려 온"
+     },
+     {
+      "en": "worked",
+      "ko": "일했다 / 일해 온"
+     },
+     {
+      "en": "joined",
+      "ko": "입사했다"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "this",
+      "ko": "이"
+     },
+     {
+      "en": "account",
+      "ko": "계좌"
+     },
+     {
+      "en": "company",
+      "ko": "회사"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   },
+   {
+    "title": "already / yet / just / ever",
+    "explain": "현재완료와 함께 쓰는 네 가지 부사입니다. already는 '이미', yet은 '아직(부정문) / 벌써(의문문)', just는 '방금', ever는 '지금까지 한 번이라도'입니다.\n자리를 기억하세요. already, just, ever는 have와 p.p. 사이에 오고, yet은 문장 맨 끝에 옵니다. 토익에서는 이 부사들이 현재완료의 힌트가 됩니다.",
+    "points": [
+     "already(이미): I have already paid. → have와 p.p. 사이",
+     "just(방금): He has just left. → have와 p.p. 사이",
+     "yet(아직): I have not paid yet. → 부정문 끝",
+     "yet(벌써): Have you paid yet? → 의문문 끝",
+     "ever(~한 적 있나요): Have you ever visited Busan?"
+    ],
+    "examples": [
+     {
+      "en": "I have already paid the bill.",
+      "ko": "나는 이미 계산서를 지불했다.",
+      "note": "already → have와 paid 사이"
+     },
+     {
+      "en": "I have not received the statement yet.",
+      "ko": "나는 아직 명세서를 받지 못했다.",
+      "note": "yet → 부정문 끝"
+     },
+     {
+      "en": "He has just left the bank.",
+      "ko": "그는 방금 은행을 떠났다.",
+      "note": "just → has와 left 사이"
+     }
+    ],
+    "words": [
+     {
+      "en": "already",
+      "ko": "이미"
+     },
+     {
+      "en": "yet",
+      "ko": "아직 / 벌써"
+     },
+     {
+      "en": "just",
+      "ko": "방금"
+     },
+     {
+      "en": "ever",
+      "ko": "지금까지 (한 번이라도)"
+     },
+     {
+      "en": "have",
+      "ko": "(현재완료를 만드는 말)"
+     },
+     {
+      "en": "has",
+      "ko": "(현재완료를 만드는 말, he / she / it)"
+     },
+     {
+      "en": "not",
+      "ko": "~않다"
+     },
+     {
+      "en": "paid",
+      "ko": "지불한"
+     },
+     {
+      "en": "left",
+      "ko": "떠난"
+     },
+     {
+      "en": "received",
+      "ko": "받은"
+     },
+     {
+      "en": "visited",
+      "ko": "방문한"
+     },
+     {
+      "en": "bill",
+      "ko": "계산서"
+     },
+     {
+      "en": "statement",
+      "ko": "명세서"
+     },
+     {
+      "en": "bank",
+      "ko": "은행"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     }
+    ]
+   },
+   {
+    "title": "현재완료 vs 과거: 무엇을 고를까",
+    "explain": "둘 다 지난 일을 말하지만 쓰임이 다릅니다. 과거형은 '언제' 일어났는지가 분명한 끝난 일, 현재완료는 '지금까지' 이어지거나 때를 밝히지 않은 일입니다.\n그래서 yesterday, last week, ~ ago, in 2020처럼 끝난 과거 시점이 있으면 현재완료를 쓸 수 없고 과거형만 씁니다. 반대로 since, for, already, yet이 있으면 현재완료입니다. 토익 시제 문제의 핵심입니다.",
+    "points": [
+     "과거 표시(yesterday, last ~, ~ ago, in 2020) → 과거형: I paid yesterday.",
+     "since / for / already / yet / just / so far → 현재완료: I have already paid.",
+     "I have paid yesterday. (X) → 끝난 시점과 현재완료는 함께 못 쓴다",
+     "When으로 묻는 질문은 과거형: When did you open the account?",
+     "this year, today처럼 아직 안 끝난 기간은 현재완료 가능"
+    ],
+    "examples": [
+     {
+      "en": "I transferred the money yesterday.",
+      "ko": "나는 어제 돈을 송금했다.",
+      "note": "yesterday → 과거형"
+     },
+     {
+      "en": "I have already transferred the money.",
+      "ko": "나는 이미 돈을 송금했다.",
+      "note": "already → 현재완료"
+     },
+     {
+      "en": "She opened the account in 2020.",
+      "ko": "그녀는 2020년에 그 계좌를 개설했다.",
+      "note": "in 2020 → 과거형"
+     }
+    ],
+    "words": [
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last week",
+      "ko": "지난주"
+     },
+     {
+      "en": "ago",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "in 2020",
+      "ko": "2020년에"
+     },
+     {
+      "en": "since",
+      "ko": "~이후로"
+     },
+     {
+      "en": "for",
+      "ko": "~동안"
+     },
+     {
+      "en": "already",
+      "ko": "이미"
+     },
+     {
+      "en": "yet",
+      "ko": "아직"
+     },
+     {
+      "en": "just",
+      "ko": "방금"
+     },
+     {
+      "en": "so far",
+      "ko": "지금까지"
+     },
+     {
+      "en": "this year",
+      "ko": "올해"
+     },
+     {
+      "en": "today",
+      "ko": "오늘"
+     },
+     {
+      "en": "when",
+      "ko": "언제"
+     },
+     {
+      "en": "did",
+      "ko": "(과거 의문문을 만드는 말)"
+     },
+     {
+      "en": "pay",
+      "ko": "지불하다"
+     },
+     {
+      "en": "paid",
+      "ko": "지불했다 / 지불한"
+     },
+     {
+      "en": "transfer",
+      "ko": "송금하다"
+     },
+     {
+      "en": "transferred",
+      "ko": "송금했다 / 송금한"
+     },
+     {
+      "en": "open",
+      "ko": "개설하다, 열다"
+     },
+     {
+      "en": "opened",
+      "ko": "개설했다"
+     },
+     {
+      "en": "money",
+      "ko": "돈"
+     },
+     {
+      "en": "account",
+      "ko": "계좌"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(창구·서류) + Part 2 의문문 (Have you ~?)",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 손으로 하는 동작(signing, handing, counting, filling out)에 집중한다. (5분)",
+    "Part 2 음원에서 Have you / Has he로 시작하는 질문 10개를 듣고, 대답에 already / yet / not yet이 들리는지 표시한다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A man is signing a document.",
+     "ko": "남자가 서류에 서명하고 있다."
+    },
+    {
+     "en": "A woman is counting some money.",
+     "ko": "여자가 돈을 세고 있다."
+    },
+    {
+     "en": "Have you paid the bill? — Yes, I already have.",
+     "ko": "계산서를 지불했나요? — 네, 이미 했어요."
+    },
+    {
+     "en": "Has the payment arrived? — Not yet.",
+     "ko": "대금이 들어왔나요? — 아직이요."
+    },
+    {
+     "en": "How long have you worked here? — For three years.",
+     "ko": "여기서 얼마나 오래 일했나요? — 3년 동안이요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "빌리다",
+   "answer": "borrow"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "서명하다",
+   "answer": "sign"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "벌다",
+   "answer": "earn"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "잃다",
+   "answer": "lose"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "오르다",
+   "answer": "rise"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "나누다",
+   "answer": "share"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "낮은",
+   "answer": "low"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "안전한",
+   "answer": "safe"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "이미",
+   "answer": "already"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "여전히",
+   "answer": "still"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "계좌",
+   "answer": "account"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "잔액",
+   "answer": "balance"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "대출",
+   "answer": "loan"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "예산",
+   "answer": "budget"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "이익",
+   "answer": "profit"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "세금",
+   "answer": "tax"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "목적지",
+   "answer": "destination",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "짐",
+   "answer": "luggage",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "I ____ worked here since 2020.",
+   "choices": [
+    "A has",
+    "B am",
+    "C have",
+    "D was"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "Revenue ____ increased this year.",
+   "choices": [
+    "A has",
+    "B have",
+    "C are",
+    "D were"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "She has lived here ____ five years.",
+   "choices": [
+    "A since",
+    "B at",
+    "C in",
+    "D for"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "I have had this account ____ 2020.",
+   "choices": [
+    "A for",
+    "B since",
+    "C during",
+    "D ago"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I have ____ paid the bill.",
+   "choices": [
+    "A yet",
+    "B ago",
+    "C already",
+    "D last"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "I have not received the statement ____.",
+   "choices": [
+    "A yet",
+    "B just",
+    "C ever",
+    "D already"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "He has just ____ the bank.",
+   "choices": [
+    "A leave",
+    "B leaves",
+    "C leaving",
+    "D left"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "I ____ the money yesterday.",
+   "choices": [
+    "A have transferred",
+    "B transferred",
+    "C transfer",
+    "D has transferred"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "She ____ the account in 2020.",
+   "choices": [
+    "A has opened",
+    "B have opened",
+    "C opens",
+    "D opened"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "They ____ going to visit the bank tomorrow.",
+   "choices": [
+    "A is",
+    "B are",
+    "C was",
+    "D be"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "여기에 이름을 서명해 주세요.",
+   "answer": "Please sign your name here."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "가격이 아주 낮다.",
+   "answer": "The price is very low."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "나는 이미 지불했다.",
+   "answer": "I have already paid."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "나는 아직 지불하지 않았다.",
+   "answer": "I have not paid yet."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "나는 2020년부터 여기서 일해 왔다.",
+   "answer": "I have worked here since 2020."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "나는 은행 계좌를 개설했다.",
+   "answer": "I opened a bank account."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "이자율이 낮다.",
+   "answer": "The interest rate is low."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "항공편이 지연되었다.",
+   "answer": "The flight is delayed.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Have you paid the bill?",
+   "choices": [
+    "A For three years.",
+    "B Not yet arrived.",
+    "C Yes, I already have.",
+    "D At the bank."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "How long have you worked here?",
+   "choices": [
+    "A For three years.",
+    "B Yes, I have.",
+    "C Not yet.",
+    "D By card."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "A man is ____ a document.",
+   "choices": [
+    "A sign",
+    "B signing",
+    "C signed",
+    "D signs"
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A woman is ____ some money.",
+   "choices": [
+    "A count",
+    "B counts",
+    "C counted",
+    "D counting"
+   ],
+   "answer": "D",
+   "lc": true
+  }
+ ]
+}
