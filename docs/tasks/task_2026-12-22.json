@@ -1,0 +1,1226 @@
+{
+ "date": "2026-12-22",
+ "day": 10,
+ "study": {
+  "words_basic": [
+   {
+    "en": "home",
+    "ko": "집",
+    "ex": "I work at home on Fridays.",
+    "ex_ko": "나는 금요일마다 집에서 일한다."
+   },
+   {
+    "en": "house",
+    "ko": "주택",
+    "ex": "They bought a new house.",
+    "ex_ko": "그들은 새 집을 샀다."
+   },
+   {
+    "en": "family",
+    "ko": "가족",
+    "ex": "I have a big family.",
+    "ex_ko": "나는 대가족이다."
+   },
+   {
+    "en": "friend",
+    "ko": "친구",
+    "ex": "She is my best friend.",
+    "ex_ko": "그녀는 나의 가장 친한 친구다."
+   },
+   {
+    "en": "people",
+    "ko": "사람들",
+    "ex": "Many people work here.",
+    "ex_ko": "많은 사람들이 여기서 일한다."
+   },
+   {
+    "en": "man",
+    "ko": "남자",
+    "ex": "A man is waiting outside.",
+    "ex_ko": "한 남자가 밖에서 기다리고 있다."
+   },
+   {
+    "en": "woman",
+    "ko": "여자",
+    "ex": "The woman is our new manager.",
+    "ex_ko": "그 여자는 우리의 새 관리자다."
+   },
+   {
+    "en": "child",
+    "ko": "아이",
+    "ex": "The child is sleeping now.",
+    "ex_ko": "아이는 지금 자고 있다."
+   },
+   {
+    "en": "water",
+    "ko": "물",
+    "ex": "Can I have some water?",
+    "ex_ko": "물 좀 주시겠어요?"
+   },
+   {
+    "en": "food",
+    "ko": "음식",
+    "ex": "The food was very good.",
+    "ex_ko": "음식이 아주 좋았다."
+   },
+   {
+    "en": "coffee",
+    "ko": "커피",
+    "ex": "I drink coffee every morning.",
+    "ex_ko": "나는 매일 아침 커피를 마신다."
+   },
+   {
+    "en": "tea",
+    "ko": "차",
+    "ex": "Would you like some tea?",
+    "ex_ko": "차 좀 드시겠어요?"
+   },
+   {
+    "en": "bread",
+    "ko": "빵",
+    "ex": "I had bread for breakfast.",
+    "ex_ko": "나는 아침으로 빵을 먹었다."
+   },
+   {
+    "en": "eat",
+    "ko": "먹다",
+    "ex": "We eat lunch at noon.",
+    "ex_ko": "우리는 정오에 점심을 먹는다."
+   },
+   {
+    "en": "drink",
+    "ko": "마시다",
+    "ex": "Please drink more water.",
+    "ex_ko": "물을 더 마시세요."
+   },
+   {
+    "en": "cook",
+    "ko": "요리하다",
+    "ex": "He cooks dinner every night.",
+    "ex_ko": "그는 매일 밤 저녁을 요리한다."
+   },
+   {
+    "en": "sleep",
+    "ko": "자다",
+    "ex": "I sleep seven hours a day.",
+    "ex_ko": "나는 하루에 일곱 시간 잔다."
+   },
+   {
+    "en": "live",
+    "ko": "살다",
+    "ex": "I live near the office.",
+    "ex_ko": "나는 사무실 근처에 산다."
+   },
+   {
+    "en": "feel",
+    "ko": "느끼다",
+    "ex": "I feel much better today.",
+    "ex_ko": "나는 오늘 훨씬 나아졌다."
+   },
+   {
+    "en": "think",
+    "ko": "생각하다",
+    "ex": "I think it is a good plan.",
+    "ex_ko": "나는 그것이 좋은 계획이라고 생각한다."
+   },
+   {
+    "en": "know",
+    "ko": "알다",
+    "ex": "Do you know his name?",
+    "ex_ko": "그의 이름을 아나요?"
+   },
+   {
+    "en": "learn",
+    "ko": "배우다",
+    "ex": "I am learning English.",
+    "ex_ko": "나는 영어를 배우고 있다."
+   },
+   {
+    "en": "study",
+    "ko": "공부하다",
+    "ex": "She studies every night.",
+    "ex_ko": "그녀는 매일 밤 공부한다."
+   },
+   {
+    "en": "teach",
+    "ko": "가르치다",
+    "ex": "He teaches English.",
+    "ex_ko": "그는 영어를 가르친다."
+   },
+   {
+    "en": "play",
+    "ko": "놀다, 경기하다",
+    "ex": "They play tennis on Sundays.",
+    "ex_ko": "그들은 일요일마다 테니스를 친다."
+   },
+   {
+    "en": "hot",
+    "ko": "뜨거운",
+    "ex": "The coffee is too hot.",
+    "ex_ko": "커피가 너무 뜨겁다."
+   },
+   {
+    "en": "cold",
+    "ko": "추운",
+    "ex": "It is very cold today.",
+    "ex_ko": "오늘은 아주 춥다."
+   },
+   {
+    "en": "clean",
+    "ko": "깨끗한",
+    "ex": "The room is very clean.",
+    "ex_ko": "그 방은 아주 깨끗하다."
+   },
+   {
+    "en": "tired",
+    "ko": "피곤한",
+    "ex": "I am tired after work.",
+    "ex_ko": "나는 퇴근 후에 피곤하다."
+   },
+   {
+    "en": "hungry",
+    "ko": "배고픈",
+    "ex": "I am hungry now.",
+    "ex_ko": "나는 지금 배고프다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "contract",
+    "ko": "계약서",
+    "ex": "Please read the contract carefully.",
+    "ex_ko": "계약서를 주의 깊게 읽어 주세요."
+   },
+   {
+    "en": "agreement",
+    "ko": "합의",
+    "ex": "We reached an agreement.",
+    "ex_ko": "우리는 합의에 이르렀다."
+   },
+   {
+    "en": "signature",
+    "ko": "서명",
+    "ex": "We need your signature here.",
+    "ex_ko": "여기에 당신의 서명이 필요하다."
+   },
+   {
+    "en": "negotiate",
+    "ko": "협상하다",
+    "ex": "They negotiated a better price.",
+    "ex_ko": "그들은 더 좋은 가격을 협상했다."
+   },
+   {
+    "en": "negotiation",
+    "ko": "협상",
+    "ex": "The negotiation took two days.",
+    "ex_ko": "협상은 이틀이 걸렸다."
+   },
+   {
+    "en": "term",
+    "ko": "조건, 기간",
+    "ex": "Please check the terms.",
+    "ex_ko": "조건을 확인해 주세요."
+   },
+   {
+    "en": "condition",
+    "ko": "조건",
+    "ex": "The conditions are very clear.",
+    "ex_ko": "조건이 아주 분명하다."
+   },
+   {
+    "en": "renew",
+    "ko": "갱신하다",
+    "ex": "I want to renew my contract.",
+    "ex_ko": "나는 계약을 갱신하고 싶다."
+   },
+   {
+    "en": "expire",
+    "ko": "만료되다",
+    "ex": "The contract expires in June.",
+    "ex_ko": "그 계약은 6월에 만료된다."
+   },
+   {
+    "en": "valid",
+    "ko": "유효한",
+    "ex": "The ticket is valid until Friday.",
+    "ex_ko": "그 표는 금요일까지 유효하다."
+   },
+   {
+    "en": "client",
+    "ko": "고객",
+    "ex": "We met a new client.",
+    "ex_ko": "우리는 새 고객을 만났다."
+   },
+   {
+    "en": "partner",
+    "ko": "동업자",
+    "ex": "He is my business partner.",
+    "ex_ko": "그는 나의 사업 동업자다."
+   },
+   {
+    "en": "deal",
+    "ko": "거래",
+    "ex": "It was a good deal.",
+    "ex_ko": "그것은 좋은 거래였다."
+   },
+   {
+    "en": "terminate",
+    "ko": "종료하다",
+    "ex": "They terminated the contract.",
+    "ex_ko": "그들은 계약을 종료했다."
+   },
+   {
+    "en": "extend",
+    "ko": "연장하다",
+    "ex": "We extended the deadline.",
+    "ex_ko": "우리는 마감일을 연장했다."
+   },
+   {
+    "en": "draft",
+    "ko": "초안",
+    "ex": "I sent you the first draft.",
+    "ex_ko": "내가 첫 초안을 보냈다."
+   },
+   {
+    "en": "approve",
+    "ko": "승인하다",
+    "ex": "The manager approved the plan.",
+    "ex_ko": "관리자가 그 계획을 승인했다."
+   },
+   {
+    "en": "revise",
+    "ko": "수정하다",
+    "ex": "Please revise the draft.",
+    "ex_ko": "초안을 수정해 주세요."
+   },
+   {
+    "en": "legal",
+    "ko": "법률의",
+    "ex": "We need legal advice.",
+    "ex_ko": "우리는 법률 조언이 필요하다."
+   },
+   {
+    "en": "finalize",
+    "ko": "마무리하다",
+    "ex": "We will finalize the deal tomorrow.",
+    "ex_ko": "우리는 내일 거래를 마무리할 것이다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I live near the office.",
+    "ko": "나는 사무실 근처에 산다."
+   },
+   {
+    "en": "I drink coffee every morning.",
+    "ko": "나는 매일 아침 커피를 마신다."
+   },
+   {
+    "en": "It is very cold today.",
+    "ko": "오늘은 아주 춥다."
+   },
+   {
+    "en": "I am tired after work.",
+    "ko": "나는 퇴근 후에 피곤하다."
+   },
+   {
+    "en": "Do you know his name?",
+    "ko": "그의 이름을 아나요?"
+   },
+   {
+    "en": "Please read the contract carefully.",
+    "ko": "계약서를 주의 깊게 읽어 주세요."
+   },
+   {
+    "en": "The contract expires in June.",
+    "ko": "그 계약은 6월에 만료된다."
+   },
+   {
+    "en": "We extended the deadline.",
+    "ko": "우리는 마감일을 연장했다."
+   },
+   {
+    "en": "The manager approved the plan.",
+    "ko": "관리자가 그 계획을 승인했다."
+   },
+   {
+    "en": "Please submit the report by Friday.",
+    "ko": "금요일까지 보고서를 제출해 주세요."
+   },
+   {
+    "en": "The ticket is valid until Friday.",
+    "ko": "그 표는 금요일까지 유효하다."
+   },
+   {
+    "en": "I will call you when I arrive.",
+    "ko": "도착하면 전화할게요."
+   },
+   {
+    "en": "We talked during the meeting.",
+    "ko": "우리는 회의 중에 이야기했다."
+   },
+   {
+    "en": "I will finish it within an hour.",
+    "ko": "나는 한 시간 안에 그것을 끝낼 것이다."
+   },
+   {
+    "en": "We met a new client.",
+    "ko": "우리는 새 고객을 만났다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "by와 until: 둘 다 '~까지'",
+    "explain": "우리말로는 둘 다 '~까지'이지만 뜻이 다릅니다. by는 '늦어도 그때까지 끝낸다'는 마감이고, until은 '그때까지 계속한다'는 지속입니다.\n토익에서는 함께 쓰인 동사로 구별합니다. submit(제출하다), finish(끝내다), return(반납하다)처럼 한 번에 끝나는 동작은 by, wait(기다리다), stay(머무르다), be open(열려 있다)처럼 계속되는 상태는 until과 짝을 이룹니다.",
+    "points": [
+     "by + 시점: 그때까지 (완료) → submit / finish / pay / arrive + by",
+     "until + 시점: 그때까지 (계속) → wait / stay / work / be open / be valid + until",
+     "Please submit the report by Friday. (금요일이 마감)",
+     "The store is open until 9 p.m. (9시까지 계속 열려 있음)",
+     "not ~ until: ~가 되어서야 → The store does not open until 10."
+    ],
+    "examples": [
+     {
+      "en": "Please submit the report by Friday.",
+      "ko": "금요일까지 보고서를 제출해 주세요.",
+      "note": "제출은 한 번에 끝남 → by"
+     },
+     {
+      "en": "The ticket is valid until Friday.",
+      "ko": "그 표는 금요일까지 유효하다.",
+      "note": "유효한 상태가 계속됨 → until"
+     },
+     {
+      "en": "I will wait here until six.",
+      "ko": "나는 6시까지 여기서 기다릴 것이다.",
+      "note": "wait는 계속 → until"
+     }
+    ],
+    "words": [
+     {
+      "en": "by",
+      "ko": "~까지 (마감)"
+     },
+     {
+      "en": "until",
+      "ko": "~까지 (계속)"
+     },
+     {
+      "en": "submit",
+      "ko": "제출하다"
+     },
+     {
+      "en": "finish",
+      "ko": "끝내다"
+     },
+     {
+      "en": "pay",
+      "ko": "지불하다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "wait",
+      "ko": "기다리다"
+     },
+     {
+      "en": "stay",
+      "ko": "머무르다"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "be open",
+      "ko": "열려 있다"
+     },
+     {
+      "en": "be valid",
+      "ko": "유효하다"
+     },
+     {
+      "en": "valid",
+      "ko": "유효한"
+     },
+     {
+      "en": "report",
+      "ko": "보고서"
+     },
+     {
+      "en": "store",
+      "ko": "가게"
+     },
+     {
+      "en": "ticket",
+      "ko": "표"
+     },
+     {
+      "en": "open",
+      "ko": "열린, 열다"
+     },
+     {
+      "en": "Friday",
+      "ko": "금요일"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "six",
+      "ko": "6시"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "does not",
+      "ko": "~하지 않는다"
+     }
+    ]
+   },
+   {
+    "title": "for와 during: 둘 다 '~동안'",
+    "explain": "둘 다 '~동안'이지만 뒤에 오는 말이 다릅니다. for 뒤에는 숫자로 된 기간(two hours, three days), during 뒤에는 행사나 특정 기간의 이름(the meeting, the trip, the summer)이 옵니다.\n토익에서는 빈칸 뒤만 보면 됩니다. 숫자 + 시간 단위가 보이면 for, the + 명사가 보이면 during입니다.",
+    "points": [
+     "for + 숫자 기간: for two hours, for three days, for a week",
+     "during + 특정 기간·행사: during the meeting, during the trip, during lunch",
+     "How long ~? 의 대답은 for",
+     "during 뒤에는 문장이 못 온다 (명사만)",
+     "'~하는 동안'으로 문장을 이으려면 while: while I was waiting"
+    ],
+    "examples": [
+     {
+      "en": "We talked during the meeting.",
+      "ko": "우리는 회의 중에 이야기했다.",
+      "note": "the meeting은 행사 → during"
+     },
+     {
+      "en": "We talked for two hours.",
+      "ko": "우리는 두 시간 동안 이야기했다.",
+      "note": "two hours는 숫자 기간 → for"
+     },
+     {
+      "en": "Please turn off your phone during the presentation.",
+      "ko": "발표 중에는 전화기를 꺼 주세요.",
+      "note": "the presentation → during"
+     }
+    ],
+    "words": [
+     {
+      "en": "for",
+      "ko": "~동안 (숫자 기간)"
+     },
+     {
+      "en": "during",
+      "ko": "~동안 (행사·특정 기간)"
+     },
+     {
+      "en": "while",
+      "ko": "~하는 동안 (뒤에 문장)"
+     },
+     {
+      "en": "how long",
+      "ko": "얼마나 오래"
+     },
+     {
+      "en": "two hours",
+      "ko": "두 시간"
+     },
+     {
+      "en": "three days",
+      "ko": "3일"
+     },
+     {
+      "en": "a week",
+      "ko": "일주일"
+     },
+     {
+      "en": "meeting",
+      "ko": "회의"
+     },
+     {
+      "en": "trip",
+      "ko": "여행"
+     },
+     {
+      "en": "lunch",
+      "ko": "점심"
+     },
+     {
+      "en": "presentation",
+      "ko": "발표"
+     },
+     {
+      "en": "talked",
+      "ko": "이야기했다"
+     },
+     {
+      "en": "turn off",
+      "ko": "끄다"
+     },
+     {
+      "en": "phone",
+      "ko": "전화기"
+     },
+     {
+      "en": "your",
+      "ko": "당신의"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "was waiting",
+      "ko": "기다리고 있었다"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     }
+    ]
+   },
+   {
+    "title": "in / within / before / after + 시간",
+    "explain": "미래의 시간을 말하는 전치사들입니다. in은 '(지금부터) ~ 후에', within은 '~ 이내에', before는 '~ 전에', after는 '~ 후에'입니다.\n특히 in two days는 '이틀 안에'가 아니라 '이틀 뒤에'라는 뜻이라 주의해야 합니다. '이틀 안에'는 within two days입니다. 토익 안내문과 Part 5에서 배송·마감 기한을 말할 때 자주 나옵니다.",
+    "points": [
+     "in + 기간: ~ 후에 → The contract expires in two weeks.",
+     "within + 기간: ~ 이내에 → Please reply within three days.",
+     "before + 시점·행사: ~ 전에 → before Friday, before the meeting",
+     "after + 시점·행사: ~ 후에 → after lunch, after work",
+     "전치사 뒤는 명사(구): after the meeting (O)"
+    ],
+    "examples": [
+     {
+      "en": "I will finish it within an hour.",
+      "ko": "나는 한 시간 안에 그것을 끝낼 것이다.",
+      "note": "한 시간 이내 → within"
+     },
+     {
+      "en": "The contract expires in two weeks.",
+      "ko": "그 계약은 2주 뒤에 만료된다.",
+      "note": "지금부터 2주 뒤 → in"
+     },
+     {
+      "en": "Please sign the contract before the meeting.",
+      "ko": "회의 전에 계약서에 서명해 주세요.",
+      "note": "the meeting 전 → before"
+     }
+    ],
+    "words": [
+     {
+      "en": "in",
+      "ko": "~ 후에"
+     },
+     {
+      "en": "within",
+      "ko": "~ 이내에"
+     },
+     {
+      "en": "before",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "after",
+      "ko": "~ 후에"
+     },
+     {
+      "en": "an hour",
+      "ko": "한 시간"
+     },
+     {
+      "en": "two weeks",
+      "ko": "2주"
+     },
+     {
+      "en": "three days",
+      "ko": "3일"
+     },
+     {
+      "en": "two days",
+      "ko": "이틀"
+     },
+     {
+      "en": "Friday",
+      "ko": "금요일"
+     },
+     {
+      "en": "lunch",
+      "ko": "점심"
+     },
+     {
+      "en": "work",
+      "ko": "일, 근무"
+     },
+     {
+      "en": "meeting",
+      "ko": "회의"
+     },
+     {
+      "en": "contract",
+      "ko": "계약서"
+     },
+     {
+      "en": "expires",
+      "ko": "만료된다"
+     },
+     {
+      "en": "reply",
+      "ko": "답장하다"
+     },
+     {
+      "en": "finish",
+      "ko": "끝내다"
+     },
+     {
+      "en": "sign",
+      "ko": "서명하다"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "it",
+      "ko": "그것을"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "the",
+      "ko": "그"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     }
+    ]
+   },
+   {
+    "title": "when / if 뒤에서는 현재형이 미래를 대신한다",
+    "explain": "'~하면, ~할 때'라는 뜻의 when이나 if로 시작하는 부분에서는, 앞으로 일어날 일이라도 will을 쓰지 않고 현재형을 씁니다. will은 나머지 절반(결과를 말하는 쪽)에만 씁니다.\n토익 Part 5의 단골 함정입니다. when, if, before, after, as soon as, until 바로 뒤의 동사 자리에 will arrive와 arrives가 함께 보기로 나오면 현재형이 답입니다.",
+    "points": [
+     "When / If + 주어 + 현재형, 주어 + will + 동사원형",
+     "I will call you when I arrive. (when I will arrive (X))",
+     "If it rains tomorrow, we will cancel the event.",
+     "before / after / as soon as / until 뒤도 마찬가지",
+     "주어가 he / she / it이면 현재형에 -s: when she arrives"
+    ],
+    "examples": [
+     {
+      "en": "I will call you when I arrive.",
+      "ko": "도착하면 전화할게요.",
+      "note": "when 뒤는 현재형 arrive"
+     },
+     {
+      "en": "If she signs the contract, we will start on Monday.",
+      "ko": "그녀가 계약서에 서명하면 우리는 월요일에 시작할 것이다.",
+      "note": "if 뒤는 현재형 signs"
+     },
+     {
+      "en": "Please wait here until the manager returns.",
+      "ko": "관리자가 돌아올 때까지 여기서 기다려 주세요.",
+      "note": "until 뒤도 현재형 returns"
+     }
+    ],
+    "words": [
+     {
+      "en": "when",
+      "ko": "~할 때, ~하면"
+     },
+     {
+      "en": "if",
+      "ko": "만약 ~하면"
+     },
+     {
+      "en": "before",
+      "ko": "~하기 전에"
+     },
+     {
+      "en": "after",
+      "ko": "~한 후에"
+     },
+     {
+      "en": "as soon as",
+      "ko": "~하자마자"
+     },
+     {
+      "en": "until",
+      "ko": "~할 때까지"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "arrives",
+      "ko": "도착한다 (he / she / it)"
+     },
+     {
+      "en": "rains",
+      "ko": "비가 온다"
+     },
+     {
+      "en": "cancel",
+      "ko": "취소하다"
+     },
+     {
+      "en": "event",
+      "ko": "행사"
+     },
+     {
+      "en": "signs",
+      "ko": "서명한다 (he / she / it)"
+     },
+     {
+      "en": "contract",
+      "ko": "계약서"
+     },
+     {
+      "en": "start",
+      "ko": "시작하다"
+     },
+     {
+      "en": "on Monday",
+      "ko": "월요일에"
+     },
+     {
+      "en": "wait",
+      "ko": "기다리다"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "manager",
+      "ko": "관리자"
+     },
+     {
+      "en": "returns",
+      "ko": "돌아온다 (he / she / it)"
+     },
+     {
+      "en": "tomorrow",
+      "ko": "내일"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "you",
+      "ko": "당신에게"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "it",
+      "ko": "(날씨의 주어)"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(실내 풍경) + Part 2 평서문에 답하기",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 사람이 없는 사진에서 물건의 상태(is placed, are arranged, has been left)를 듣는다. (5분)",
+    "Part 2 음원에서 질문이 아닌 평서문 10개를 듣고, 대답이 동의(I agree / Sure)인지 정보 추가인지 표시한다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Some chairs are arranged in a row.",
+     "ko": "의자 몇 개가 한 줄로 놓여 있다."
+    },
+    {
+     "en": "A document has been left on the desk.",
+     "ko": "서류 하나가 책상 위에 놓여 있다."
+    },
+    {
+     "en": "The contract expires next month. — Let's renew it.",
+     "ko": "계약이 다음 달에 만료돼요. — 갱신합시다."
+    },
+    {
+     "en": "When is the report due? — By Friday.",
+     "ko": "보고서는 언제까지인가요? — 금요일까지요."
+    },
+    {
+     "en": "How long is the meeting? — For about an hour.",
+     "ko": "회의는 얼마나 하나요? — 한 시간쯤이요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "가족",
+   "answer": "family"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "친구",
+   "answer": "friend"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "물",
+   "answer": "water"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "음식",
+   "answer": "food"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "마시다",
+   "answer": "drink"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "살다",
+   "answer": "live"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "생각하다",
+   "answer": "think"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "배우다",
+   "answer": "learn"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "깨끗한",
+   "answer": "clean"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "피곤한",
+   "answer": "tired"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "계약서",
+   "answer": "contract"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "서명",
+   "answer": "signature"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "갱신하다",
+   "answer": "renew"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "만료되다",
+   "answer": "expire"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "연장하다",
+   "answer": "extend"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "승인하다",
+   "answer": "approve"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "잔액",
+   "answer": "balance",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "예산",
+   "answer": "budget",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "Please submit the report ____ Friday.",
+   "choices": [
+    "A until",
+    "B by",
+    "C during",
+    "D in"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The ticket is valid ____ Friday.",
+   "choices": [
+    "A by",
+    "B for",
+    "C while",
+    "D until"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "We talked ____ the meeting.",
+   "choices": [
+    "A during",
+    "B for",
+    "C while",
+    "D until"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "We talked ____ two hours.",
+   "choices": [
+    "A during",
+    "B by",
+    "C for",
+    "D within the"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I will finish it ____ an hour.",
+   "choices": [
+    "A within",
+    "B during",
+    "C until",
+    "D since"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "The contract expires ____ two weeks.",
+   "choices": [
+    "A at",
+    "B on",
+    "C in",
+    "D by the"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "I will call you when I ____.",
+   "choices": [
+    "A will arrive",
+    "B arrived",
+    "C arriving",
+    "D arrive"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "If she ____ the contract, we will start on Monday.",
+   "choices": [
+    "A will sign",
+    "B signs",
+    "C signing",
+    "D signed yesterday"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "Please sign the contract ____ the meeting.",
+   "choices": [
+    "A before",
+    "B within",
+    "C for",
+    "D since"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "She has worked here ____ three years.",
+   "choices": [
+    "A since",
+    "B during",
+    "C for",
+    "D by"
+   ],
+   "answer": "C",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "나는 사무실 근처에 산다.",
+   "answer": "I live near the office."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "오늘은 아주 춥다.",
+   "answer": "It is very cold today."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "나는 퇴근 후에 피곤하다.",
+   "answer": "I am tired after work."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "그 계약은 6월에 만료된다.",
+   "answer": "The contract expires in June."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "우리는 마감일을 연장했다.",
+   "answer": "We extended the deadline."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "그 표는 금요일까지 유효하다.",
+   "answer": "The ticket is valid until Friday."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "도착하면 전화할게요.",
+   "answer": "I will call you when I arrive."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "나는 이미 지불했다.",
+   "answer": "I have already paid.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "When is the report due?",
+   "choices": [
+    "A For about an hour.",
+    "B On the desk.",
+    "C Let's renew it.",
+    "D By Friday."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "How long is the meeting?",
+   "choices": [
+    "A By Friday.",
+    "B For about an hour.",
+    "C In a row.",
+    "D Yes, it is."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Some chairs are ____ in a row.",
+   "choices": [
+    "A arrange",
+    "B arranging",
+    "C arranged",
+    "D arranges"
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A document has been ____ on the desk.",
+   "choices": [
+    "A left",
+    "B leave",
+    "C leaving",
+    "D leaves"
+   ],
+   "answer": "A",
+   "lc": true
+  }
+ ]
+}
