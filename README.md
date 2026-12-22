@@ -18,6 +18,8 @@
   쓰려면 구글 클라우드 콘솔에서 OAuth 클라이언트 ID(웹 애플리케이션)를 하나 만들어야 합니다:
   승인된 자바스크립트 원본 `https://junsyoon.github.io`, 승인된 리디렉션 URI `https://junsyoon.github.io/toeic-handwriting-app/`.
   만든 ID를 설정 칸에 붙여 넣거나 `docs/backup.js`의 `GDRIVE_CLIENT_ID`에 적습니다.
+- 로그인 없이 자동 백업: `tools/backup_apps_script.gs`를 Apps Script 웹 앱으로 배포하고, 설정에 `/exec` 주소와 암호를 한 번 넣습니다.
+  내 드라이브의 `toeic-pen-backup.json`에 저장되고, 매일 다시 로그인할 필요가 없습니다.
 - 백업 파일 내보내기/불러오기: 설정 없이 바로 됩니다. 공유 창에서 구글 드라이브나 파일 앱에 저장합니다.
 
 제출 PDF와 피드백 PDF는 백업에 들어가지 않습니다(제출 PDF는 필기에서 다시 만들 수 있습니다).

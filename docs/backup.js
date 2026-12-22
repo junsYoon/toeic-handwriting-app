@@ -7,8 +7,9 @@ const GD = {
   name: 'toeic-pen-backup.json',
   scope: 'https://www.googleapis.com/auth/drive.appdata',
   clientId: () => GDRIVE_CLIENT_ID || LS.get('gd.client', ''),
-  token() { const t = LS.get('gd.token', null); return t && t.exp > Date.now() + 30000 ? t.value : null; },
-  on: () => !!LS.get('gd.on', false)
+  script: () => LS.get('sb', null),     // {url, key}: 로그인 없는 백업 창구(tools/backup_apps_script.gs)
+  token() { if (GD.script()) return 'script'; const t = LS.get('gd.token', null); return t && t.exp > Date.now() + 30000 ? t.value : null; },
+  on: () => !!GD.script() || !!LS.get('gd.on', false)
 };
 const BACKUP_LS = ['tasks', 'states', 'results', 'submits', 'meta'];
 const isBackupKey = k => typeof k === 'string' && (k.startsWith('ink:') || k.startsWith('note:'));
@@ -50,6 +51,26 @@ idbSet = async (k, v) => { const r = await rawIdbSet(k, v); if (isBackupKey(k)) 
 document.addEventListener('visibilitychange', () => { if (document.hidden && GD.on() && localStorage.getItem('tp.bk.dirty')) driveUpload().catch(() => {}); });
 
 // ── 구글 드라이브 ──
+// 백업 창구 호출. Content-Type을 text/plain으로 둬야 사전 요청(CORS preflight) 없이 Apps Script가 받는다.
+async function scriptCall(cfg, action, data) {
+  const res = await fetch(cfg.url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({key: cfg.key, action, data})});
+  const r = await res.json();
+  if (!r.ok) throw new Error(r.error || 'script');
+  return r;
+}
+async function scriptConnect(url, key) {
+  url = url.trim();
+  if (!/^https:\/\/script\.google\.com\/.+\/exec$/.test(url)) { toast('주소는 https://script.google.com/… 로 시작해 /exec 로 끝나야 해요.'); return; }
+  if (key.length < 8) { toast('암호는 8자 이상으로 정해 주세요.'); return; }
+  try { await scriptCall({url, key}, 'load'); }
+  catch (e) { toast(e.message === 'key' ? '암호가 처음 등록한 것과 달라요.' : '창구에 연결하지 못했어요. 주소와 배포 설정을 확인해 주세요.'); return; }
+  rawLSSet('sb', {url, key});
+  rawLSSet('bk.synced', 0);
+  rawLSSet('gd.on', false);
+  localStorage.removeItem('tp.gd.token');
+  await driveSync(true);
+  render();
+}
 async function gfetch(url, opt) {
   const token = GD.token();
   if (!token) throw new Error('auth');
@@ -69,8 +90,10 @@ async function driveUpload() {
   uploading = true;
   try {
     const data = await makeBackup(), body = JSON.stringify(data);
-    const file = await driveFind();
-    if (file) {
+    const cfg = GD.script();
+    const file = cfg ? null : await driveFind();
+    if (cfg) await scriptCall(cfg, 'save', body);
+    else if (file) {
       await gfetch('https://www.googleapis.com/upload/drive/v3/files/' + file.id + '?uploadType=media', {method: 'PATCH', headers: {'Content-Type': 'application/json'}, body});
     } else {
       const form = new FormData();
@@ -85,6 +108,8 @@ async function driveUpload() {
   } finally { uploading = false; }
 }
 async function driveDownload() {
+  const cfg = GD.script();
+  if (cfg) { const r = await scriptCall(cfg, 'load'); return r.data ? JSON.parse(r.data) : null; }
   const file = await driveFind();
   if (!file) return null;
   return (await gfetch('https://www.googleapis.com/drive/v3/files/' + file.id + '?alt=media')).json();
@@ -160,17 +185,28 @@ function refreshBackupUI() {
   const synced = LS.get('bk.synced', 0), on = GD.on(), token = GD.token(), dirty = !!localStorage.getItem('tp.bk.dirty');
   const status = !on ? '꺼짐' : !token ? '다시 연결이 필요해요 (구글 연결은 1시간마다 끊깁니다)' : dirty ? '올릴 변경 사항이 있어요' : '백업됨';
   backupBox.textContent = '';
-  backupBox.append(
+  const cfg = GD.script();
+  const field = 'margin-top:8px;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px';
+  const url = h('input', {style: field, placeholder: '백업 창구 주소 (https://script.google.com/…/exec)', autocomplete: 'off'});
+  const key = h('input', {style: field, type: 'password', placeholder: '백업 암호 (8자 이상)'});
+  backupBox.append(...[
     h('div', {class: 'label', style: 'margin-top:18px'}, '백업'),
     h('div', {class: 'sub'}, '구글 드라이브: ' + status + (synced ? ' · 마지막 백업 ' + new Date(synced).toLocaleString('ko-KR') : '')),
     !GDRIVE_CLIENT_ID && h('input', {style: 'margin-top:8px;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px', placeholder: '구글 클라이언트 ID (….apps.googleusercontent.com)', value: LS.get('gd.client', ''),
       onchange: e => rawLSSet('gd.client', e.target.value.trim())}),
-    h('div', {class: 'btns'},
-      h('button', {class: 'btn', onclick: driveConnect}, on && !token ? '구글 드라이브 다시 연결' : on ? '지금 백업 확인' : '구글 드라이브 연결'),
-      on && h('button', {class: 'btn', onclick: () => { rawLSSet('gd.on', false); localStorage.removeItem('tp.gd.token'); refreshBackupUI(); }}, '끄기')),
+    cfg ? h('div', {class: 'btns'},
+      h('button', {class: 'btn', onclick: () => driveSync(true)}, '지금 백업 확인'),
+      h('button', {class: 'btn', onclick: () => { localStorage.removeItem('tp.sb'); refreshBackupUI(); }}, '끄기'))
+    : [h('div', {class: 'btns'},
+        h('button', {class: 'btn', onclick: driveConnect}, on && !token ? '구글 드라이브 다시 연결' : on ? '지금 백업 확인' : '구글 드라이브 연결'),
+        on && h('button', {class: 'btn', onclick: () => { rawLSSet('gd.on', false); localStorage.removeItem('tp.gd.token'); refreshBackupUI(); }}, '끄기')),
+      h('div', {class: 'sub', style: 'margin-top:14px'}, '로그인 없이 백업: 창구 주소와 암호를 한 번만 넣으면 돼요.'),
+      url, key,
+      h('div', {class: 'btns'}, h('button', {class: 'btn', onclick: () => scriptConnect(url.value, key.value)}, '로그인 없이 연결'))],
     h('div', {class: 'btns'},
       h('button', {class: 'btn', onclick: exportBackup}, '백업 파일 내보내기'),
-      h('button', {class: 'btn', onclick: () => $backupFile.click()}, '백업 파일 불러오기')));
+      h('button', {class: 'btn', onclick: () => $backupFile.click()}, '백업 파일 불러오기'))
+  ].flat().filter(Boolean));
 }
 // 홈에 한 줄 알림: 백업이 켜져 있는데 연결이 끊겼을 때
 function backupNotice() {
