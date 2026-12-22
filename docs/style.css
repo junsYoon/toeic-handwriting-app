@@ -16,6 +16,10 @@ h1 { font-size: 30px; margin: 8px 0 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 20px; }
 .label { font-size: 15px; font-weight: 600; color: var(--accent); margin-bottom: 10px; }
 .title { font-size: 28px; font-weight: 700; margin-bottom: 10px; }
+.dayhead { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.dayhead .title { margin: 0; flex: 1; text-align: center; }
+.daynav { flex: none; width: 44px; height: 44px; border: 1.2px solid var(--accent); border-radius: 12px; background: transparent; color: var(--accent); font-size: 24px; line-height: 1; }
+.daynav:disabled { opacity: .25; }
 .sub { color: var(--sub); font-size: 15px; line-height: 1.5; }
 .mono { font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: var(--sub); line-height: 1.6; }
 .row { display: flex; align-items: center; gap: 12px; padding: 9px 0; font-size: 17px; }

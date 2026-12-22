@@ -763,14 +763,25 @@ const ratio = s => h('div', {class: 'ratio'}, h('span', null, TYPE_LABEL[s.type]
 
 // ───────────────────────── 홈 ─────────────────────────
 function homeView() {
-  const task = currentTask();
+  // ‹ › 로 지난 과제를 넘겨 본다. view.date가 없으면 오늘(가장 최근) 과제.
+  const latest = currentTask();
+  const task = (view.date && store.tasks[view.date]) || latest;
+  const past = !!task && task.date !== latest.date;
+  const dates = taskDates().filter(d => d <= today());
+  const prev = task && dates.filter(d => d < task.date).pop();
+  const next = task && dates.find(d => d > task.date);
+  const arrow = (mark, label, date) => h('button', {class: 'daynav', 'aria-label': label, disabled: !date,
+    onclick: () => go('home', {date})}, mark);
   const root = h('div', {class: 'wrap'}, h('h1', null, '토익 손글씨 과제'));
   if (task) {
     const secs = sectionsOf(task), done = studiedCount(task), complete = studyComplete(task), submitted = stateOf(task.date).submitted;
     root.append(h('div', {class: 'card'},
-      h('div', {class: 'label'}, '오늘의 과제'),
-      h('div', {class: 'title'}, titleFor(task.date)),
-      task.date !== today() && h('div', {class: 'sub'}, '오늘(' + dotted(today()) + ') 과제가 아직 올라오지 않아서, 가장 최근 과제를 보여주고 있어요.'),
+      h('div', {class: 'label'}, past ? '지난 과제' : '오늘의 과제'),
+      h('div', {class: 'dayhead'},
+        arrow('‹', '전날 과제', prev),
+        h('div', {class: 'title'}, titleFor(task.date)),
+        arrow('›', '다음 날 과제', next)),
+      !past && task.date !== today() && h('div', {class: 'sub'}, '오늘(' + dotted(today()) + ') 과제가 아직 올라오지 않아서, 가장 최근 과제를 보여주고 있어요.'),
       secs.map(s => h('div', {class: 'row'},
         h('span', {class: 'dot' + (isStudied(task.date, s.key) ? ' on' : '')}),
         h('span', {class: 'grow'}, s.title),
@@ -849,7 +860,7 @@ function studyView() {
   }
   const sec = secs.find(s => s.key === view.sec);
   const root = h('div', {class: 'wrap'},
-    h('button', {class: 'back', onclick: () => go('home')}, '‹ 홈'),
+    h('button', {class: 'back', onclick: () => go('home', {date: pv ? undefined : task.date})}, '‹ 홈'),
     h('div', {class: 'sub', style: 'margin-bottom:12px'}, (pv ? '내일 과제 미리보기 · ' : '') + titleFor(task.date)),
     h('div', {class: 'seg'}, secs.map(s => h('button', {class: s.key === view.sec ? 'on' : '', onclick: () => go('study', {date: task.date, sec: s.key, hide: view.hide})},
       s.short + (isStudied(task.date, s.key) ? ' ✓' : '')))));
