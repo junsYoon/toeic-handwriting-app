@@ -1,0 +1,1182 @@
+{
+ "date": "2026-12-24",
+ "day": 12,
+ "study": {
+  "words_basic": [
+   {
+    "en": "body",
+    "ko": "몸",
+    "ex": "Exercise is good for your body.",
+    "ex_ko": "운동은 몸에 좋다."
+   },
+   {
+    "en": "head",
+    "ko": "머리",
+    "ex": "My head hurts a lot.",
+    "ex_ko": "머리가 많이 아프다."
+   },
+   {
+    "en": "eye",
+    "ko": "눈",
+    "ex": "Close your eyes, please.",
+    "ex_ko": "눈을 감아 주세요."
+   },
+   {
+    "en": "face",
+    "ko": "얼굴",
+    "ex": "Wash your face with warm water.",
+    "ex_ko": "따뜻한 물로 얼굴을 씻으세요."
+   },
+   {
+    "en": "foot",
+    "ko": "발",
+    "ex": "My left foot hurts.",
+    "ex_ko": "왼발이 아프다."
+   },
+   {
+    "en": "leg",
+    "ko": "다리",
+    "ex": "He broke his leg last year.",
+    "ex_ko": "그는 작년에 다리가 부러졌다."
+   },
+   {
+    "en": "arm",
+    "ko": "팔",
+    "ex": "She hurt her arm yesterday.",
+    "ex_ko": "그녀는 어제 팔을 다쳤다."
+   },
+   {
+    "en": "heart",
+    "ko": "심장, 마음",
+    "ex": "He has a strong heart.",
+    "ex_ko": "그는 심장이 튼튼하다."
+   },
+   {
+    "en": "tooth",
+    "ko": "치아",
+    "ex": "She has a bad tooth.",
+    "ex_ko": "그녀는 충치가 하나 있다."
+   },
+   {
+    "en": "hair",
+    "ko": "머리카락",
+    "ex": "She has long hair.",
+    "ex_ko": "그녀는 머리가 길다."
+   },
+   {
+    "en": "sick",
+    "ko": "아픈",
+    "ex": "I was sick last week.",
+    "ex_ko": "나는 지난주에 아팠다."
+   },
+   {
+    "en": "pain",
+    "ko": "통증",
+    "ex": "I have a pain in my back.",
+    "ex_ko": "나는 허리에 통증이 있다."
+   },
+   {
+    "en": "hurt",
+    "ko": "아프다, 다치게 하다",
+    "ex": "My back hurts today.",
+    "ex_ko": "오늘 허리가 아프다."
+   },
+   {
+    "en": "rest",
+    "ko": "휴식",
+    "ex": "You should get some rest.",
+    "ex_ko": "좀 쉬어야 한다."
+   },
+   {
+    "en": "exercise",
+    "ko": "운동하다, 운동",
+    "ex": "I exercise twice a week.",
+    "ex_ko": "나는 일주일에 두 번 운동한다."
+   },
+   {
+    "en": "wash",
+    "ko": "씻다",
+    "ex": "Wash the cup after use.",
+    "ex_ko": "사용 후에 컵을 씻으세요."
+   },
+   {
+    "en": "touch",
+    "ko": "만지다",
+    "ex": "Do not touch the machine.",
+    "ex_ko": "기계를 만지지 마세요."
+   },
+   {
+    "en": "smell",
+    "ko": "냄새가 나다",
+    "ex": "The food smells good.",
+    "ex_ko": "음식 냄새가 좋다."
+   },
+   {
+    "en": "taste",
+    "ko": "맛이 나다",
+    "ex": "This soup tastes great.",
+    "ex_ko": "이 수프는 맛이 아주 좋다."
+   },
+   {
+    "en": "hear",
+    "ko": "듣다, 들리다",
+    "ex": "I cannot hear you well.",
+    "ex_ko": "당신 말이 잘 들리지 않는다."
+   },
+   {
+    "en": "watch",
+    "ko": "지켜보다, 조심하다",
+    "ex": "Watch your step, please.",
+    "ex_ko": "발밑을 조심하세요."
+   },
+   {
+    "en": "warm",
+    "ko": "따뜻한",
+    "ex": "Drink some warm water.",
+    "ex_ko": "따뜻한 물을 좀 마시세요."
+   },
+   {
+    "en": "cool",
+    "ko": "시원한",
+    "ex": "Keep the medicine in a cool place.",
+    "ex_ko": "약을 시원한 곳에 보관하세요."
+   },
+   {
+    "en": "fine",
+    "ko": "괜찮은",
+    "ex": "I am fine, thank you.",
+    "ex_ko": "저는 괜찮아요, 고맙습니다."
+   },
+   {
+    "en": "well",
+    "ko": "잘",
+    "ex": "I did not sleep well.",
+    "ex_ko": "나는 잠을 잘 자지 못했다."
+   },
+   {
+    "en": "bad",
+    "ko": "나쁜",
+    "ex": "The weather is bad today.",
+    "ex_ko": "오늘은 날씨가 나쁘다."
+   },
+   {
+    "en": "better",
+    "ko": "더 좋은",
+    "ex": "I feel much better today.",
+    "ex_ko": "나는 오늘 훨씬 나아졌다."
+   },
+   {
+    "en": "worse",
+    "ko": "더 나쁜",
+    "ex": "The pain is getting worse.",
+    "ex_ko": "통증이 더 심해지고 있다."
+   },
+   {
+    "en": "young",
+    "ko": "젊은",
+    "ex": "The doctor is very young.",
+    "ex_ko": "그 의사는 아주 젊다."
+   },
+   {
+    "en": "life",
+    "ko": "삶, 생활",
+    "ex": "Exercise can change your life.",
+    "ex_ko": "운동은 당신의 삶을 바꿀 수 있다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "patient",
+    "ko": "환자",
+    "ex": "The patient is waiting outside.",
+    "ex_ko": "그 환자는 밖에서 기다리고 있다."
+   },
+   {
+    "en": "physician",
+    "ko": "의사 (내과 의사)",
+    "ex": "Please see a physician soon.",
+    "ex_ko": "빨리 의사의 진료를 받으세요."
+   },
+   {
+    "en": "clinic",
+    "ko": "병원, 진료소",
+    "ex": "The clinic opened ten years ago.",
+    "ex_ko": "그 병원은 10년 전에 문을 열었다."
+   },
+   {
+    "en": "hospital",
+    "ko": "병원 (큰 병원)",
+    "ex": "I used to work at a hospital.",
+    "ex_ko": "나는 예전에 병원에서 일했다."
+   },
+   {
+    "en": "medicine",
+    "ko": "약",
+    "ex": "Take this medicine three times a day.",
+    "ex_ko": "이 약을 하루에 세 번 드세요."
+   },
+   {
+    "en": "prescription",
+    "ko": "처방전",
+    "ex": "I need a prescription for this medicine.",
+    "ex_ko": "이 약은 처방전이 필요하다."
+   },
+   {
+    "en": "pharmacy",
+    "ko": "약국",
+    "ex": "The pharmacy closes at nine.",
+    "ex_ko": "그 약국은 9시에 문을 닫는다."
+   },
+   {
+    "en": "symptom",
+    "ko": "증상",
+    "ex": "What are your symptoms?",
+    "ex_ko": "증상이 어떤가요?"
+   },
+   {
+    "en": "treatment",
+    "ko": "치료",
+    "ex": "My insurance covers the treatment.",
+    "ex_ko": "내 보험이 그 치료를 보장한다."
+   },
+   {
+    "en": "insurance",
+    "ko": "보험",
+    "ex": "Do you have health insurance?",
+    "ex_ko": "건강 보험이 있나요?"
+   },
+   {
+    "en": "examine",
+    "ko": "진찰하다, 검사하다",
+    "ex": "The doctor examined my eyes.",
+    "ex_ko": "의사가 내 눈을 진찰했다."
+   },
+   {
+    "en": "checkup",
+    "ko": "건강 검진",
+    "ex": "He has a checkup once a year.",
+    "ex_ko": "그는 일 년에 한 번 건강 검진을 받는다."
+   },
+   {
+    "en": "recover",
+    "ko": "회복하다",
+    "ex": "He recovered from the injury.",
+    "ex_ko": "그는 부상에서 회복했다."
+   },
+   {
+    "en": "health",
+    "ko": "건강",
+    "ex": "Smoking is bad for your health.",
+    "ex_ko": "흡연은 건강에 나쁘다."
+   },
+   {
+    "en": "healthy",
+    "ko": "건강한, 건강에 좋은",
+    "ex": "Eat healthy food every day.",
+    "ex_ko": "매일 건강에 좋은 음식을 드세요."
+   },
+   {
+    "en": "injury",
+    "ko": "부상",
+    "ex": "The injury is not serious.",
+    "ex_ko": "그 부상은 심각하지 않다."
+   },
+   {
+    "en": "emergency",
+    "ko": "응급 상황",
+    "ex": "Call this number in an emergency.",
+    "ex_ko": "응급 상황에는 이 번호로 전화하세요."
+   },
+   {
+    "en": "dentist",
+    "ko": "치과 의사",
+    "ex": "I saw the dentist two days ago.",
+    "ex_ko": "나는 이틀 전에 치과 진료를 받았다."
+   },
+   {
+    "en": "nurse",
+    "ko": "간호사",
+    "ex": "The nurse checked my temperature.",
+    "ex_ko": "간호사가 내 체온을 쟀다."
+   },
+   {
+    "en": "surgery",
+    "ko": "수술",
+    "ex": "The surgery took three hours.",
+    "ex_ko": "그 수술은 세 시간이 걸렸다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I have a pain in my back.",
+    "ko": "나는 허리에 통증이 있다."
+   },
+   {
+    "en": "Wash your face with warm water.",
+    "ko": "따뜻한 물로 얼굴을 씻으세요."
+   },
+   {
+    "en": "You should get some rest.",
+    "ko": "좀 쉬어야 한다."
+   },
+   {
+    "en": "I feel much better today.",
+    "ko": "나는 오늘 훨씬 나아졌다."
+   },
+   {
+    "en": "She has a bad tooth.",
+    "ko": "그녀는 충치가 하나 있다."
+   },
+   {
+    "en": "The patient is recovering well.",
+    "ko": "그 환자는 잘 회복하고 있다."
+   },
+   {
+    "en": "Take this medicine three times a day.",
+    "ko": "이 약을 하루에 세 번 드세요."
+   },
+   {
+    "en": "I need a prescription for this medicine.",
+    "ko": "이 약은 처방전이 필요하다."
+   },
+   {
+    "en": "The clinic opened ten years ago.",
+    "ko": "그 병원은 10년 전에 문을 열었다."
+   },
+   {
+    "en": "I saw the doctor two days ago.",
+    "ko": "나는 이틀 전에 의사의 진료를 받았다."
+   },
+   {
+    "en": "I exercise twice a week.",
+    "ko": "나는 일주일에 두 번 운동한다."
+   },
+   {
+    "en": "I used to work at a hospital.",
+    "ko": "나는 예전에 병원에서 일했다."
+   },
+   {
+    "en": "How long have you been sick?",
+    "ko": "얼마나 오래 아팠나요?"
+   },
+   {
+    "en": "How often do you exercise?",
+    "ko": "얼마나 자주 운동하나요?"
+   },
+   {
+    "en": "My insurance covers the treatment.",
+    "ko": "내 보험이 그 치료를 보장한다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "ago: '~ 전에'는 과거시제와 함께",
+    "explain": "ago는 '지금으로부터 ~ 전에'라는 뜻이고, 항상 기간 뒤에 붙습니다(two days ago, ten years ago). 이미 끝난 과거의 한 시점을 가리키므로 반드시 과거시제와 함께 씁니다.\n토익에서는 문장 끝에 ago가 보이면 과거형을 고르세요. 현재완료(have + p.p.)는 ago와 함께 쓸 수 없습니다. 반대로 Day 10에서 배운 'in + 기간'은 '~ 후에'라는 뜻으로 미래와 함께 씁니다.",
+    "points": [
+     "기간 + ago = ~ 전에: two days ago, a week ago, ten years ago",
+     "ago → 과거시제: I saw the doctor two days ago.",
+     "현재완료와는 쓰지 않는다: I have seen ~ two days ago (X)",
+     "in + 기간 = ~ 후에 (미래): I will see the doctor in two days.",
+     "for + 기간 = ~ 동안: I have been sick for two days."
+    ],
+    "examples": [
+     {
+      "en": "I saw the doctor two days ago.",
+      "ko": "나는 이틀 전에 의사의 진료를 받았다.",
+      "note": "ago → 과거형 saw"
+     },
+     {
+      "en": "The clinic opened ten years ago.",
+      "ko": "그 병원은 10년 전에 문을 열었다.",
+      "note": "ago → 과거형 opened"
+     },
+     {
+      "en": "The nurse called an hour ago.",
+      "ko": "간호사가 한 시간 전에 전화했다.",
+      "note": "an hour ago → called"
+     }
+    ],
+    "words": [
+     {
+      "en": "ago",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "in",
+      "ko": "~ 후에 (미래)"
+     },
+     {
+      "en": "for",
+      "ko": "~ 동안"
+     },
+     {
+      "en": "two days",
+      "ko": "이틀"
+     },
+     {
+      "en": "a week",
+      "ko": "일주일"
+     },
+     {
+      "en": "ten years",
+      "ko": "10년"
+     },
+     {
+      "en": "an hour",
+      "ko": "한 시간"
+     },
+     {
+      "en": "see",
+      "ko": "보다, 진료를 받다"
+     },
+     {
+      "en": "saw",
+      "ko": "see의 과거형"
+     },
+     {
+      "en": "seen",
+      "ko": "see의 과거분사"
+     },
+     {
+      "en": "open",
+      "ko": "문을 열다"
+     },
+     {
+      "en": "opened",
+      "ko": "문을 열었다"
+     },
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "called",
+      "ko": "전화했다"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "have been",
+      "ko": "(현재완료) ~해 왔다"
+     },
+     {
+      "en": "sick",
+      "ko": "아픈"
+     },
+     {
+      "en": "doctor",
+      "ko": "의사"
+     },
+     {
+      "en": "clinic",
+      "ko": "병원, 진료소"
+     },
+     {
+      "en": "nurse",
+      "ko": "간호사"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "횟수 표현: once / twice / three times a week, every ~",
+    "explain": "'얼마나 자주'를 말할 때는 once(한 번), twice(두 번), three times(세 번)에 a day / a week / a month / a year를 붙입니다. 여기서 a는 '~마다'라는 뜻입니다.\nevery 뒤에 기간을 써도 됩니다(every day, every two weeks). 이런 표현은 반복되는 습관을 말하므로 주로 현재시제와 함께 쓰고, 문장 끝에 옵니다. 토익에서는 three time처럼 s를 뺀 보기가 함정으로 나옵니다.",
+    "points": [
+     "once a week(일주일에 한 번), twice a month(한 달에 두 번)",
+     "세 번부터는 숫자 + times: three times a day",
+     "every + 기간: every day, every two weeks(2주마다)",
+     "반복되는 습관 → 현재시제: I exercise twice a week.",
+     "Day 7의 always, usually는 동사 앞, 횟수 표현은 문장 끝"
+    ],
+    "examples": [
+     {
+      "en": "I exercise twice a week.",
+      "ko": "나는 일주일에 두 번 운동한다.",
+      "note": "twice a week → 문장 끝"
+     },
+     {
+      "en": "Take this medicine three times a day.",
+      "ko": "이 약을 하루에 세 번 드세요.",
+      "note": "three times (s를 붙인다)"
+     },
+     {
+      "en": "He has a checkup every two years.",
+      "ko": "그는 2년마다 건강 검진을 받는다.",
+      "note": "every + 기간"
+     }
+    ],
+    "words": [
+     {
+      "en": "once",
+      "ko": "한 번"
+     },
+     {
+      "en": "twice",
+      "ko": "두 번"
+     },
+     {
+      "en": "three times",
+      "ko": "세 번"
+     },
+     {
+      "en": "times",
+      "ko": "~번 (횟수)"
+     },
+     {
+      "en": "a day",
+      "ko": "하루에"
+     },
+     {
+      "en": "a week",
+      "ko": "일주일에"
+     },
+     {
+      "en": "a month",
+      "ko": "한 달에"
+     },
+     {
+      "en": "a year",
+      "ko": "일 년에"
+     },
+     {
+      "en": "every",
+      "ko": "매, ~마다"
+     },
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "every two weeks",
+      "ko": "2주마다"
+     },
+     {
+      "en": "every two years",
+      "ko": "2년마다"
+     },
+     {
+      "en": "always",
+      "ko": "항상"
+     },
+     {
+      "en": "usually",
+      "ko": "보통"
+     },
+     {
+      "en": "exercise",
+      "ko": "운동하다"
+     },
+     {
+      "en": "take",
+      "ko": "(약을) 먹다"
+     },
+     {
+      "en": "medicine",
+      "ko": "약"
+     },
+     {
+      "en": "has",
+      "ko": "가지다, 받다 (단수 주어)"
+     },
+     {
+      "en": "checkup",
+      "ko": "건강 검진"
+     },
+     {
+      "en": "this",
+      "ko": "이"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     }
+    ]
+   },
+   {
+    "title": "used to + 동사원형: 예전에는 ~했다",
+    "explain": "used to + 동사원형은 '예전에는 ~했다(지금은 하지 않는다)'는 뜻입니다. 과거에 반복하던 습관이나 과거의 상태를 말할 때 씁니다.\n주어가 무엇이든 모양은 항상 used to이고, 뒤에는 반드시 동사원형이 옵니다. 토익에서는 used to 뒤에 worked나 working을 넣은 보기가 함정입니다.",
+    "points": [
+     "used to + 동사원형 = 예전에는 ~했다 (지금은 아니다)",
+     "I used to work at a hospital.",
+     "주어가 he, she여도 used to: She used to exercise every day.",
+     "used to 뒤에 -ed, -ing는 오지 않는다: used to worked (X)",
+     "지금 하는 일은 현재시제로: Now I work at a clinic."
+    ],
+    "examples": [
+     {
+      "en": "I used to work at a hospital.",
+      "ko": "나는 예전에 병원에서 일했다.",
+      "note": "used to + 동사원형 work"
+     },
+     {
+      "en": "She used to exercise every day.",
+      "ko": "그녀는 예전에 매일 운동했다.",
+      "note": "지금은 하지 않는다는 뜻"
+     },
+     {
+      "en": "He used to live near the pharmacy.",
+      "ko": "그는 예전에 약국 근처에 살았다.",
+      "note": "과거의 상태"
+     }
+    ],
+    "words": [
+     {
+      "en": "used to",
+      "ko": "예전에는 ~했다"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "worked",
+      "ko": "일했다"
+     },
+     {
+      "en": "working",
+      "ko": "일하는 중"
+     },
+     {
+      "en": "exercise",
+      "ko": "운동하다"
+     },
+     {
+      "en": "live",
+      "ko": "살다"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "at",
+      "ko": "~에서"
+     },
+     {
+      "en": "near",
+      "ko": "~ 근처에"
+     },
+     {
+      "en": "hospital",
+      "ko": "병원 (큰 병원)"
+     },
+     {
+      "en": "clinic",
+      "ko": "병원, 진료소"
+     },
+     {
+      "en": "pharmacy",
+      "ko": "약국"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     }
+    ]
+   },
+   {
+    "title": "How long / How often / When: 질문에 맞는 시간 대답",
+    "explain": "시간을 묻는 질문은 의문사에 따라 대답의 모양이 정해져 있습니다. How long(얼마나 오래)에는 for나 since로, How often(얼마나 자주)에는 횟수 표현으로, When(언제)에는 시점으로 대답합니다.\n토익 LC Part 2에서 아주 자주 나옵니다. 질문의 첫 두 단어만 정확히 들어도 답을 고를 수 있습니다. When 질문에 For three days로 답하는 보기는 오답입니다.",
+    "points": [
+     "How long ~? → for three days / since Monday (기간)",
+     "How often ~? → twice a week / every day (횟수)",
+     "When ~? → two days ago / yesterday / at nine / on Monday (시점)",
+     "How long 질문은 현재완료와 자주 쓴다: How long have you been sick?",
+     "When 질문에는 현재완료를 쓰지 않는다: When did you see the doctor?"
+    ],
+    "examples": [
+     {
+      "en": "How long have you been sick? — For three days.",
+      "ko": "얼마나 오래 아팠나요? — 사흘 동안이요.",
+      "note": "How long → for + 기간"
+     },
+     {
+      "en": "How often do you exercise? — Twice a week.",
+      "ko": "얼마나 자주 운동하나요? — 일주일에 두 번이요.",
+      "note": "How often → 횟수"
+     },
+     {
+      "en": "When did you see the doctor? — Two days ago.",
+      "ko": "언제 의사의 진료를 받았나요? — 이틀 전에요.",
+      "note": "When → 시점"
+     }
+    ],
+    "words": [
+     {
+      "en": "how long",
+      "ko": "얼마나 오래"
+     },
+     {
+      "en": "how often",
+      "ko": "얼마나 자주"
+     },
+     {
+      "en": "when",
+      "ko": "언제"
+     },
+     {
+      "en": "for",
+      "ko": "~ 동안"
+     },
+     {
+      "en": "since",
+      "ko": "~ 이후로"
+     },
+     {
+      "en": "three days",
+      "ko": "사흘"
+     },
+     {
+      "en": "twice a week",
+      "ko": "일주일에 두 번"
+     },
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "two days ago",
+      "ko": "이틀 전에"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "at nine",
+      "ko": "9시에"
+     },
+     {
+      "en": "on Monday",
+      "ko": "월요일에"
+     },
+     {
+      "en": "have you been",
+      "ko": "(현재완료) ~해 왔나요"
+     },
+     {
+      "en": "do",
+      "ko": "(현재 의문문을 만드는 말)"
+     },
+     {
+      "en": "did",
+      "ko": "(과거 의문문을 만드는 말)"
+     },
+     {
+      "en": "sick",
+      "ko": "아픈"
+     },
+     {
+      "en": "exercise",
+      "ko": "운동하다"
+     },
+     {
+      "en": "see",
+      "ko": "보다, 진료를 받다"
+     },
+     {
+      "en": "doctor",
+      "ko": "의사"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(병원·진료실) + Part 2 의문문 (How long / How often)",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 사람의 동작(examining, taking, holding, wearing)에 집중한다. (5분)",
+    "Part 2 음원에서 How로 시작하는 질문 10개를 듣고, How 바로 뒤의 단어(long / often / much / many)를 받아 적는다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A doctor is examining a patient.",
+     "ko": "의사가 환자를 진찰하고 있다."
+    },
+    {
+     "en": "The woman is taking some medicine.",
+     "ko": "여자가 약을 먹고 있다."
+    },
+    {
+     "en": "How often do you take this medicine? — Three times a day.",
+     "ko": "이 약을 얼마나 자주 드시나요? — 하루에 세 번이요."
+    },
+    {
+     "en": "How long have you been sick? — For three days.",
+     "ko": "얼마나 오래 아팠나요? — 사흘 동안이요."
+    },
+    {
+     "en": "When did you see the doctor? — Two days ago.",
+     "ko": "언제 의사의 진료를 받았나요? — 이틀 전에요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "몸",
+   "answer": "body"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "머리",
+   "answer": "head"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "치아",
+   "answer": "tooth"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "통증",
+   "answer": "pain"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "휴식",
+   "answer": "rest"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "씻다",
+   "answer": "wash"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "만지다",
+   "answer": "touch"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "따뜻한",
+   "answer": "warm"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "더 나쁜",
+   "answer": "worse"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "젊은",
+   "answer": "young"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "환자",
+   "answer": "patient"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "처방전",
+   "answer": "prescription"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "약국",
+   "answer": "pharmacy"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "증상",
+   "answer": "symptom"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "치료",
+   "answer": "treatment"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "보험",
+   "answer": "insurance"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "안전",
+   "answer": "safety",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "재료",
+   "answer": "material",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "I saw the doctor two days ____.",
+   "choices": [
+    "A since",
+    "B ago",
+    "C for",
+    "D during"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The clinic ____ ten years ago.",
+   "choices": [
+    "A opens",
+    "B has opened",
+    "C opened",
+    "D is opening"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "I exercise ____ a week.",
+   "choices": [
+    "A twice",
+    "B two",
+    "C second",
+    "D double"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "Take this medicine three ____ a day.",
+   "choices": [
+    "A time",
+    "B hours",
+    "C once",
+    "D times"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "He has a checkup ____ two years.",
+   "choices": [
+    "A every",
+    "B all",
+    "C ever",
+    "D once"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "I used to ____ at a hospital.",
+   "choices": [
+    "A worked",
+    "B work",
+    "C working",
+    "D works"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "She ____ to exercise every day, but now she does not.",
+   "choices": [
+    "A uses",
+    "B using",
+    "C used",
+    "D use"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "How ____ have you been sick? — For three days.",
+   "choices": [
+    "A often",
+    "B many",
+    "C much",
+    "D long"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "How ____ do you exercise? — Twice a week.",
+   "choices": [
+    "A long",
+    "B far",
+    "C often",
+    "D much"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "Sales ____ over the past three years.",
+   "choices": [
+    "A grow",
+    "B have grown",
+    "C grows",
+    "D growing"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "좀 쉬어야 한다.",
+   "answer": "You should get some rest."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "나는 오늘 훨씬 나아졌다.",
+   "answer": "I feel much better today."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "그 환자는 잘 회복하고 있다.",
+   "answer": "The patient is recovering well."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "나는 이틀 전에 의사의 진료를 받았다.",
+   "answer": "I saw the doctor two days ago."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "나는 일주일에 두 번 운동한다.",
+   "answer": "I exercise twice a week."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "나는 예전에 병원에서 일했다.",
+   "answer": "I used to work at a hospital."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "얼마나 오래 아팠나요?",
+   "answer": "How long have you been sick?"
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "그 기계는 정비가 필요하다.",
+   "answer": "The machine needs maintenance.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "When did you see the doctor?",
+   "choices": [
+    "A Two days ago.",
+    "B For three days.",
+    "C Twice a week.",
+    "D At the pharmacy."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "How often do you take this medicine?",
+   "choices": [
+    "A Since Monday.",
+    "B In the pharmacy.",
+    "C Yes, I do.",
+    "D Three times a day."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "A doctor is ____ a patient.",
+   "choices": [
+    "A examine",
+    "B examining",
+    "C examined",
+    "D examines"
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "The woman is ____ some medicine.",
+   "choices": [
+    "A take",
+    "B took",
+    "C taking",
+    "D takes"
+   ],
+   "answer": "C",
+   "lc": true
+  }
+ ]
+}
