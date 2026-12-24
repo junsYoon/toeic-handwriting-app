@@ -1,0 +1,1178 @@
+{
+ "date": "2026-12-25",
+ "day": 13,
+ "study": {
+  "words_basic": [
+   {
+    "en": "bed",
+    "ko": "침대",
+    "ex": "I go to bed at eleven.",
+    "ex_ko": "나는 11시에 잠자리에 든다."
+   },
+   {
+    "en": "kitchen",
+    "ko": "부엌",
+    "ex": "The kitchen is very clean.",
+    "ex_ko": "부엌이 아주 깨끗하다."
+   },
+   {
+    "en": "bathroom",
+    "ko": "욕실, 화장실",
+    "ex": "The bathroom is on the left.",
+    "ex_ko": "욕실은 왼쪽에 있다."
+   },
+   {
+    "en": "window",
+    "ko": "창문",
+    "ex": "Please close the window.",
+    "ex_ko": "창문을 닫아 주세요."
+   },
+   {
+    "en": "wall",
+    "ko": "벽",
+    "ex": "There is a clock on the wall.",
+    "ex_ko": "벽에 시계가 있다."
+   },
+   {
+    "en": "garden",
+    "ko": "정원",
+    "ex": "The house has a small garden.",
+    "ex_ko": "그 집에는 작은 정원이 있다."
+   },
+   {
+    "en": "stairs",
+    "ko": "계단",
+    "ex": "Take the stairs to the second floor.",
+    "ex_ko": "계단으로 2층에 가세요."
+   },
+   {
+    "en": "roof",
+    "ko": "지붕",
+    "ex": "The roof needs repair.",
+    "ex_ko": "지붕은 수리가 필요하다."
+   },
+   {
+    "en": "park",
+    "ko": "공원",
+    "ex": "There is a park near the apartment.",
+    "ex_ko": "아파트 근처에 공원이 있다."
+   },
+   {
+    "en": "tree",
+    "ko": "나무",
+    "ex": "There are many trees in the park.",
+    "ex_ko": "공원에 나무가 많다."
+   },
+   {
+    "en": "flower",
+    "ko": "꽃",
+    "ex": "She bought some flowers.",
+    "ex_ko": "그녀는 꽃을 좀 샀다."
+   },
+   {
+    "en": "sun",
+    "ko": "해, 햇빛",
+    "ex": "The sun is very strong today.",
+    "ex_ko": "오늘은 햇빛이 아주 강하다."
+   },
+   {
+    "en": "rain",
+    "ko": "비",
+    "ex": "The rain stopped an hour ago.",
+    "ex_ko": "비가 한 시간 전에 그쳤다."
+   },
+   {
+    "en": "air",
+    "ko": "공기",
+    "ex": "The air is clean here.",
+    "ex_ko": "여기는 공기가 깨끗하다."
+   },
+   {
+    "en": "bright",
+    "ko": "밝은",
+    "ex": "The room is bright and clean.",
+    "ex_ko": "그 방은 밝고 깨끗하다."
+   },
+   {
+    "en": "dark",
+    "ko": "어두운",
+    "ex": "It is dark outside.",
+    "ex_ko": "밖이 어둡다."
+   },
+   {
+    "en": "wide",
+    "ko": "폭이 넓은",
+    "ex": "The street is very wide.",
+    "ex_ko": "그 거리는 아주 넓다."
+   },
+   {
+    "en": "narrow",
+    "ko": "좁은",
+    "ex": "The stairs are narrow.",
+    "ex_ko": "계단이 좁다."
+   },
+   {
+    "en": "noisy",
+    "ko": "시끄러운",
+    "ex": "The street is noisy at night.",
+    "ex_ko": "그 거리는 밤에 시끄럽다."
+   },
+   {
+    "en": "tall",
+    "ko": "높은, 키가 큰",
+    "ex": "The building is very tall.",
+    "ex_ko": "그 건물은 아주 높다."
+   },
+   {
+    "en": "beautiful",
+    "ko": "아름다운",
+    "ex": "The garden is beautiful.",
+    "ex_ko": "정원이 아름답다."
+   },
+   {
+    "en": "paint",
+    "ko": "칠하다",
+    "ex": "We painted the walls white.",
+    "ex_ko": "우리는 벽을 흰색으로 칠했다."
+   },
+   {
+    "en": "lock",
+    "ko": "잠그다",
+    "ex": "Please lock the door.",
+    "ex_ko": "문을 잠가 주세요."
+   },
+   {
+    "en": "enter",
+    "ko": "들어가다",
+    "ex": "Please enter through the front door.",
+    "ex_ko": "정문으로 들어오세요."
+   },
+   {
+    "en": "climb",
+    "ko": "오르다",
+    "ex": "He climbed the stairs slowly.",
+    "ex_ko": "그는 천천히 계단을 올랐다."
+   },
+   {
+    "en": "knock",
+    "ko": "노크하다",
+    "ex": "Please knock before you enter.",
+    "ex_ko": "들어오기 전에 노크해 주세요."
+   },
+   {
+    "en": "throw",
+    "ko": "던지다, 버리다",
+    "ex": "Do not throw it away.",
+    "ex_ko": "그것을 버리지 마세요."
+   },
+   {
+    "en": "neighbor",
+    "ko": "이웃",
+    "ex": "My neighbor is very kind.",
+    "ex_ko": "내 이웃은 아주 친절하다."
+   },
+   {
+    "en": "town",
+    "ko": "소도시, 마을",
+    "ex": "I live in a small town.",
+    "ex_ko": "나는 작은 마을에 산다."
+   },
+   {
+    "en": "village",
+    "ko": "시골 마을",
+    "ex": "The village is very quiet.",
+    "ex_ko": "그 마을은 아주 조용하다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "rent",
+    "ko": "임대료",
+    "ex": "The rent is due on Friday.",
+    "ex_ko": "임대료는 금요일까지 내야 한다."
+   },
+   {
+    "en": "lease",
+    "ko": "임대 계약",
+    "ex": "The lease expires next month.",
+    "ex_ko": "임대 계약은 다음 달에 만료된다."
+   },
+   {
+    "en": "tenant",
+    "ko": "세입자",
+    "ex": "The tenant still lives here.",
+    "ex_ko": "그 세입자는 아직 여기에 산다."
+   },
+   {
+    "en": "landlord",
+    "ko": "집주인",
+    "ex": "The landlord raised the rent.",
+    "ex_ko": "집주인이 임대료를 올렸다."
+   },
+   {
+    "en": "property",
+    "ko": "부동산, 건물",
+    "ex": "This property is for sale.",
+    "ex_ko": "이 부동산은 매물로 나와 있다."
+   },
+   {
+    "en": "apartment",
+    "ko": "아파트",
+    "ex": "I am looking for an apartment.",
+    "ex_ko": "나는 아파트를 구하고 있다."
+   },
+   {
+    "en": "resident",
+    "ko": "거주자, 주민",
+    "ex": "Residents can use the gym.",
+    "ex_ko": "거주자는 체육관을 이용할 수 있다."
+   },
+   {
+    "en": "residence",
+    "ko": "주택, 거주지",
+    "ex": "This is a private residence.",
+    "ex_ko": "이곳은 개인 주택이다."
+   },
+   {
+    "en": "utility",
+    "ko": "공공요금 (전기·수도·가스)",
+    "ex": "The rent includes utilities.",
+    "ex_ko": "임대료에 공공요금이 포함되어 있다."
+   },
+   {
+    "en": "furniture",
+    "ko": "가구",
+    "ex": "The room has no furniture.",
+    "ex_ko": "그 방에는 가구가 없다."
+   },
+   {
+    "en": "renovate",
+    "ko": "개조하다, 보수하다",
+    "ex": "They renovated the kitchen.",
+    "ex_ko": "그들은 부엌을 개조했다."
+   },
+   {
+    "en": "renovation",
+    "ko": "개조, 보수 공사",
+    "ex": "The renovation is scheduled to end soon.",
+    "ex_ko": "보수 공사는 곧 끝날 예정이다."
+   },
+   {
+    "en": "neighborhood",
+    "ko": "동네, 인근",
+    "ex": "It is a quiet neighborhood.",
+    "ex_ko": "그곳은 조용한 동네다."
+   },
+   {
+    "en": "location",
+    "ko": "위치",
+    "ex": "The office has a good location.",
+    "ex_ko": "그 사무실은 위치가 좋다."
+   },
+   {
+    "en": "spacious",
+    "ko": "공간이 넓은",
+    "ex": "The living room is spacious.",
+    "ex_ko": "거실이 넓다."
+   },
+   {
+    "en": "convenient",
+    "ko": "편리한",
+    "ex": "The subway station is convenient.",
+    "ex_ko": "그 지하철역은 편리하다."
+   },
+   {
+    "en": "relocate",
+    "ko": "이전하다",
+    "ex": "The company relocated to Busan.",
+    "ex_ko": "그 회사는 부산으로 이전했다."
+   },
+   {
+    "en": "mortgage",
+    "ko": "주택 담보 대출",
+    "ex": "They pay the mortgage every month.",
+    "ex_ko": "그들은 매달 주택 담보 대출을 갚는다."
+   },
+   {
+    "en": "agent",
+    "ko": "중개인, 대리인",
+    "ex": "The agent showed us the apartment.",
+    "ex_ko": "중개인이 우리에게 그 아파트를 보여 주었다."
+   },
+   {
+    "en": "furnished",
+    "ko": "가구가 갖춰진",
+    "ex": "The apartment is fully furnished.",
+    "ex_ko": "그 아파트는 가구가 완비되어 있다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The kitchen is very clean.",
+    "ko": "부엌이 아주 깨끗하다."
+   },
+   {
+    "en": "Please lock the door.",
+    "ko": "문을 잠가 주세요."
+   },
+   {
+    "en": "The room is bright and clean.",
+    "ko": "그 방은 밝고 깨끗하다."
+   },
+   {
+    "en": "I live in a small town.",
+    "ko": "나는 작은 마을에 산다."
+   },
+   {
+    "en": "The rent is due on Friday.",
+    "ko": "임대료는 금요일까지 내야 한다."
+   },
+   {
+    "en": "The lease expires next month.",
+    "ko": "임대 계약은 다음 달에 만료된다."
+   },
+   {
+    "en": "The apartment is fully furnished.",
+    "ko": "그 아파트는 가구가 완비되어 있다."
+   },
+   {
+    "en": "It is a quiet neighborhood.",
+    "ko": "그곳은 조용한 동네다."
+   },
+   {
+    "en": "The tenant still lives here.",
+    "ko": "그 세입자는 아직 여기에 산다."
+   },
+   {
+    "en": "He no longer lives here.",
+    "ko": "그는 더 이상 여기에 살지 않는다."
+   },
+   {
+    "en": "The renovation is scheduled to end soon.",
+    "ko": "보수 공사는 곧 끝날 예정이다."
+   },
+   {
+    "en": "Please knock before you enter.",
+    "ko": "들어오기 전에 노크해 주세요."
+   },
+   {
+    "en": "We will wait until the rain stops.",
+    "ko": "우리는 비가 그칠 때까지 기다릴 것이다."
+   },
+   {
+    "en": "The office is open from nine to six.",
+    "ko": "사무실은 9시부터 6시까지 연다."
+   },
+   {
+    "en": "The agent showed us the apartment.",
+    "ko": "중개인이 우리에게 그 아파트를 보여 주었다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "still / no longer / not ~ anymore: 아직 ~하다, 더 이상 ~하지 않다",
+    "explain": "still은 '아직도, 여전히'라는 뜻으로 어떤 일이 계속되고 있음을 말합니다. 반대로 no longer와 not ~ anymore는 '더 이상 ~하지 않다'는 뜻으로 그 일이 끝났음을 말합니다.\nstill과 no longer는 일반동사 앞, be동사 뒤에 옵니다. anymore는 not과 함께 문장 끝에 옵니다. 토익에서는 no longer 자체가 부정이므로 not을 한 번 더 쓰지 않는다는 점이 함정으로 나옵니다.",
+    "points": [
+     "still(아직도): The tenant still lives here.",
+     "no longer(더 이상 ~않다): He no longer lives here.",
+     "not ~ anymore: He does not live here anymore. (no longer와 같은 뜻)",
+     "still / no longer 자리: 일반동사 앞, be동사 뒤 (She is still busy.)",
+     "no longer에는 not을 또 쓰지 않는다: does not no longer (X)"
+    ],
+    "examples": [
+     {
+      "en": "The tenant still lives here.",
+      "ko": "그 세입자는 아직 여기에 산다.",
+      "note": "still → 일반동사 앞"
+     },
+     {
+      "en": "He no longer lives here.",
+      "ko": "그는 더 이상 여기에 살지 않는다.",
+      "note": "no longer → not 없이"
+     },
+     {
+      "en": "I do not work there anymore.",
+      "ko": "나는 더 이상 거기서 일하지 않는다.",
+      "note": "not ~ anymore → 문장 끝"
+     }
+    ],
+    "words": [
+     {
+      "en": "still",
+      "ko": "아직도, 여전히"
+     },
+     {
+      "en": "no longer",
+      "ko": "더 이상 ~않다"
+     },
+     {
+      "en": "anymore",
+      "ko": "더 이상 (not과 함께)"
+     },
+     {
+      "en": "not",
+      "ko": "~않다"
+     },
+     {
+      "en": "do not",
+      "ko": "~하지 않다"
+     },
+     {
+      "en": "does not",
+      "ko": "~하지 않다 (단수 주어)"
+     },
+     {
+      "en": "live",
+      "ko": "살다"
+     },
+     {
+      "en": "lives",
+      "ko": "산다 (단수 주어)"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "busy",
+      "ko": "바쁜"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "here",
+      "ko": "여기에"
+     },
+     {
+      "en": "there",
+      "ko": "거기서"
+     },
+     {
+      "en": "tenant",
+      "ko": "세입자"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "예정을 말하는 표현: be scheduled to / be expected to / be due",
+    "explain": "토익 공지문과 일정표에는 will 대신 be scheduled to(~할 예정이다), be expected to(~할 것으로 예상된다)가 자주 나옵니다. 둘 다 뒤에 동사원형이 옵니다.\ndue는 '~하기로 되어 있는, 기한이 된'이라는 뜻입니다. be due + 날짜는 '그날까지 내야 한다'는 뜻이고, be due to + 동사원형은 '~할 예정이다'입니다. 빈칸 뒤에 동사원형이 있으면 to가 들어간 보기를 고르세요.",
+    "points": [
+     "be scheduled to + 동사원형 = ~할 예정이다",
+     "be expected to + 동사원형 = ~할 것으로 예상된다",
+     "be due + 날짜 = 그날이 기한이다: The rent is due on Friday.",
+     "be due to + 동사원형 = ~할 예정이다: The train is due to arrive at six.",
+     "to 뒤에는 항상 동사원형: is scheduled to end (O), to ends (X)"
+    ],
+    "examples": [
+     {
+      "en": "The renovation is scheduled to end soon.",
+      "ko": "보수 공사는 곧 끝날 예정이다.",
+      "note": "scheduled to + 동사원형 end"
+     },
+     {
+      "en": "The agent is expected to arrive at two.",
+      "ko": "중개인은 2시에 도착할 것으로 예상된다.",
+      "note": "expected to + 동사원형 arrive"
+     },
+     {
+      "en": "The rent is due on Friday.",
+      "ko": "임대료는 금요일까지 내야 한다.",
+      "note": "due + 날짜 = 기한"
+     }
+    ],
+    "words": [
+     {
+      "en": "be scheduled to",
+      "ko": "~할 예정이다"
+     },
+     {
+      "en": "be expected to",
+      "ko": "~할 것으로 예상된다"
+     },
+     {
+      "en": "be due",
+      "ko": "기한이 되다"
+     },
+     {
+      "en": "be due to",
+      "ko": "~할 예정이다"
+     },
+     {
+      "en": "scheduled",
+      "ko": "예정된"
+     },
+     {
+      "en": "expected",
+      "ko": "예상되는"
+     },
+     {
+      "en": "due",
+      "ko": "기한이 된, ~하기로 되어 있는"
+     },
+     {
+      "en": "to",
+      "ko": "(뒤에 동사원형)"
+     },
+     {
+      "en": "end",
+      "ko": "끝나다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "soon",
+      "ko": "곧"
+     },
+     {
+      "en": "at two",
+      "ko": "2시에"
+     },
+     {
+      "en": "at six",
+      "ko": "6시에"
+     },
+     {
+      "en": "on Friday",
+      "ko": "금요일에"
+     },
+     {
+      "en": "renovation",
+      "ko": "개조, 보수 공사"
+     },
+     {
+      "en": "agent",
+      "ko": "중개인"
+     },
+     {
+      "en": "rent",
+      "ko": "임대료"
+     },
+     {
+      "en": "train",
+      "ko": "기차"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     }
+    ]
+   },
+   {
+    "title": "시간 접속사 before / after / until / as soon as + 문장",
+    "explain": "Day 10에서 before, after 뒤에 시간(명사)이 오는 경우를 배웠습니다. 이 말들은 뒤에 '주어 + 동사'가 있는 문장도 올 수 있습니다. until(~할 때까지), as soon as(~하자마자)도 같은 방식으로 씁니다.\n중요한 규칙은 when, if와 같습니다. 이런 시간 접속사 뒤에서는 미래의 일이라도 will을 쓰지 않고 현재형을 씁니다. 토익에서는 until the rain will stop처럼 will을 넣은 보기가 함정입니다.",
+    "points": [
+     "before + 문장: Please knock before you enter.",
+     "after + 문장: Lock the door after you leave.",
+     "until + 문장: We will wait until the rain stops.",
+     "as soon as + 문장: I will call you as soon as I arrive.",
+     "시간 접속사 뒤에는 will 대신 현재형 (until it will stop → X)"
+    ],
+    "examples": [
+     {
+      "en": "Please knock before you enter.",
+      "ko": "들어오기 전에 노크해 주세요.",
+      "note": "before + 주어 + 동사"
+     },
+     {
+      "en": "We will wait until the rain stops.",
+      "ko": "우리는 비가 그칠 때까지 기다릴 것이다.",
+      "note": "until 뒤 → 현재형 stops"
+     },
+     {
+      "en": "I will call you as soon as I arrive.",
+      "ko": "도착하자마자 전화하겠다.",
+      "note": "as soon as 뒤 → 현재형 arrive"
+     }
+    ],
+    "words": [
+     {
+      "en": "before",
+      "ko": "~하기 전에"
+     },
+     {
+      "en": "after",
+      "ko": "~한 후에"
+     },
+     {
+      "en": "until",
+      "ko": "~할 때까지"
+     },
+     {
+      "en": "as soon as",
+      "ko": "~하자마자"
+     },
+     {
+      "en": "when",
+      "ko": "~할 때"
+     },
+     {
+      "en": "if",
+      "ko": "만약 ~하면"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "knock",
+      "ko": "노크하다"
+     },
+     {
+      "en": "enter",
+      "ko": "들어가다"
+     },
+     {
+      "en": "lock",
+      "ko": "잠그다"
+     },
+     {
+      "en": "leave",
+      "ko": "떠나다"
+     },
+     {
+      "en": "wait",
+      "ko": "기다리다"
+     },
+     {
+      "en": "stop",
+      "ko": "그치다, 멈추다"
+     },
+     {
+      "en": "stops",
+      "ko": "그친다 (단수 주어)"
+     },
+     {
+      "en": "call",
+      "ko": "전화하다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "rain",
+      "ko": "비"
+     },
+     {
+      "en": "door",
+      "ko": "문"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "you",
+      "ko": "당신은 / 당신에게"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "from A to B / between A and B: 시간의 범위",
+    "explain": "'몇 시부터 몇 시까지', '무슨 요일부터 무슨 요일까지'처럼 범위를 말할 때는 from A to B를 씁니다. to 대신 until을 써도 됩니다.\nbetween A and B는 'A와 B 사이에'라는 뜻입니다. 짝이 정해져 있다는 점이 중요합니다. from은 to(until)와, between은 and와 짝을 이룹니다. 토익에서는 between two to four처럼 짝을 바꾼 보기가 함정입니다.",
+    "points": [
+     "from A to B = A부터 B까지: from nine to six",
+     "from Monday to Friday = 월요일부터 금요일까지",
+     "from A until B도 같은 뜻: from nine until six",
+     "between A and B = A와 B 사이에: between two and four",
+     "짝을 지킨다: from – to, between – and"
+    ],
+    "examples": [
+     {
+      "en": "The office is open from nine to six.",
+      "ko": "사무실은 9시부터 6시까지 연다.",
+      "note": "from – to"
+     },
+     {
+      "en": "Please visit between two and four.",
+      "ko": "2시에서 4시 사이에 방문해 주세요.",
+      "note": "between – and"
+     },
+     {
+      "en": "The gym is closed from Monday to Wednesday.",
+      "ko": "체육관은 월요일부터 수요일까지 닫는다.",
+      "note": "요일에도 from – to"
+     }
+    ],
+    "words": [
+     {
+      "en": "from",
+      "ko": "~부터"
+     },
+     {
+      "en": "to",
+      "ko": "~까지"
+     },
+     {
+      "en": "until",
+      "ko": "~까지"
+     },
+     {
+      "en": "between",
+      "ko": "~ 사이에"
+     },
+     {
+      "en": "and",
+      "ko": "~와"
+     },
+     {
+      "en": "nine",
+      "ko": "9시"
+     },
+     {
+      "en": "six",
+      "ko": "6시"
+     },
+     {
+      "en": "two",
+      "ko": "2시"
+     },
+     {
+      "en": "four",
+      "ko": "4시"
+     },
+     {
+      "en": "Monday",
+      "ko": "월요일"
+     },
+     {
+      "en": "Wednesday",
+      "ko": "수요일"
+     },
+     {
+      "en": "Friday",
+      "ko": "금요일"
+     },
+     {
+      "en": "open",
+      "ko": "열려 있는"
+     },
+     {
+      "en": "closed",
+      "ko": "닫힌"
+     },
+     {
+      "en": "visit",
+      "ko": "방문하다"
+     },
+     {
+      "en": "office",
+      "ko": "사무실"
+     },
+     {
+      "en": "gym",
+      "ko": "체육관"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(집·건물) + Part 2 부정 의문문 (Isn't ~? / Didn't ~?)",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 건물과 사물의 위치(in front of, next to, on the wall)에 집중한다. (5분)",
+    "Part 2 음원에서 Isn't, Don't, Didn't로 시작하는 질문 10개를 듣는다. not을 빼고 보통 의문문처럼 생각해 사실이면 Yes, 아니면 No로 답하는지 확인한다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A man is painting a wall.",
+     "ko": "남자가 벽을 칠하고 있다."
+    },
+    {
+     "en": "Some trees are in front of the building.",
+     "ko": "나무 몇 그루가 건물 앞에 있다."
+    },
+    {
+     "en": "Isn't the apartment furnished? — Yes, it is.",
+     "ko": "그 아파트는 가구가 갖춰져 있지 않나요? — 네, 갖춰져 있어요."
+    },
+    {
+     "en": "Didn't you pay the rent? — Yes, I paid it yesterday.",
+     "ko": "임대료를 내지 않았나요? — 냈어요, 어제 냈어요."
+    },
+    {
+     "en": "Don't you live near here? — No, I live in Busan.",
+     "ko": "이 근처에 살지 않나요? — 아니요, 부산에 살아요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "부엌",
+   "answer": "kitchen"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "창문",
+   "answer": "window"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "벽",
+   "answer": "wall"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "계단",
+   "answer": "stairs"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "지붕",
+   "answer": "roof"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "밝은",
+   "answer": "bright"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "어두운",
+   "answer": "dark"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "좁은",
+   "answer": "narrow"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "잠그다",
+   "answer": "lock"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "이웃",
+   "answer": "neighbor"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "임대료",
+   "answer": "rent"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "세입자",
+   "answer": "tenant"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "집주인",
+   "answer": "landlord"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "가구",
+   "answer": "furniture"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "공간이 넓은",
+   "answer": "spacious"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "편리한",
+   "answer": "convenient"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "약국",
+   "answer": "pharmacy",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "보험",
+   "answer": "insurance",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "The tenant ____ lives here.",
+   "choices": [
+    "A yet",
+    "B still",
+    "C ago",
+    "D anymore"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "He ____ longer lives here.",
+   "choices": [
+    "A not",
+    "B never",
+    "C no",
+    "D none"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "I do not work there ____.",
+   "choices": [
+    "A anymore",
+    "B still",
+    "C no longer",
+    "D already"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "The renovation is scheduled ____ soon.",
+   "choices": [
+    "A end",
+    "B ending",
+    "C ended",
+    "D to end"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "The agent is expected ____ at two.",
+   "choices": [
+    "A to arrive",
+    "B arrives",
+    "C arriving",
+    "D arrived"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "Please knock before you ____.",
+   "choices": [
+    "A will enter",
+    "B enter",
+    "C entered",
+    "D entering"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "We will wait until the rain ____.",
+   "choices": [
+    "A will stop",
+    "B stopping",
+    "C stops",
+    "D stop"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The office is open from nine ____ six.",
+   "choices": [
+    "A and",
+    "B at",
+    "C on",
+    "D to"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "Please visit between two ____ four.",
+   "choices": [
+    "A to",
+    "B or",
+    "C and",
+    "D from"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "She used to ____ near the clinic.",
+   "choices": [
+    "A lived",
+    "B live",
+    "C living",
+    "D lives"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "문을 잠가 주세요.",
+   "answer": "Please lock the door."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "나는 작은 마을에 산다.",
+   "answer": "I live in a small town."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "임대료는 금요일까지 내야 한다.",
+   "answer": "The rent is due on Friday."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "그 세입자는 아직 여기에 산다.",
+   "answer": "The tenant still lives here."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "그는 더 이상 여기에 살지 않는다.",
+   "answer": "He no longer lives here."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "들어오기 전에 노크해 주세요.",
+   "answer": "Please knock before you enter."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "사무실은 9시부터 6시까지 연다.",
+   "answer": "The office is open from nine to six."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "나는 일주일에 두 번 운동한다.",
+   "answer": "I exercise twice a week.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Isn't the apartment furnished?",
+   "choices": [
+    "A Yes, it is.",
+    "B On Friday.",
+    "C From nine to six.",
+    "D A small garden."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Didn't you pay the rent?",
+   "choices": [
+    "A No, he doesn't.",
+    "B In the kitchen.",
+    "C Until next month.",
+    "D Yes, I paid it yesterday."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "A man is ____ a wall.",
+   "choices": [
+    "A paint",
+    "B painting",
+    "C painted",
+    "D paints"
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "Some trees are in ____ of the building.",
+   "choices": [
+    "A next",
+    "B behind",
+    "C front",
+    "D between"
+   ],
+   "answer": "C",
+   "lc": true
+  }
+ ]
+}
