@@ -1,0 +1,1258 @@
+{
+ "date": "2026-12-26",
+ "day": 14,
+ "study": {
+  "words_basic": [
+   {
+    "en": "music",
+    "ko": "음악",
+    "ex": "I listen to music every day.",
+    "ex_ko": "나는 매일 음악을 듣는다."
+   },
+   {
+    "en": "song",
+    "ko": "노래",
+    "ex": "This is a very old song.",
+    "ex_ko": "이것은 아주 오래된 노래다."
+   },
+   {
+    "en": "movie",
+    "ko": "영화",
+    "ex": "We watched a movie last night.",
+    "ex_ko": "우리는 어젯밤에 영화를 봤다."
+   },
+   {
+    "en": "game",
+    "ko": "경기, 게임",
+    "ex": "The game starts at seven.",
+    "ex_ko": "경기는 7시에 시작한다."
+   },
+   {
+    "en": "sport",
+    "ko": "스포츠, 운동",
+    "ex": "What sport do you like?",
+    "ex_ko": "어떤 스포츠를 좋아하나요?"
+   },
+   {
+    "en": "party",
+    "ko": "파티",
+    "ex": "The party was a lot of fun.",
+    "ex_ko": "파티는 아주 재미있었다."
+   },
+   {
+    "en": "holiday",
+    "ko": "휴일",
+    "ex": "Tomorrow is a holiday.",
+    "ex_ko": "내일은 휴일이다."
+   },
+   {
+    "en": "birthday",
+    "ko": "생일",
+    "ex": "Today is my birthday.",
+    "ex_ko": "오늘은 내 생일이다."
+   },
+   {
+    "en": "photo",
+    "ko": "사진",
+    "ex": "May I take a photo here?",
+    "ex_ko": "여기서 사진을 찍어도 될까요?"
+   },
+   {
+    "en": "story",
+    "ko": "이야기",
+    "ex": "He told us a funny story.",
+    "ex_ko": "그는 우리에게 웃긴 이야기를 해 주었다."
+   },
+   {
+    "en": "dance",
+    "ko": "춤추다",
+    "ex": "They danced at the party.",
+    "ex_ko": "그들은 파티에서 춤을 췄다."
+   },
+   {
+    "en": "sing",
+    "ko": "노래하다",
+    "ex": "She sings very well.",
+    "ex_ko": "그녀는 노래를 아주 잘한다."
+   },
+   {
+    "en": "enjoy",
+    "ko": "즐기다",
+    "ex": "We enjoyed the performance.",
+    "ex_ko": "우리는 그 공연을 즐겼다."
+   },
+   {
+    "en": "laugh",
+    "ko": "웃다",
+    "ex": "The audience laughed a lot.",
+    "ex_ko": "관객이 많이 웃었다."
+   },
+   {
+    "en": "smile",
+    "ko": "미소 짓다",
+    "ex": "She always smiles at guests.",
+    "ex_ko": "그녀는 항상 손님에게 미소 짓는다."
+   },
+   {
+    "en": "love",
+    "ko": "아주 좋아하다, 사랑하다",
+    "ex": "I love this museum.",
+    "ex_ko": "나는 이 박물관을 아주 좋아한다."
+   },
+   {
+    "en": "hope",
+    "ko": "희망하다, 바라다",
+    "ex": "I hope to see you soon.",
+    "ex_ko": "곧 뵙기를 바랍니다."
+   },
+   {
+    "en": "wish",
+    "ko": "빌다, 바라다",
+    "ex": "I wish you a happy holiday.",
+    "ex_ko": "즐거운 휴일 보내시길 빕니다."
+   },
+   {
+    "en": "fun",
+    "ko": "재미있는, 재미",
+    "ex": "The festival was fun.",
+    "ex_ko": "축제는 재미있었다."
+   },
+   {
+    "en": "exciting",
+    "ko": "신나는",
+    "ex": "The game was very exciting.",
+    "ex_ko": "그 경기는 아주 신났다."
+   },
+   {
+    "en": "interesting",
+    "ko": "흥미로운",
+    "ex": "The exhibition is very interesting.",
+    "ex_ko": "그 전시회는 아주 흥미롭다."
+   },
+   {
+    "en": "boring",
+    "ko": "지루한",
+    "ex": "The movie was boring.",
+    "ex_ko": "그 영화는 지루했다."
+   },
+   {
+    "en": "special",
+    "ko": "특별한",
+    "ex": "We have a special event today.",
+    "ex_ko": "오늘 특별한 행사가 있다."
+   },
+   {
+    "en": "favorite",
+    "ko": "가장 좋아하는",
+    "ex": "Summer is my favorite season.",
+    "ex_ko": "여름은 내가 가장 좋아하는 계절이다."
+   },
+   {
+    "en": "wonderful",
+    "ko": "아주 멋진",
+    "ex": "The concert was wonderful.",
+    "ex_ko": "그 콘서트는 아주 멋졌다."
+   },
+   {
+    "en": "glad",
+    "ko": "기쁜",
+    "ex": "I am glad to meet you.",
+    "ex_ko": "만나서 기쁩니다."
+   },
+   {
+    "en": "loud",
+    "ko": "소리가 큰",
+    "ex": "The music is too loud.",
+    "ex_ko": "음악 소리가 너무 크다."
+   },
+   {
+    "en": "draw",
+    "ko": "그리다",
+    "ex": "He draws pictures for children.",
+    "ex_ko": "그는 아이들을 위해 그림을 그린다."
+   },
+   {
+    "en": "swim",
+    "ko": "수영하다",
+    "ex": "I swim every morning.",
+    "ex_ko": "나는 매일 아침 수영한다."
+   },
+   {
+    "en": "team",
+    "ko": "팀",
+    "ex": "Our team won the game.",
+    "ex_ko": "우리 팀이 경기에서 이겼다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "event",
+    "ko": "행사",
+    "ex": "The event starts at six.",
+    "ex_ko": "행사는 6시에 시작한다."
+   },
+   {
+    "en": "exhibition",
+    "ko": "전시회",
+    "ex": "The exhibition opens next week.",
+    "ex_ko": "전시회는 다음 주에 열린다."
+   },
+   {
+    "en": "performance",
+    "ko": "공연",
+    "ex": "The performance has already begun.",
+    "ex_ko": "공연이 이미 시작되었다."
+   },
+   {
+    "en": "audience",
+    "ko": "관객, 청중",
+    "ex": "The audience was very quiet.",
+    "ex_ko": "관객은 아주 조용했다."
+   },
+   {
+    "en": "admission",
+    "ko": "입장, 입장료",
+    "ex": "Admission is free for children.",
+    "ex_ko": "어린이는 입장이 무료다."
+   },
+   {
+    "en": "festival",
+    "ko": "축제",
+    "ex": "The festival is held every year.",
+    "ex_ko": "그 축제는 매년 열린다."
+   },
+   {
+    "en": "museum",
+    "ko": "박물관",
+    "ex": "The museum is closed on Mondays.",
+    "ex_ko": "그 박물관은 월요일마다 닫는다."
+   },
+   {
+    "en": "theater",
+    "ko": "극장",
+    "ex": "The theater has 500 seats.",
+    "ex_ko": "그 극장은 좌석이 500개다."
+   },
+   {
+    "en": "venue",
+    "ko": "행사 장소",
+    "ex": "We have changed the venue.",
+    "ex_ko": "우리는 행사 장소를 바꿨다."
+   },
+   {
+    "en": "celebrate",
+    "ko": "축하하다, 기념하다",
+    "ex": "We celebrated her birthday yesterday.",
+    "ex_ko": "우리는 어제 그녀의 생일을 축하했다."
+   },
+   {
+    "en": "anniversary",
+    "ko": "기념일",
+    "ex": "Today is our tenth anniversary.",
+    "ex_ko": "오늘은 우리의 10주년 기념일이다."
+   },
+   {
+    "en": "banquet",
+    "ko": "연회",
+    "ex": "The banquet will be held tonight.",
+    "ex_ko": "연회는 오늘 밤에 열릴 것이다."
+   },
+   {
+    "en": "catering",
+    "ko": "출장 음식 서비스",
+    "ex": "We ordered catering for the party.",
+    "ex_ko": "우리는 파티를 위해 출장 음식을 주문했다."
+   },
+   {
+    "en": "invitation",
+    "ko": "초대장",
+    "ex": "I received an invitation yesterday.",
+    "ex_ko": "나는 어제 초대장을 받았다."
+   },
+   {
+    "en": "guest",
+    "ko": "손님",
+    "ex": "The guests are arriving now.",
+    "ex_ko": "손님들이 지금 도착하고 있다."
+   },
+   {
+    "en": "host",
+    "ko": "주최하다",
+    "ex": "She will host the event.",
+    "ex_ko": "그녀가 그 행사를 주최할 것이다."
+   },
+   {
+    "en": "entertainment",
+    "ko": "오락, 여흥",
+    "ex": "The hotel offers live entertainment.",
+    "ex_ko": "그 호텔은 라이브 공연을 제공한다."
+   },
+   {
+    "en": "register",
+    "ko": "등록하다",
+    "ex": "Please register by Friday.",
+    "ex_ko": "금요일까지 등록해 주세요."
+   },
+   {
+    "en": "registration",
+    "ko": "등록",
+    "ex": "Registration closes at five.",
+    "ex_ko": "등록은 5시에 마감된다."
+   },
+   {
+    "en": "award",
+    "ko": "상",
+    "ex": "He won an award last year.",
+    "ex_ko": "그는 작년에 상을 받았다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I listen to music every day.",
+    "ko": "나는 매일 음악을 듣는다."
+   },
+   {
+    "en": "We watched a movie last night.",
+    "ko": "우리는 어젯밤에 영화를 봤다."
+   },
+   {
+    "en": "Tomorrow is a holiday.",
+    "ko": "내일은 휴일이다."
+   },
+   {
+    "en": "The music is too loud.",
+    "ko": "음악 소리가 너무 크다."
+   },
+   {
+    "en": "I am glad to meet you.",
+    "ko": "만나서 기쁩니다."
+   },
+   {
+    "en": "The event starts at six.",
+    "ko": "행사는 6시에 시작한다."
+   },
+   {
+    "en": "Admission is free for children.",
+    "ko": "어린이는 입장이 무료다."
+   },
+   {
+    "en": "The museum is closed on Mondays.",
+    "ko": "그 박물관은 월요일마다 닫는다."
+   },
+   {
+    "en": "Please register by Friday.",
+    "ko": "금요일까지 등록해 주세요."
+   },
+   {
+    "en": "The guests are arriving now.",
+    "ko": "손님들이 지금 도착하고 있다."
+   },
+   {
+    "en": "The performance has already begun.",
+    "ko": "공연이 이미 시작되었다."
+   },
+   {
+    "en": "We have changed the venue.",
+    "ko": "우리는 행사 장소를 바꿨다."
+   },
+   {
+    "en": "The banquet will be held tonight.",
+    "ko": "연회는 오늘 밤에 열릴 것이다."
+   },
+   {
+    "en": "He won an award last year.",
+    "ko": "그는 작년에 상을 받았다."
+   },
+   {
+    "en": "The festival is held every year.",
+    "ko": "그 축제는 매년 열린다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "2주차 정리 ①: 시제 다섯 가지 한눈에 보기",
+    "explain": "2주차에 배운 시제를 한 번에 정리합니다. 현재는 반복되는 일과 정해진 일정, 과거는 끝난 일, 미래는 앞으로의 일을 말합니다. 진행형은 그 순간 하고 있는 일, 현재완료는 과거에 시작해 지금까지 이어지거나 영향을 주는 일을 말합니다.\n토익 시제 문제는 뜻을 깊이 해석하기보다, 동사의 모양 다섯 가지를 정확히 구별하는 것이 먼저입니다. 아래 모양을 소리 내어 읽으며 외우세요.",
+    "points": [
+     "현재: 동사원형(-s) — The event starts at six.",
+     "과거: -ed / 불규칙 — He won an award last year.",
+     "미래: will + 동사원형 — The banquet will be held tonight.",
+     "진행: be동사 + -ing — The guests are arriving now.",
+     "현재완료: have / has + 과거분사 — The performance has already begun."
+    ],
+    "examples": [
+     {
+      "en": "The event starts at six.",
+      "ko": "행사는 6시에 시작한다.",
+      "note": "현재 → 정해진 일정"
+     },
+     {
+      "en": "We watched a movie last night.",
+      "ko": "우리는 어젯밤에 영화를 봤다.",
+      "note": "과거 → 끝난 일"
+     },
+     {
+      "en": "We have changed the venue.",
+      "ko": "우리는 행사 장소를 바꿨다.",
+      "note": "현재완료 → 지금도 바뀐 상태"
+     }
+    ],
+    "words": [
+     {
+      "en": "start",
+      "ko": "시작하다"
+     },
+     {
+      "en": "starts",
+      "ko": "시작한다 (단수 주어)"
+     },
+     {
+      "en": "win",
+      "ko": "이기다, (상을) 받다"
+     },
+     {
+      "en": "won",
+      "ko": "win의 과거형·과거분사"
+     },
+     {
+      "en": "will",
+      "ko": "~할 것이다"
+     },
+     {
+      "en": "be held",
+      "ko": "열리다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "arriving",
+      "ko": "도착하는 중"
+     },
+     {
+      "en": "begin",
+      "ko": "시작하다"
+     },
+     {
+      "en": "begun",
+      "ko": "begin의 과거분사"
+     },
+     {
+      "en": "watch",
+      "ko": "보다"
+     },
+     {
+      "en": "watched",
+      "ko": "봤다"
+     },
+     {
+      "en": "change",
+      "ko": "바꾸다"
+     },
+     {
+      "en": "changed",
+      "ko": "바꿨다 / 바꾼"
+     },
+     {
+      "en": "has",
+      "ko": "(현재완료, 단수 주어)"
+     },
+     {
+      "en": "have",
+      "ko": "(현재완료, 복수 주어)"
+     },
+     {
+      "en": "already",
+      "ko": "이미"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "tonight",
+      "ko": "오늘 밤"
+     },
+     {
+      "en": "last night",
+      "ko": "어젯밤"
+     },
+     {
+      "en": "last year",
+      "ko": "작년"
+     },
+     {
+      "en": "event",
+      "ko": "행사"
+     },
+     {
+      "en": "award",
+      "ko": "상"
+     },
+     {
+      "en": "banquet",
+      "ko": "연회"
+     },
+     {
+      "en": "guests",
+      "ko": "손님들"
+     },
+     {
+      "en": "performance",
+      "ko": "공연"
+     },
+     {
+      "en": "venue",
+      "ko": "행사 장소"
+     },
+     {
+      "en": "movie",
+      "ko": "영화"
+     }
+    ]
+   },
+   {
+    "title": "2주차 정리 ②: 표시어를 보고 시제 고르기",
+    "explain": "토익 Part 5 시제 문제의 대부분은 문장 안의 시간 표시어가 답을 알려 줍니다. 빈칸을 보기 전에 먼저 문장 끝과 앞에서 시간 표현을 찾으세요.\n과거 표시어(yesterday, last ~, ~ ago)가 있으면 과거형, 미래 표시어(tomorrow, next ~, soon)가 있으면 will, since / for / so far / already가 있으면 현재완료, now가 있으면 현재진행, every ~나 always가 있으면 현재형입니다.",
+    "points": [
+     "yesterday / last night / two years ago → 과거형",
+     "tomorrow / next week / tonight / soon → will + 동사원형",
+     "since / for / so far / recently / already / yet → 현재완료",
+     "now / right now / at the moment → 현재진행",
+     "every year / always / usually / on Mondays → 현재형"
+    ],
+    "examples": [
+     {
+      "en": "He won an award two years ago.",
+      "ko": "그는 2년 전에 상을 받았다.",
+      "note": "ago → 과거형 won"
+     },
+     {
+      "en": "The exhibition has been open since Monday.",
+      "ko": "전시회는 월요일부터 열려 있다.",
+      "note": "since → 현재완료"
+     },
+     {
+      "en": "The festival is held every year.",
+      "ko": "그 축제는 매년 열린다.",
+      "note": "every year → 현재형"
+     }
+    ],
+    "words": [
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "last night",
+      "ko": "어젯밤"
+     },
+     {
+      "en": "two years ago",
+      "ko": "2년 전에"
+     },
+     {
+      "en": "tomorrow",
+      "ko": "내일"
+     },
+     {
+      "en": "next week",
+      "ko": "다음 주"
+     },
+     {
+      "en": "tonight",
+      "ko": "오늘 밤"
+     },
+     {
+      "en": "soon",
+      "ko": "곧"
+     },
+     {
+      "en": "since",
+      "ko": "~ 이후로"
+     },
+     {
+      "en": "for",
+      "ko": "~ 동안"
+     },
+     {
+      "en": "so far",
+      "ko": "지금까지"
+     },
+     {
+      "en": "recently",
+      "ko": "최근에"
+     },
+     {
+      "en": "already",
+      "ko": "이미"
+     },
+     {
+      "en": "yet",
+      "ko": "아직"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "right now",
+      "ko": "지금 당장"
+     },
+     {
+      "en": "at the moment",
+      "ko": "지금"
+     },
+     {
+      "en": "every year",
+      "ko": "매년"
+     },
+     {
+      "en": "always",
+      "ko": "항상"
+     },
+     {
+      "en": "usually",
+      "ko": "보통"
+     },
+     {
+      "en": "on Mondays",
+      "ko": "월요일마다"
+     },
+     {
+      "en": "won",
+      "ko": "(상을) 받았다"
+     },
+     {
+      "en": "has been",
+      "ko": "(현재완료) ~해 왔다"
+     },
+     {
+      "en": "is held",
+      "ko": "열린다"
+     },
+     {
+      "en": "open",
+      "ko": "열려 있는"
+     },
+     {
+      "en": "award",
+      "ko": "상"
+     },
+     {
+      "en": "exhibition",
+      "ko": "전시회"
+     },
+     {
+      "en": "festival",
+      "ko": "축제"
+     }
+    ]
+   },
+   {
+    "title": "2주차 정리 ③: 시간 전치사와 접속사 한눈에 보기",
+    "explain": "시간을 나타내는 작은 말들을 모아서 정리합니다. 하나하나는 쉽지만 토익에서는 비슷한 것끼리 묶어서 묻습니다.\n헷갈리는 짝은 세 가지입니다. by(그때까지 끝냄)와 until(그때까지 계속), for(숫자 기간)와 during(행사·사건 이름), during(뒤에 명사)과 while(뒤에 문장)입니다.",
+    "points": [
+     "at + 시각 / on + 요일·날짜 / in + 달·연도: at six, on Mondays, in May",
+     "by(~까지 끝냄) vs until(~까지 계속): register by Friday, open until nine",
+     "for + 숫자 기간 vs during + 이름: for two hours, during the performance",
+     "during + 명사 vs while + 문장: during the event, while I was waiting",
+     "this / last / next / every 앞에는 전치사 없음: every year, next week"
+    ],
+    "examples": [
+     {
+      "en": "Please register by Friday.",
+      "ko": "금요일까지 등록해 주세요.",
+      "note": "등록은 한 번에 끝나는 일 → by"
+     },
+     {
+      "en": "The museum is closed on Mondays.",
+      "ko": "그 박물관은 월요일마다 닫는다.",
+      "note": "요일 → on"
+     },
+     {
+      "en": "Please be quiet during the performance.",
+      "ko": "공연 중에는 조용히 해 주세요.",
+      "note": "during + 명사"
+     }
+    ],
+    "words": [
+     {
+      "en": "at",
+      "ko": "~에 (시각)"
+     },
+     {
+      "en": "on",
+      "ko": "~에 (요일, 날짜)"
+     },
+     {
+      "en": "in",
+      "ko": "~에 (달, 연도)"
+     },
+     {
+      "en": "by",
+      "ko": "~까지 (끝냄)"
+     },
+     {
+      "en": "until",
+      "ko": "~까지 (계속)"
+     },
+     {
+      "en": "for",
+      "ko": "~ 동안 (숫자 기간)"
+     },
+     {
+      "en": "during",
+      "ko": "~ 동안 (행사·사건)"
+     },
+     {
+      "en": "while",
+      "ko": "~하는 동안 (뒤에 문장)"
+     },
+     {
+      "en": "at six",
+      "ko": "6시에"
+     },
+     {
+      "en": "on Mondays",
+      "ko": "월요일마다"
+     },
+     {
+      "en": "in May",
+      "ko": "5월에"
+     },
+     {
+      "en": "two hours",
+      "ko": "두 시간"
+     },
+     {
+      "en": "every year",
+      "ko": "매년"
+     },
+     {
+      "en": "next week",
+      "ko": "다음 주"
+     },
+     {
+      "en": "register",
+      "ko": "등록하다"
+     },
+     {
+      "en": "open",
+      "ko": "열려 있는"
+     },
+     {
+      "en": "closed",
+      "ko": "닫힌"
+     },
+     {
+      "en": "quiet",
+      "ko": "조용한"
+     },
+     {
+      "en": "museum",
+      "ko": "박물관"
+     },
+     {
+      "en": "performance",
+      "ko": "공연"
+     },
+     {
+      "en": "event",
+      "ko": "행사"
+     },
+     {
+      "en": "was waiting",
+      "ko": "기다리고 있었다"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     }
+    ]
+   },
+   {
+    "title": "2주차 정리 ④: 시제를 고른 뒤에는 주어의 수 확인",
+    "explain": "시제를 맞게 골라도 주어와 동사의 수가 맞지 않으면 오답입니다. 현재형, 진행형, 현재완료에서는 주어가 단수인지 복수인지에 따라 동사 모양이 달라집니다.\n주어가 단수이면 is / was / has / does, 복수이면 are / were / have / do를 씁니다. 토익 보기에는 has begun과 have begun이 함께 나옵니다. 시제를 고른 다음 주어를 다시 한 번 보세요. 과거형과 will은 주어에 따라 모양이 바뀌지 않습니다.",
+    "points": [
+     "단수 주어: is / was / has / does — The performance has begun.",
+     "복수 주어: are / were / have / do — The guests are arriving.",
+     "현재형 단수는 동사에 -s: The event starts at six.",
+     "과거형과 will은 주어와 상관없이 같은 모양: won, will be",
+     "주어가 길어도 맨 앞의 명사를 본다: The guests at the party are ~"
+    ],
+    "examples": [
+     {
+      "en": "The guests are arriving now.",
+      "ko": "손님들이 지금 도착하고 있다.",
+      "note": "복수 주어 guests → are"
+     },
+     {
+      "en": "The performance has already begun.",
+      "ko": "공연이 이미 시작되었다.",
+      "note": "단수 주어 → has"
+     },
+     {
+      "en": "The guests at the party were happy.",
+      "ko": "파티의 손님들은 즐거워했다.",
+      "note": "주어는 guests → were"
+     }
+    ],
+    "words": [
+     {
+      "en": "is",
+      "ko": "~이다 (단수)"
+     },
+     {
+      "en": "are",
+      "ko": "~이다 (복수)"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다 (단수)"
+     },
+     {
+      "en": "were",
+      "ko": "~이었다 (복수)"
+     },
+     {
+      "en": "has",
+      "ko": "(현재완료, 단수 주어)"
+     },
+     {
+      "en": "have",
+      "ko": "(현재완료, 복수 주어)"
+     },
+     {
+      "en": "does",
+      "ko": "(현재 의문·부정, 단수)"
+     },
+     {
+      "en": "do",
+      "ko": "(현재 의문·부정, 복수)"
+     },
+     {
+      "en": "starts",
+      "ko": "시작한다 (단수 주어)"
+     },
+     {
+      "en": "arriving",
+      "ko": "도착하는 중"
+     },
+     {
+      "en": "begun",
+      "ko": "begin의 과거분사"
+     },
+     {
+      "en": "won",
+      "ko": "(상을) 받았다"
+     },
+     {
+      "en": "will be",
+      "ko": "~일 것이다"
+     },
+     {
+      "en": "already",
+      "ko": "이미"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "happy",
+      "ko": "즐거운, 행복한"
+     },
+     {
+      "en": "at the party",
+      "ko": "파티에 있는"
+     },
+     {
+      "en": "guests",
+      "ko": "손님들"
+     },
+     {
+      "en": "performance",
+      "ko": "공연"
+     },
+     {
+      "en": "event",
+      "ko": "행사"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 1 사진 묘사(행사·공연장) + Part 2 1~2주차 의문문 종합 복습",
+   "minutes": 20,
+   "steps": [
+    "Part 1 음원 6문항을 듣는다. 여러 사람이 함께 하는 동작(sitting, watching, taking, clapping)에 집중한다. (5분)",
+    "Part 2 음원 10문항을 듣고, 질문의 첫 단어(When / Where / Who / How / Have / Isn't)만 받아 적은 뒤 답을 고른다. (5분)",
+    "같은 음원을 문장마다 멈추고 따라 말한다(쉐도잉). 한 문장을 세 번씩. (7분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (3분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 1~2)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "People are sitting in a theater.",
+     "ko": "사람들이 극장에 앉아 있다."
+    },
+    {
+     "en": "A woman is taking a photo.",
+     "ko": "여자가 사진을 찍고 있다."
+    },
+    {
+     "en": "When does the event start? — At six.",
+     "ko": "행사는 언제 시작하나요? — 6시에요."
+    },
+    {
+     "en": "Where is the banquet? — At the hotel.",
+     "ko": "연회는 어디에서 하나요? — 호텔에서요."
+    },
+    {
+     "en": "Have you registered yet? — Not yet.",
+     "ko": "벌써 등록했나요? — 아직이요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "음악",
+   "answer": "music"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "영화",
+   "answer": "movie"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "휴일",
+   "answer": "holiday"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "생일",
+   "answer": "birthday"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "사진",
+   "answer": "photo"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "즐기다",
+   "answer": "enjoy"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "웃다",
+   "answer": "laugh"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "희망하다, 바라다",
+   "answer": "hope"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "지루한",
+   "answer": "boring"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "특별한",
+   "answer": "special"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "행사",
+   "answer": "event"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "전시회",
+   "answer": "exhibition"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "관객, 청중",
+   "answer": "audience"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "입장, 입장료",
+   "answer": "admission"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "초대장",
+   "answer": "invitation"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "등록하다",
+   "answer": "register"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "임대료",
+   "answer": "rent",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "가구",
+   "answer": "furniture",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "We ____ a movie last night.",
+   "choices": [
+    "A watch",
+    "B watched",
+    "C have watched",
+    "D are watching"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The guests ____ now.",
+   "choices": [
+    "A arrived",
+    "B arrive",
+    "C have arrive",
+    "D are arriving"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "The performance has already ____.",
+   "choices": [
+    "A begun",
+    "B began",
+    "C begin",
+    "D beginning"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "The banquet ____ held tonight.",
+   "choices": [
+    "A was",
+    "B has",
+    "C will be",
+    "D were"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "The festival is held ____ year.",
+   "choices": [
+    "A every",
+    "B since",
+    "C ago",
+    "D during"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "The museum is closed ____ Mondays.",
+   "choices": [
+    "A in",
+    "B at",
+    "C on",
+    "D by"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "Please register ____ Friday.",
+   "choices": [
+    "A in",
+    "B by",
+    "C during",
+    "D while"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The exhibition ____ been open since Monday.",
+   "choices": [
+    "A have",
+    "B is",
+    "C was",
+    "D has"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "He ____ an award two years ago.",
+   "choices": [
+    "A wins",
+    "B has won",
+    "C will win",
+    "D won"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "I will call you as soon as I ____.",
+   "choices": [
+    "A will arrive",
+    "B arrived",
+    "C arrive",
+    "D arriving"
+   ],
+   "answer": "C",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "내일은 휴일이다.",
+   "answer": "Tomorrow is a holiday."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "음악 소리가 너무 크다.",
+   "answer": "The music is too loud."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "행사는 6시에 시작한다.",
+   "answer": "The event starts at six."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "어린이는 입장이 무료다.",
+   "answer": "Admission is free for children."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "손님들이 지금 도착하고 있다.",
+   "answer": "The guests are arriving now."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "우리는 행사 장소를 바꿨다.",
+   "answer": "We have changed the venue."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "그는 작년에 상을 받았다.",
+   "answer": "He won an award last year."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "그는 더 이상 여기에 살지 않는다.",
+   "answer": "He no longer lives here.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "When does the event start?",
+   "choices": [
+    "A At the hotel.",
+    "B Not yet.",
+    "C At six.",
+    "D By bus."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Have you registered yet?",
+   "choices": [
+    "A Not yet.",
+    "B At six.",
+    "C On Mondays.",
+    "D A guest."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "People are ____ in a theater.",
+   "choices": [
+    "A sit",
+    "B sat",
+    "C sits",
+    "D sitting"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "A woman is ____ a photo.",
+   "choices": [
+    "A take",
+    "B taking",
+    "C took",
+    "D takes"
+   ],
+   "answer": "B",
+   "lc": true
+  }
+ ]
+}
