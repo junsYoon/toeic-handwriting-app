@@ -1,0 +1,1142 @@
+{
+ "date": "2026-12-27",
+ "day": 15,
+ "study": {
+  "words_basic": [
+   {
+    "en": "screen",
+    "ko": "화면",
+    "ex": "The screen is too dark.",
+    "ex_ko": "화면이 너무 어둡다."
+   },
+   {
+    "en": "button",
+    "ko": "버튼",
+    "ex": "Click the button below.",
+    "ex_ko": "아래 버튼을 누르세요."
+   },
+   {
+    "en": "message",
+    "ko": "메시지",
+    "ex": "I sent you a message.",
+    "ex_ko": "당신에게 메시지를 보냈다."
+   },
+   {
+    "en": "page",
+    "ko": "쪽, 페이지",
+    "ex": "Please turn to page ten.",
+    "ex_ko": "10쪽을 펴 주세요."
+   },
+   {
+    "en": "word",
+    "ko": "단어",
+    "ex": "What does this word mean?",
+    "ex_ko": "이 단어는 무슨 뜻인가요?"
+   },
+   {
+    "en": "sound",
+    "ko": "소리",
+    "ex": "There is no sound.",
+    "ex_ko": "소리가 나지 않는다."
+   },
+   {
+    "en": "video",
+    "ko": "영상",
+    "ex": "We watched a short video.",
+    "ex_ko": "우리는 짧은 영상을 봤다."
+   },
+   {
+    "en": "news",
+    "ko": "소식, 뉴스",
+    "ex": "I have good news.",
+    "ex_ko": "좋은 소식이 있다."
+   },
+   {
+    "en": "information",
+    "ko": "정보",
+    "ex": "Please check the information below.",
+    "ex_ko": "아래 정보를 확인해 주세요."
+   },
+   {
+    "en": "internet",
+    "ko": "인터넷",
+    "ex": "The internet is very slow today.",
+    "ex_ko": "오늘은 인터넷이 아주 느리다."
+   },
+   {
+    "en": "machine",
+    "ko": "기계",
+    "ex": "This machine is used every day.",
+    "ex_ko": "이 기계는 매일 사용된다."
+   },
+   {
+    "en": "tool",
+    "ko": "도구",
+    "ex": "This is a simple tool.",
+    "ex_ko": "이것은 간단한 도구다."
+   },
+   {
+    "en": "part",
+    "ko": "부분, 부품",
+    "ex": "This part was made in Korea.",
+    "ex_ko": "이 부품은 한국에서 만들어졌다."
+   },
+   {
+    "en": "type",
+    "ko": "입력하다, 종류",
+    "ex": "Please type your name here.",
+    "ex_ko": "여기에 이름을 입력해 주세요."
+   },
+   {
+    "en": "click",
+    "ko": "누르다, 클릭하다",
+    "ex": "Click here to start.",
+    "ex_ko": "시작하려면 여기를 누르세요."
+   },
+   {
+    "en": "search",
+    "ko": "검색하다, 찾다",
+    "ex": "I searched the website.",
+    "ex_ko": "나는 그 웹사이트를 검색했다."
+   },
+   {
+    "en": "delete",
+    "ko": "삭제하다",
+    "ex": "The file was deleted by mistake.",
+    "ex_ko": "그 파일은 실수로 삭제되었다."
+   },
+   {
+    "en": "battery",
+    "ko": "배터리",
+    "ex": "The battery is low.",
+    "ex_ko": "배터리가 얼마 남지 않았다."
+   },
+   {
+    "en": "power",
+    "ko": "전원, 힘",
+    "ex": "Turn off the power first.",
+    "ex_ko": "먼저 전원을 끄세요."
+   },
+   {
+    "en": "modern",
+    "ko": "현대적인, 최신의",
+    "ex": "The office has modern equipment.",
+    "ex_ko": "그 사무실에는 최신 장비가 있다."
+   },
+   {
+    "en": "useful",
+    "ko": "유용한",
+    "ex": "The website is very useful.",
+    "ex_ko": "그 웹사이트는 아주 유용하다."
+   },
+   {
+    "en": "possible",
+    "ko": "가능한",
+    "ex": "Is it possible to change it?",
+    "ex_ko": "그것을 바꾸는 것이 가능한가요?"
+   },
+   {
+    "en": "important",
+    "ko": "중요한",
+    "ex": "This is an important update.",
+    "ex_ko": "이것은 중요한 업데이트다."
+   },
+   {
+    "en": "difficult",
+    "ko": "어려운",
+    "ex": "The system is not difficult.",
+    "ex_ko": "그 시스템은 어렵지 않다."
+   },
+   {
+    "en": "correct",
+    "ko": "정확한, 맞는",
+    "ex": "Please enter the correct password.",
+    "ex_ko": "정확한 비밀번호를 입력해 주세요."
+   },
+   {
+    "en": "example",
+    "ko": "예, 예시",
+    "ex": "Here is an example.",
+    "ex_ko": "여기 예시가 있다."
+   },
+   {
+    "en": "understand",
+    "ko": "이해하다",
+    "ex": "I do not understand this error.",
+    "ex_ko": "나는 이 오류를 이해하지 못한다."
+   },
+   {
+    "en": "follow",
+    "ko": "따르다",
+    "ex": "Please follow the instructions.",
+    "ex_ko": "안내를 따라 주세요."
+   },
+   {
+    "en": "create",
+    "ko": "만들다",
+    "ex": "Create a new password.",
+    "ex_ko": "새 비밀번호를 만드세요."
+   },
+   {
+    "en": "record",
+    "ko": "녹화하다, 기록하다",
+    "ex": "The meeting was recorded.",
+    "ex_ko": "그 회의는 녹화되었다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "software",
+    "ko": "소프트웨어",
+    "ex": "The software was installed yesterday.",
+    "ex_ko": "그 소프트웨어는 어제 설치되었다."
+   },
+   {
+    "en": "device",
+    "ko": "기기, 장치",
+    "ex": "This device is easy to use.",
+    "ex_ko": "이 기기는 사용하기 쉽다."
+   },
+   {
+    "en": "network",
+    "ko": "네트워크, 통신망",
+    "ex": "The network is down.",
+    "ex_ko": "네트워크가 끊겼다."
+   },
+   {
+    "en": "system",
+    "ko": "시스템",
+    "ex": "The system will be updated tonight.",
+    "ex_ko": "시스템은 오늘 밤에 업데이트될 것이다."
+   },
+   {
+    "en": "update",
+    "ko": "업데이트하다, 갱신하다",
+    "ex": "Please update the software.",
+    "ex_ko": "소프트웨어를 업데이트해 주세요."
+   },
+   {
+    "en": "upgrade",
+    "ko": "성능을 높이다",
+    "ex": "We upgraded our computers.",
+    "ex_ko": "우리는 컴퓨터를 업그레이드했다."
+   },
+   {
+    "en": "technical",
+    "ko": "기술적인",
+    "ex": "We have a technical problem.",
+    "ex_ko": "기술적인 문제가 있다."
+   },
+   {
+    "en": "technician",
+    "ko": "기술자",
+    "ex": "The technician fixed the error.",
+    "ex_ko": "기술자가 그 오류를 고쳤다."
+   },
+   {
+    "en": "password",
+    "ko": "비밀번호",
+    "ex": "The password has been changed.",
+    "ex_ko": "비밀번호가 변경되었다."
+   },
+   {
+    "en": "website",
+    "ko": "웹사이트",
+    "ex": "Please visit our website.",
+    "ex_ko": "저희 웹사이트를 방문해 주세요."
+   },
+   {
+    "en": "download",
+    "ko": "내려받다",
+    "ex": "You can download the file here.",
+    "ex_ko": "여기서 파일을 내려받을 수 있다."
+   },
+   {
+    "en": "backup",
+    "ko": "백업, 예비 복사본",
+    "ex": "A backup is made every night.",
+    "ex_ko": "백업은 매일 밤 만들어진다."
+   },
+   {
+    "en": "security",
+    "ko": "보안",
+    "ex": "Security is our top priority.",
+    "ex_ko": "보안이 우리의 최우선 사항이다."
+   },
+   {
+    "en": "error",
+    "ko": "오류",
+    "ex": "An error was found.",
+    "ex_ko": "오류가 발견되었다."
+   },
+   {
+    "en": "feature",
+    "ko": "기능, 특징",
+    "ex": "This feature was added last month.",
+    "ex_ko": "이 기능은 지난달에 추가되었다."
+   },
+   {
+    "en": "version",
+    "ko": "버전, 판",
+    "ex": "A new version was released.",
+    "ex_ko": "새 버전이 출시되었다."
+   },
+   {
+    "en": "connect",
+    "ko": "연결하다",
+    "ex": "Connect the device to the network.",
+    "ex_ko": "기기를 네트워크에 연결하세요."
+   },
+   {
+    "en": "connection",
+    "ko": "연결",
+    "ex": "The connection is slow.",
+    "ex_ko": "연결이 느리다."
+   },
+   {
+    "en": "technology",
+    "ko": "기술",
+    "ex": "We use new technology.",
+    "ex_ko": "우리는 새로운 기술을 사용한다."
+   },
+   {
+    "en": "data",
+    "ko": "자료, 데이터",
+    "ex": "The data is stored safely.",
+    "ex_ko": "데이터는 안전하게 저장된다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The screen is too dark.",
+    "ko": "화면이 너무 어둡다."
+   },
+   {
+    "en": "I sent you a message.",
+    "ko": "당신에게 메시지를 보냈다."
+   },
+   {
+    "en": "Please type your name here.",
+    "ko": "여기에 이름을 입력해 주세요."
+   },
+   {
+    "en": "Turn off the power first.",
+    "ko": "먼저 전원을 끄세요."
+   },
+   {
+    "en": "I do not understand this error.",
+    "ko": "나는 이 오류를 이해하지 못한다."
+   },
+   {
+    "en": "Please enter the correct password.",
+    "ko": "정확한 비밀번호를 입력해 주세요."
+   },
+   {
+    "en": "This machine is used every day.",
+    "ko": "이 기계는 매일 사용된다."
+   },
+   {
+    "en": "The software was installed yesterday.",
+    "ko": "그 소프트웨어는 어제 설치되었다."
+   },
+   {
+    "en": "The system will be updated tonight.",
+    "ko": "시스템은 오늘 밤에 업데이트될 것이다."
+   },
+   {
+    "en": "The password has been changed.",
+    "ko": "비밀번호가 변경되었다."
+   },
+   {
+    "en": "The file was deleted by mistake.",
+    "ko": "그 파일은 실수로 삭제되었다."
+   },
+   {
+    "en": "The error was fixed by the technician.",
+    "ko": "그 오류는 기술자에 의해 고쳐졌다."
+   },
+   {
+    "en": "A backup is made every night.",
+    "ko": "백업은 매일 밤 만들어진다."
+   },
+   {
+    "en": "The technician fixed the error.",
+    "ko": "기술자가 그 오류를 고쳤다."
+   },
+   {
+    "en": "This feature was added last month.",
+    "ko": "이 기능은 지난달에 추가되었다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "수동태 기본: be동사 + 과거분사 (~되다)",
+    "explain": "지금까지 배운 문장은 주어가 직접 행동하는 능동태였습니다(We use this machine). 수동태는 행동을 '당하는' 쪽을 주어로 세운 문장이고, 모양은 be동사 + 과거분사(p.p.)입니다. 뜻은 '~되다, ~해지다'입니다.\n과거분사는 Day 9 현재완료에서 배운 그 모양입니다. 규칙 동사는 -ed, 불규칙 동사는 따로 외웁니다(make – made, send – sent, find – found). 토익에서는 사물이 주어일 때 수동태가 답인 경우가 많습니다.",
+    "points": [
+     "수동태 = be동사 + 과거분사: is used(사용된다), is made(만들어진다)",
+     "능동: We use this machine. → 수동: This machine is used.",
+     "주어가 단수이면 is, 복수이면 are: The files are stored here.",
+     "be동사가 빠지면 틀린다: This machine used every day. (X)",
+     "불규칙 과거분사: made, sent, found, written, held"
+    ],
+    "examples": [
+     {
+      "en": "This machine is used every day.",
+      "ko": "이 기계는 매일 사용된다.",
+      "note": "is + used"
+     },
+     {
+      "en": "A backup is made every night.",
+      "ko": "백업은 매일 밤 만들어진다.",
+      "note": "make의 과거분사 made"
+     },
+     {
+      "en": "The data is stored safely.",
+      "ko": "데이터는 안전하게 저장된다.",
+      "note": "is + stored"
+     }
+    ],
+    "words": [
+     {
+      "en": "is",
+      "ko": "~이다 (단수)"
+     },
+     {
+      "en": "are",
+      "ko": "~이다 (복수)"
+     },
+     {
+      "en": "use",
+      "ko": "사용하다"
+     },
+     {
+      "en": "used",
+      "ko": "사용된 (use의 과거분사)"
+     },
+     {
+      "en": "make",
+      "ko": "만들다"
+     },
+     {
+      "en": "made",
+      "ko": "만들어진 (make의 과거분사)"
+     },
+     {
+      "en": "store",
+      "ko": "저장하다"
+     },
+     {
+      "en": "stored",
+      "ko": "저장된"
+     },
+     {
+      "en": "sent",
+      "ko": "보내진 (send의 과거분사)"
+     },
+     {
+      "en": "found",
+      "ko": "발견된 (find의 과거분사)"
+     },
+     {
+      "en": "written",
+      "ko": "쓰인 (write의 과거분사)"
+     },
+     {
+      "en": "held",
+      "ko": "열린 (hold의 과거분사)"
+     },
+     {
+      "en": "machine",
+      "ko": "기계"
+     },
+     {
+      "en": "backup",
+      "ko": "백업"
+     },
+     {
+      "en": "data",
+      "ko": "데이터"
+     },
+     {
+      "en": "files",
+      "ko": "파일들"
+     },
+     {
+      "en": "every day",
+      "ko": "매일"
+     },
+     {
+      "en": "every night",
+      "ko": "매일 밤"
+     },
+     {
+      "en": "safely",
+      "ko": "안전하게"
+     },
+     {
+      "en": "here",
+      "ko": "여기에"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   },
+   {
+    "title": "수동태의 시제: was / will be / has been + 과거분사",
+    "explain": "수동태에서 시제는 be동사가 맡습니다. 과거분사는 그대로 두고 be동사만 바꾸면 됩니다. 과거는 was / were + p.p., 미래는 will be + p.p., 현재완료는 has / have been + p.p.입니다.\n2주차에 배운 시간 표시어가 여기서도 그대로 통합니다. yesterday가 있으면 was installed, tonight이 있으면 will be updated를 고릅니다. 토익에서는 will 뒤에 be를 빼거나 has 뒤에 been을 뺀 보기가 함정입니다.",
+    "points": [
+     "현재: is / are + p.p. — is used",
+     "과거: was / were + p.p. — was installed yesterday",
+     "미래: will be + p.p. — will be updated tonight",
+     "현재완료: has / have been + p.p. — has been changed",
+     "will updated (X), has changed by ~ (X) → be / been을 빼먹지 않는다"
+    ],
+    "examples": [
+     {
+      "en": "The software was installed yesterday.",
+      "ko": "그 소프트웨어는 어제 설치되었다.",
+      "note": "yesterday → was + p.p."
+     },
+     {
+      "en": "The system will be updated tonight.",
+      "ko": "시스템은 오늘 밤에 업데이트될 것이다.",
+      "note": "will be + p.p."
+     },
+     {
+      "en": "The password has been changed.",
+      "ko": "비밀번호가 변경되었다.",
+      "note": "has been + p.p."
+     }
+    ],
+    "words": [
+     {
+      "en": "was",
+      "ko": "~이었다 (단수)"
+     },
+     {
+      "en": "were",
+      "ko": "~이었다 (복수)"
+     },
+     {
+      "en": "will be",
+      "ko": "~될 것이다"
+     },
+     {
+      "en": "has been",
+      "ko": "(현재완료 수동, 단수)"
+     },
+     {
+      "en": "have been",
+      "ko": "(현재완료 수동, 복수)"
+     },
+     {
+      "en": "been",
+      "ko": "be의 과거분사"
+     },
+     {
+      "en": "install",
+      "ko": "설치하다"
+     },
+     {
+      "en": "installed",
+      "ko": "설치된"
+     },
+     {
+      "en": "update",
+      "ko": "업데이트하다"
+     },
+     {
+      "en": "updated",
+      "ko": "업데이트된"
+     },
+     {
+      "en": "change",
+      "ko": "바꾸다"
+     },
+     {
+      "en": "changed",
+      "ko": "변경된"
+     },
+     {
+      "en": "used",
+      "ko": "사용된"
+     },
+     {
+      "en": "software",
+      "ko": "소프트웨어"
+     },
+     {
+      "en": "system",
+      "ko": "시스템"
+     },
+     {
+      "en": "password",
+      "ko": "비밀번호"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "tonight",
+      "ko": "오늘 밤"
+     }
+    ]
+   },
+   {
+    "title": "by + 행위자: 누가 했는지 말하기",
+    "explain": "수동태 문장에서 '누가 그 일을 했는지'를 말하고 싶으면 문장 뒤에 by + 사람을 붙입니다. '~에 의해'라는 뜻입니다.\n하지만 누가 했는지 중요하지 않거나 뻔할 때는 by ~를 생략합니다. 실제 토익 문장에서는 생략된 경우가 더 많습니다. 빈칸 뒤에 by가 보이면 앞에 be + p.p.가 와야 한다는 신호입니다. by mistake(실수로)처럼 by가 들어간 다른 표현도 있습니다.",
+    "points": [
+     "be + p.p. + by + 행위자: was fixed by the technician",
+     "능동: The technician fixed the error. → 수동: The error was fixed by the technician.",
+     "행위자가 중요하지 않으면 by ~ 생략: The error was fixed.",
+     "빈칸 뒤에 by + 사람이 있으면 수동태를 고른다",
+     "by mistake(실수로)는 행위자가 아니다"
+    ],
+    "examples": [
+     {
+      "en": "The error was fixed by the technician.",
+      "ko": "그 오류는 기술자에 의해 고쳐졌다.",
+      "note": "by + 행위자"
+     },
+     {
+      "en": "The report was written by the manager.",
+      "ko": "그 보고서는 관리자가 썼다.",
+      "note": "write의 과거분사 written"
+     },
+     {
+      "en": "The file was deleted by mistake.",
+      "ko": "그 파일은 실수로 삭제되었다.",
+      "note": "by mistake = 실수로"
+     }
+    ],
+    "words": [
+     {
+      "en": "by",
+      "ko": "~에 의해"
+     },
+     {
+      "en": "by mistake",
+      "ko": "실수로"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다 (단수)"
+     },
+     {
+      "en": "fix",
+      "ko": "고치다"
+     },
+     {
+      "en": "fixed",
+      "ko": "고쳤다 / 고쳐진"
+     },
+     {
+      "en": "write",
+      "ko": "쓰다"
+     },
+     {
+      "en": "written",
+      "ko": "쓰인 (write의 과거분사)"
+     },
+     {
+      "en": "delete",
+      "ko": "삭제하다"
+     },
+     {
+      "en": "deleted",
+      "ko": "삭제된"
+     },
+     {
+      "en": "error",
+      "ko": "오류"
+     },
+     {
+      "en": "technician",
+      "ko": "기술자"
+     },
+     {
+      "en": "report",
+      "ko": "보고서"
+     },
+     {
+      "en": "manager",
+      "ko": "관리자"
+     },
+     {
+      "en": "file",
+      "ko": "파일"
+     }
+    ]
+   },
+   {
+    "title": "능동과 수동 고르기: 빈칸 뒤에 목적어가 있는가",
+    "explain": "토익 Part 5에서 능동과 수동을 가르는 가장 빠른 방법은 빈칸 뒤를 보는 것입니다. 빈칸 뒤에 목적어(명사)가 있으면 능동, 없으면 수동입니다.\nThe technician ____ the error에서는 뒤에 the error라는 목적어가 있으므로 능동 fixed가 답입니다. The error ____ yesterday에서는 뒤에 목적어가 없으므로 수동 was fixed가 답입니다. 주어가 사물이라고 무조건 수동을 고르지 말고 반드시 뒤를 확인하세요.",
+    "points": [
+     "빈칸 뒤에 목적어(명사)가 있다 → 능동: The technician fixed the error.",
+     "빈칸 뒤에 목적어가 없다 → 수동: The error was fixed.",
+     "빈칸 뒤가 시간·장소 표현, by ~ 이면 목적어가 없는 것",
+     "능동: We added this feature. / 수동: This feature was added.",
+     "순서: ① 뒤에 목적어 확인 → ② 시제 확인 → ③ 주어의 수 확인"
+    ],
+    "examples": [
+     {
+      "en": "The technician fixed the error.",
+      "ko": "기술자가 그 오류를 고쳤다.",
+      "note": "뒤에 목적어 the error → 능동"
+     },
+     {
+      "en": "This feature was added last month.",
+      "ko": "이 기능은 지난달에 추가되었다.",
+      "note": "뒤에 목적어 없음 → 수동"
+     },
+     {
+      "en": "We updated the system yesterday.",
+      "ko": "우리는 어제 시스템을 업데이트했다.",
+      "note": "뒤에 목적어 the system → 능동"
+     }
+    ],
+    "words": [
+     {
+      "en": "fix",
+      "ko": "고치다"
+     },
+     {
+      "en": "fixed",
+      "ko": "고쳤다 / 고쳐진"
+     },
+     {
+      "en": "was fixed",
+      "ko": "고쳐졌다"
+     },
+     {
+      "en": "add",
+      "ko": "추가하다"
+     },
+     {
+      "en": "added",
+      "ko": "추가했다 / 추가된"
+     },
+     {
+      "en": "was added",
+      "ko": "추가되었다"
+     },
+     {
+      "en": "update",
+      "ko": "업데이트하다"
+     },
+     {
+      "en": "updated",
+      "ko": "업데이트했다 / 업데이트된"
+     },
+     {
+      "en": "technician",
+      "ko": "기술자"
+     },
+     {
+      "en": "error",
+      "ko": "오류"
+     },
+     {
+      "en": "feature",
+      "ko": "기능"
+     },
+     {
+      "en": "system",
+      "ko": "시스템"
+     },
+     {
+      "en": "last month",
+      "ko": "지난달"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "this",
+      "ko": "이"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 3 짧은 대화 2개 (기술 지원 전화)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. 질문에 바로 답하지 않고 '확인해 볼게요', '아직 못 들었어요'처럼 돌려서 답하는 대답을 표시한다. (6분)",
+    "Part 3 짧은 대화 2개를 한 문장씩 끊어 듣는다. 누가(직업), 왜 전화했는지, 다음에 무엇을 할지 세 가지만 적는다. (8분)",
+    "대화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: fix the computer → repair a device. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When will the system be updated? — I haven't been told yet.",
+     "ko": "시스템은 언제 업데이트되나요? — 아직 듣지 못했어요."
+    },
+    {
+     "en": "Who fixed the printer? — You should ask the technician.",
+     "ko": "누가 프린터를 고쳤나요? — 기술자에게 물어보세요."
+    },
+    {
+     "en": "Where is the meeting room? — Let me check the schedule.",
+     "ko": "회의실이 어디인가요? — 일정표를 확인해 볼게요."
+    },
+    {
+     "en": "I'm calling about a problem with my computer.",
+     "ko": "제 컴퓨터에 문제가 있어서 전화했어요."
+    },
+    {
+     "en": "I'll send a technician this afternoon.",
+     "ko": "오늘 오후에 기술자를 보내 드릴게요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "화면",
+   "answer": "screen"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "메시지",
+   "answer": "message"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "소리",
+   "answer": "sound"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "정보",
+   "answer": "information"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "기계",
+   "answer": "machine"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "도구",
+   "answer": "tool"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "삭제하다",
+   "answer": "delete"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "유용한",
+   "answer": "useful"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "중요한",
+   "answer": "important"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "어려운",
+   "answer": "difficult"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "기기, 장치",
+   "answer": "device"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "비밀번호",
+   "answer": "password"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "기술자",
+   "answer": "technician"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "오류",
+   "answer": "error"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "보안",
+   "answer": "security"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "기능, 특징",
+   "answer": "feature"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "행사",
+   "answer": "event",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "초대장",
+   "answer": "invitation",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "This machine ____ every day.",
+   "choices": [
+    "A uses",
+    "B is used",
+    "C using",
+    "D use"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The software ____ yesterday.",
+   "choices": [
+    "A installs",
+    "B is installing",
+    "C was installed",
+    "D install"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "The system will ____ tonight.",
+   "choices": [
+    "A be updated",
+    "B updated",
+    "C be updating",
+    "D updates"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "The password has ____ changed.",
+   "choices": [
+    "A be",
+    "B being",
+    "C was",
+    "D been"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "The error was fixed ____ the technician.",
+   "choices": [
+    "A by",
+    "B at",
+    "C to",
+    "D of"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "The technician ____ the error.",
+   "choices": [
+    "A was fixed",
+    "B fixed",
+    "C is fixed",
+    "D be fixed"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "A backup ____ every night.",
+   "choices": [
+    "A make",
+    "B making",
+    "C is made",
+    "D makes"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "This feature was ____ last month.",
+   "choices": [
+    "A add",
+    "B adds",
+    "C adding",
+    "D added"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "The file ____ by mistake.",
+   "choices": [
+    "A deletes",
+    "B deleting",
+    "C was deleted",
+    "D delete"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "The guests ____ arriving now.",
+   "choices": [
+    "A is",
+    "B are",
+    "C was",
+    "D has"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "화면이 너무 어둡다.",
+   "answer": "The screen is too dark."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "먼저 전원을 끄세요.",
+   "answer": "Turn off the power first."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "정확한 비밀번호를 입력해 주세요.",
+   "answer": "Please enter the correct password."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "이 기계는 매일 사용된다.",
+   "answer": "This machine is used every day."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "그 소프트웨어는 어제 설치되었다.",
+   "answer": "The software was installed yesterday."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "비밀번호가 변경되었다.",
+   "answer": "The password has been changed."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "기술자가 그 오류를 고쳤다.",
+   "answer": "The technician fixed the error."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "우리는 행사 장소를 바꿨다.",
+   "answer": "We have changed the venue.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "When will the system be updated?",
+   "choices": [
+    "A I haven't been told yet.",
+    "B In the meeting room.",
+    "C By the technician.",
+    "D Yes, it was."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Who fixed the printer?",
+   "choices": [
+    "A This afternoon.",
+    "B It was broken.",
+    "C You should ask the technician.",
+    "D On the screen."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "I'm calling ____ a problem with my computer.",
+   "choices": [
+    "A to",
+    "B at",
+    "C of",
+    "D about"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "I'll send a technician this ____.",
+   "choices": [
+    "A ago",
+    "B afternoon",
+    "C yesterday",
+    "D already"
+   ],
+   "answer": "B",
+   "lc": true
+  }
+ ]
+}
