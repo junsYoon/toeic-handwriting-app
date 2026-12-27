@@ -1,0 +1,1174 @@
+{
+ "date": "2026-12-28",
+ "day": 16,
+ "study": {
+  "words_basic": [
+   {
+    "en": "decide",
+    "ko": "결정하다",
+    "ex": "We decided to open a new branch.",
+    "ex_ko": "우리는 새 지점을 열기로 결정했다."
+   },
+   {
+    "en": "promise",
+    "ko": "약속하다",
+    "ex": "He promised to call me.",
+    "ex_ko": "그는 나에게 전화하겠다고 약속했다."
+   },
+   {
+    "en": "expect",
+    "ko": "예상하다, 기대하다",
+    "ex": "We expect to grow next year.",
+    "ex_ko": "우리는 내년에 성장할 것으로 예상한다."
+   },
+   {
+    "en": "prepare",
+    "ko": "준비하다",
+    "ex": "I need time to prepare.",
+    "ex_ko": "나는 준비할 시간이 필요하다."
+   },
+   {
+    "en": "become",
+    "ko": "~이 되다",
+    "ex": "She wants to become a leader.",
+    "ex_ko": "그녀는 지도자가 되고 싶어 한다."
+   },
+   {
+    "en": "believe",
+    "ko": "믿다",
+    "ex": "I believe we can do it.",
+    "ex_ko": "나는 우리가 할 수 있다고 믿는다."
+   },
+   {
+    "en": "continue",
+    "ko": "계속하다",
+    "ex": "We will continue to grow.",
+    "ex_ko": "우리는 계속 성장할 것이다."
+   },
+   {
+    "en": "improve",
+    "ko": "개선하다",
+    "ex": "We work hard to improve quality.",
+    "ex_ko": "우리는 품질을 개선하기 위해 열심히 일한다."
+   },
+   {
+    "en": "reach",
+    "ko": "도달하다, 닿다",
+    "ex": "We reached the top.",
+    "ex_ko": "우리는 정상에 도달했다."
+   },
+   {
+    "en": "lead",
+    "ko": "이끌다",
+    "ex": "She leads the sales team.",
+    "ex_ko": "그녀는 영업팀을 이끈다."
+   },
+   {
+    "en": "happen",
+    "ko": "일어나다",
+    "ex": "What happened at the meeting?",
+    "ex_ko": "회의에서 무슨 일이 있었나요?"
+   },
+   {
+    "en": "reason",
+    "ko": "이유",
+    "ex": "What is the reason?",
+    "ex_ko": "이유가 무엇인가요?"
+   },
+   {
+    "en": "result",
+    "ko": "결과",
+    "ex": "The results were good.",
+    "ex_ko": "결과가 좋았다."
+   },
+   {
+    "en": "chance",
+    "ko": "기회",
+    "ex": "This is a good chance to learn.",
+    "ex_ko": "이것은 배울 좋은 기회다."
+   },
+   {
+    "en": "future",
+    "ko": "미래",
+    "ex": "We have a plan for the future.",
+    "ex_ko": "우리는 미래를 위한 계획이 있다."
+   },
+   {
+    "en": "dream",
+    "ko": "꿈",
+    "ex": "My dream is to start a business.",
+    "ex_ko": "내 꿈은 사업을 시작하는 것이다."
+   },
+   {
+    "en": "job",
+    "ko": "일자리, 직업",
+    "ex": "I am looking for a job.",
+    "ex_ko": "나는 일자리를 구하고 있다."
+   },
+   {
+    "en": "business",
+    "ko": "사업",
+    "ex": "Business is good this year.",
+    "ex_ko": "올해는 사업이 잘된다."
+   },
+   {
+    "en": "boss",
+    "ko": "상사",
+    "ex": "My boss is very kind.",
+    "ex_ko": "내 상사는 아주 친절하다."
+   },
+   {
+    "en": "leader",
+    "ko": "지도자",
+    "ex": "She is a strong leader.",
+    "ex_ko": "그녀는 강한 지도자다."
+   },
+   {
+    "en": "member",
+    "ko": "구성원, 회원",
+    "ex": "He is a new member.",
+    "ex_ko": "그는 새 구성원이다."
+   },
+   {
+    "en": "group",
+    "ko": "모임, 집단",
+    "ex": "We work in small groups.",
+    "ex_ko": "우리는 작은 모임으로 일한다."
+   },
+   {
+    "en": "main",
+    "ko": "주된, 주요한",
+    "ex": "This is our main office.",
+    "ex_ko": "이곳이 우리의 본점이다."
+   },
+   {
+    "en": "large",
+    "ko": "큰, 넓은",
+    "ex": "The company has a large office.",
+    "ex_ko": "그 회사는 큰 사무실이 있다."
+   },
+   {
+    "en": "real",
+    "ko": "진짜의, 실제의",
+    "ex": "This is a real problem.",
+    "ex_ko": "이것은 진짜 문제다."
+   },
+   {
+    "en": "true",
+    "ko": "사실인",
+    "ex": "Is the story true?",
+    "ex_ko": "그 이야기는 사실인가요?"
+   },
+   {
+    "en": "necessary",
+    "ko": "필요한",
+    "ex": "It is necessary to save money.",
+    "ex_ko": "돈을 아끼는 것이 필요하다."
+   },
+   {
+    "en": "common",
+    "ko": "흔한",
+    "ex": "This is a common mistake.",
+    "ex_ko": "이것은 흔한 실수다."
+   },
+   {
+    "en": "local",
+    "ko": "지역의, 현지의",
+    "ex": "We hire local people.",
+    "ex_ko": "우리는 지역 사람들을 채용한다."
+   },
+   {
+    "en": "global",
+    "ko": "세계적인",
+    "ex": "It is a global company.",
+    "ex_ko": "그곳은 세계적인 회사다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "headquarters",
+    "ko": "본사",
+    "ex": "Our headquarters is in Seoul.",
+    "ex_ko": "우리 본사는 서울에 있다."
+   },
+   {
+    "en": "branch",
+    "ko": "지점",
+    "ex": "The firm has ten branches.",
+    "ex_ko": "그 회사는 지점이 열 개 있다."
+   },
+   {
+    "en": "merger",
+    "ko": "합병",
+    "ex": "The merger was announced today.",
+    "ex_ko": "합병이 오늘 발표되었다."
+   },
+   {
+    "en": "acquire",
+    "ko": "인수하다, 얻다",
+    "ex": "They plan to acquire a small firm.",
+    "ex_ko": "그들은 작은 회사를 인수할 계획이다."
+   },
+   {
+    "en": "expand",
+    "ko": "확장하다",
+    "ex": "We want to expand our business.",
+    "ex_ko": "우리는 사업을 확장하고 싶다."
+   },
+   {
+    "en": "expansion",
+    "ko": "확장",
+    "ex": "The expansion will cost a lot.",
+    "ex_ko": "확장에는 비용이 많이 들 것이다."
+   },
+   {
+    "en": "establish",
+    "ko": "설립하다",
+    "ex": "The company was established in 1990.",
+    "ex_ko": "그 회사는 1990년에 설립되었다."
+   },
+   {
+    "en": "executive",
+    "ko": "임원",
+    "ex": "She is a senior executive.",
+    "ex_ko": "그녀는 고위 임원이다."
+   },
+   {
+    "en": "president",
+    "ko": "사장, 회장",
+    "ex": "The president gave a speech.",
+    "ex_ko": "사장이 연설을 했다."
+   },
+   {
+    "en": "founder",
+    "ko": "설립자",
+    "ex": "He is the founder of the firm.",
+    "ex_ko": "그는 그 회사의 설립자다."
+   },
+   {
+    "en": "industry",
+    "ko": "산업, 업계",
+    "ex": "He works in the food industry.",
+    "ex_ko": "그는 식품 업계에서 일한다."
+   },
+   {
+    "en": "organization",
+    "ko": "조직, 단체",
+    "ex": "It is a large organization.",
+    "ex_ko": "그곳은 큰 조직이다."
+   },
+   {
+    "en": "corporate",
+    "ko": "기업의, 회사의",
+    "ex": "This is our corporate policy.",
+    "ex_ko": "이것이 우리 회사의 방침이다."
+   },
+   {
+    "en": "firm",
+    "ko": "회사",
+    "ex": "She works for a law firm.",
+    "ex_ko": "그녀는 법률 회사에서 일한다."
+   },
+   {
+    "en": "division",
+    "ko": "부서, 사업부",
+    "ex": "He leads the sales division.",
+    "ex_ko": "그는 영업 부서를 이끈다."
+   },
+   {
+    "en": "achieve",
+    "ko": "달성하다",
+    "ex": "We worked hard to achieve our goal.",
+    "ex_ko": "우리는 목표를 달성하기 위해 열심히 일했다."
+   },
+   {
+    "en": "goal",
+    "ko": "목표",
+    "ex": "Our goal is to grow.",
+    "ex_ko": "우리의 목표는 성장하는 것이다."
+   },
+   {
+    "en": "growth",
+    "ko": "성장",
+    "ex": "Sales growth was strong.",
+    "ex_ko": "매출 성장이 강했다."
+   },
+   {
+    "en": "compete",
+    "ko": "경쟁하다",
+    "ex": "It is hard to compete with them.",
+    "ex_ko": "그들과 경쟁하는 것은 어렵다."
+   },
+   {
+    "en": "reputation",
+    "ko": "평판",
+    "ex": "The firm has a good reputation.",
+    "ex_ko": "그 회사는 평판이 좋다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "We decided to open a new branch.",
+    "ko": "우리는 새 지점을 열기로 결정했다."
+   },
+   {
+    "en": "He promised to call me.",
+    "ko": "그는 나에게 전화하겠다고 약속했다."
+   },
+   {
+    "en": "I need time to prepare.",
+    "ko": "나는 준비할 시간이 필요하다."
+   },
+   {
+    "en": "She wants to become a leader.",
+    "ko": "그녀는 지도자가 되고 싶어 한다."
+   },
+   {
+    "en": "My dream is to start a business.",
+    "ko": "내 꿈은 사업을 시작하는 것이다."
+   },
+   {
+    "en": "This is a good chance to learn.",
+    "ko": "이것은 배울 좋은 기회다."
+   },
+   {
+    "en": "It is necessary to save money.",
+    "ko": "돈을 아끼는 것이 필요하다."
+   },
+   {
+    "en": "We work hard to improve quality.",
+    "ko": "우리는 품질을 개선하기 위해 열심히 일한다."
+   },
+   {
+    "en": "We want to expand our business.",
+    "ko": "우리는 사업을 확장하고 싶다."
+   },
+   {
+    "en": "They plan to acquire a small firm.",
+    "ko": "그들은 작은 회사를 인수할 계획이다."
+   },
+   {
+    "en": "Our goal is to grow.",
+    "ko": "우리의 목표는 성장하는 것이다."
+   },
+   {
+    "en": "We worked hard to achieve our goal.",
+    "ko": "우리는 목표를 달성하기 위해 열심히 일했다."
+   },
+   {
+    "en": "It is hard to compete with them.",
+    "ko": "그들과 경쟁하는 것은 어렵다."
+   },
+   {
+    "en": "The company was established in 1990.",
+    "ko": "그 회사는 1990년에 설립되었다."
+   },
+   {
+    "en": "The firm has a good reputation.",
+    "ko": "그 회사는 평판이 좋다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "to부정사 기본: to + 동사원형 (~하는 것)",
+    "explain": "to부정사는 to + 동사원형의 모양입니다. 동사에 to를 붙이면 더 이상 문장의 동사가 아니라 명사, 형용사, 부사처럼 쓸 수 있습니다. 오늘은 먼저 명사처럼 '~하는 것'이라는 뜻으로 쓰는 경우를 봅니다.\n동사 뒤에서 목적어가 되거나(want to expand: 확장하는 것을 원하다), be동사 뒤에서 주어를 설명합니다(Our goal is to grow: 목표는 성장하는 것이다). 토익에서 가장 중요한 규칙은 to 뒤에 반드시 동사원형이 온다는 것입니다.",
+    "points": [
+     "to부정사 = to + 동사원형: to open, to grow, to become",
+     "동사 뒤 목적어: We want to expand our business.",
+     "be동사 뒤 보어: Our goal is to grow.",
+     "to 뒤에 -s, -ed, -ing는 오지 않는다: to opens (X), to opened (X)",
+     "want, decide, plan, promise, expect, hope 뒤에는 to부정사"
+    ],
+    "examples": [
+     {
+      "en": "We decided to open a new branch.",
+      "ko": "우리는 새 지점을 열기로 결정했다.",
+      "note": "decided + to open"
+     },
+     {
+      "en": "She wants to become a leader.",
+      "ko": "그녀는 지도자가 되고 싶어 한다.",
+      "note": "to + 동사원형 become"
+     },
+     {
+      "en": "Our goal is to grow.",
+      "ko": "우리의 목표는 성장하는 것이다.",
+      "note": "be동사 뒤 → ~하는 것"
+     }
+    ],
+    "words": [
+     {
+      "en": "to",
+      "ko": "(to + 동사원형) ~하는 것"
+     },
+     {
+      "en": "open",
+      "ko": "열다"
+     },
+     {
+      "en": "grow",
+      "ko": "성장하다"
+     },
+     {
+      "en": "become",
+      "ko": "~이 되다"
+     },
+     {
+      "en": "expand",
+      "ko": "확장하다"
+     },
+     {
+      "en": "want",
+      "ko": "원하다"
+     },
+     {
+      "en": "wants",
+      "ko": "원한다 (단수 주어)"
+     },
+     {
+      "en": "decide",
+      "ko": "결정하다"
+     },
+     {
+      "en": "decided",
+      "ko": "결정했다"
+     },
+     {
+      "en": "plan",
+      "ko": "계획하다"
+     },
+     {
+      "en": "promise",
+      "ko": "약속하다"
+     },
+     {
+      "en": "expect",
+      "ko": "예상하다"
+     },
+     {
+      "en": "hope",
+      "ko": "바라다"
+     },
+     {
+      "en": "goal",
+      "ko": "목표"
+     },
+     {
+      "en": "branch",
+      "ko": "지점"
+     },
+     {
+      "en": "leader",
+      "ko": "지도자"
+     },
+     {
+      "en": "business",
+      "ko": "사업"
+     },
+     {
+      "en": "new",
+      "ko": "새로운"
+     },
+     {
+      "en": "our",
+      "ko": "우리의"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     }
+    ]
+   },
+   {
+    "title": "명사를 꾸미는 to부정사: ~할 (명사 + to + 동사원형)",
+    "explain": "to부정사는 명사 바로 뒤에 붙어서 그 명사를 꾸밀 수 있습니다. 이때 뜻은 '~할, ~하는'입니다. time to prepare는 '준비할 시간', a chance to learn은 '배울 기회'입니다.\n우리말은 꾸미는 말이 명사 앞에 오지만, 영어의 to부정사는 명사 뒤에 온다는 점이 다릅니다. 토익에서는 time, chance, plan, way, ability, opportunity, right 뒤의 빈칸에 to부정사가 답으로 자주 나옵니다.",
+    "points": [
+     "명사 + to부정사 = ~할 명사",
+     "time to prepare(준비할 시간), a chance to learn(배울 기회)",
+     "a plan to expand(확장할 계획), a way to save money(돈을 아낄 방법)",
+     "to부정사는 명사 뒤에서 꾸민다 (앞이 아니다)",
+     "자주 나오는 명사: time, chance, plan, way, opportunity"
+    ],
+    "examples": [
+     {
+      "en": "I need time to prepare.",
+      "ko": "나는 준비할 시간이 필요하다.",
+      "note": "time + to prepare"
+     },
+     {
+      "en": "This is a good chance to learn.",
+      "ko": "이것은 배울 좋은 기회다.",
+      "note": "chance + to learn"
+     },
+     {
+      "en": "We have a plan to expand our business.",
+      "ko": "우리는 사업을 확장할 계획이 있다.",
+      "note": "plan + to expand"
+     }
+    ],
+    "words": [
+     {
+      "en": "time",
+      "ko": "시간"
+     },
+     {
+      "en": "chance",
+      "ko": "기회"
+     },
+     {
+      "en": "plan",
+      "ko": "계획"
+     },
+     {
+      "en": "way",
+      "ko": "방법"
+     },
+     {
+      "en": "opportunity",
+      "ko": "기회"
+     },
+     {
+      "en": "to prepare",
+      "ko": "준비할"
+     },
+     {
+      "en": "to learn",
+      "ko": "배울"
+     },
+     {
+      "en": "to expand",
+      "ko": "확장할"
+     },
+     {
+      "en": "to save",
+      "ko": "아낄"
+     },
+     {
+      "en": "prepare",
+      "ko": "준비하다"
+     },
+     {
+      "en": "learn",
+      "ko": "배우다"
+     },
+     {
+      "en": "expand",
+      "ko": "확장하다"
+     },
+     {
+      "en": "save",
+      "ko": "아끼다"
+     },
+     {
+      "en": "need",
+      "ko": "필요하다"
+     },
+     {
+      "en": "have",
+      "ko": "가지고 있다"
+     },
+     {
+      "en": "money",
+      "ko": "돈"
+     },
+     {
+      "en": "business",
+      "ko": "사업"
+     },
+     {
+      "en": "good",
+      "ko": "좋은"
+     },
+     {
+      "en": "this",
+      "ko": "이것은"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   },
+   {
+    "title": "목적을 말하는 to부정사: ~하기 위해 (in order to)",
+    "explain": "to부정사는 '~하기 위해'라는 뜻으로 행동의 목적을 말할 때도 씁니다. 완전한 문장 뒤나 앞에 붙습니다. We work hard(우리는 열심히 일한다) + to improve quality(품질을 개선하기 위해).\n목적의 뜻을 더 분명히 하려면 in order to + 동사원형을 씁니다. 뜻은 같습니다. 토익에서는 문장이 이미 완성되어 있고 그 뒤에 빈칸이 있으면 '~하기 위해'의 to부정사가 답인 경우가 많습니다. for + 동사원형은 틀린 표현입니다.",
+    "points": [
+     "완전한 문장 + to부정사 = ~하기 위해",
+     "We work hard to improve quality.",
+     "in order to + 동사원형도 같은 뜻: in order to achieve our goal",
+     "문장 앞에도 올 수 있다: To save money, we closed one branch.",
+     "for improve (X) → to improve (O)"
+    ],
+    "examples": [
+     {
+      "en": "We work hard to improve quality.",
+      "ko": "우리는 품질을 개선하기 위해 열심히 일한다.",
+      "note": "to improve = 개선하기 위해"
+     },
+     {
+      "en": "We worked hard in order to achieve our goal.",
+      "ko": "우리는 목표를 달성하기 위해 열심히 일했다.",
+      "note": "in order to + 동사원형"
+     },
+     {
+      "en": "To save money, we closed one branch.",
+      "ko": "돈을 아끼기 위해 우리는 지점 하나를 닫았다.",
+      "note": "문장 앞의 to부정사"
+     }
+    ],
+    "words": [
+     {
+      "en": "to",
+      "ko": "~하기 위해"
+     },
+     {
+      "en": "in order to",
+      "ko": "~하기 위해"
+     },
+     {
+      "en": "improve",
+      "ko": "개선하다"
+     },
+     {
+      "en": "achieve",
+      "ko": "달성하다"
+     },
+     {
+      "en": "save",
+      "ko": "아끼다"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "worked",
+      "ko": "일했다"
+     },
+     {
+      "en": "hard",
+      "ko": "열심히"
+     },
+     {
+      "en": "close",
+      "ko": "닫다"
+     },
+     {
+      "en": "closed",
+      "ko": "닫았다"
+     },
+     {
+      "en": "quality",
+      "ko": "품질"
+     },
+     {
+      "en": "goal",
+      "ko": "목표"
+     },
+     {
+      "en": "money",
+      "ko": "돈"
+     },
+     {
+      "en": "branch",
+      "ko": "지점"
+     },
+     {
+      "en": "one",
+      "ko": "하나의"
+     },
+     {
+      "en": "our",
+      "ko": "우리의"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   },
+   {
+    "title": "It is + 형용사 + to부정사: ~하는 것은 …하다",
+    "explain": "'그들과 경쟁하는 것은 어렵다'처럼 to부정사가 주어일 때, 영어는 긴 주어를 뒤로 보내고 그 자리에 It을 씁니다. It is hard to compete with them. 이때 It은 뜻이 없는 자리 채우기이고, 진짜 주어는 뒤의 to부정사입니다.\n이 문장 틀에 자주 쓰는 형용사는 easy, hard, difficult, necessary, important, possible입니다. 토익에서는 It is important ____ 뒤의 빈칸에 to부정사를 고르는 문제로 나옵니다.",
+    "points": [
+     "It is + 형용사 + to + 동사원형",
+     "It is hard to compete with them. (경쟁하는 것은 어렵다)",
+     "It is necessary to save money. (아끼는 것이 필요하다)",
+     "It은 해석하지 않는다 ('그것'이 아니다)",
+     "자주 쓰는 형용사: easy, hard, difficult, necessary, important, possible"
+    ],
+    "examples": [
+     {
+      "en": "It is hard to compete with them.",
+      "ko": "그들과 경쟁하는 것은 어렵다.",
+      "note": "진짜 주어는 to compete ~"
+     },
+     {
+      "en": "It is necessary to save money.",
+      "ko": "돈을 아끼는 것이 필요하다.",
+      "note": "necessary + to save"
+     },
+     {
+      "en": "It is important to follow the policy.",
+      "ko": "방침을 따르는 것이 중요하다.",
+      "note": "important + to follow"
+     }
+    ],
+    "words": [
+     {
+      "en": "it",
+      "ko": "(뜻 없는 자리 채우기 주어)"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "easy",
+      "ko": "쉬운"
+     },
+     {
+      "en": "hard",
+      "ko": "어려운"
+     },
+     {
+      "en": "difficult",
+      "ko": "어려운"
+     },
+     {
+      "en": "necessary",
+      "ko": "필요한"
+     },
+     {
+      "en": "important",
+      "ko": "중요한"
+     },
+     {
+      "en": "possible",
+      "ko": "가능한"
+     },
+     {
+      "en": "to compete",
+      "ko": "경쟁하는 것"
+     },
+     {
+      "en": "to save",
+      "ko": "아끼는 것"
+     },
+     {
+      "en": "to follow",
+      "ko": "따르는 것"
+     },
+     {
+      "en": "compete",
+      "ko": "경쟁하다"
+     },
+     {
+      "en": "save",
+      "ko": "아끼다"
+     },
+     {
+      "en": "follow",
+      "ko": "따르다"
+     },
+     {
+      "en": "with",
+      "ko": "~와"
+     },
+     {
+      "en": "them",
+      "ko": "그들"
+     },
+     {
+      "en": "money",
+      "ko": "돈"
+     },
+     {
+      "en": "policy",
+      "ko": "방침"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 4 짧은 담화 2개 (사내 공지)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. Yes / No로 답하지 않고 사정을 설명하거나 되묻는 대답을 표시한다. (6분)",
+    "Part 4 짧은 담화 2개를 한 문장씩 끊어 듣는다. 누가 말하는지, 무엇을 알리는지, 듣는 사람이 할 일 세 가지만 적는다. (8분)",
+    "담화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: closed for maintenance → not open for repairs. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Who will lead the new division? — It hasn't been decided yet.",
+     "ko": "누가 새 부서를 이끄나요? — 아직 결정되지 않았어요."
+    },
+    {
+     "en": "Are you going to the meeting? — I have to finish this report first.",
+     "ko": "회의에 가시나요? — 이 보고서를 먼저 끝내야 해요."
+    },
+    {
+     "en": "Why is the office closed? — Didn't you see the notice?",
+     "ko": "사무실이 왜 닫혀 있나요? — 공지를 못 보셨어요?"
+    },
+    {
+     "en": "May I have your attention, please?",
+     "ko": "잠시 주목해 주시겠습니까?"
+    },
+    {
+     "en": "The office will be closed on Friday.",
+     "ko": "사무실은 금요일에 문을 닫습니다."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "결정하다",
+   "answer": "decide"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "약속하다",
+   "answer": "promise"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "준비하다",
+   "answer": "prepare"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "믿다",
+   "answer": "believe"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "개선하다",
+   "answer": "improve"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "이유",
+   "answer": "reason"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "결과",
+   "answer": "result"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "기회",
+   "answer": "chance"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "미래",
+   "answer": "future"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "필요한",
+   "answer": "necessary"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "본사",
+   "answer": "headquarters"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "지점",
+   "answer": "branch"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "확장하다",
+   "answer": "expand"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "설립하다",
+   "answer": "establish"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "산업, 업계",
+   "answer": "industry"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "평판",
+   "answer": "reputation"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "비밀번호",
+   "answer": "password",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "오류",
+   "answer": "error",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "We decided ____ a new branch.",
+   "choices": [
+    "A open",
+    "B to open",
+    "C opened",
+    "D opens"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "She wants to ____ a leader.",
+   "choices": [
+    "A became",
+    "B becomes",
+    "C become",
+    "D becoming"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "Our goal is ____.",
+   "choices": [
+    "A to grow",
+    "B grew",
+    "C grows",
+    "D grown"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "I need time ____.",
+   "choices": [
+    "A prepares",
+    "B prepared",
+    "C be prepare",
+    "D to prepare"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "This is a good chance ____ new skills.",
+   "choices": [
+    "A to learn",
+    "B learns",
+    "C learned",
+    "D learn"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "We work hard ____ quality.",
+   "choices": [
+    "A improved",
+    "B to improve",
+    "C improves",
+    "D improvement"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "We worked hard in ____ to achieve our goal.",
+   "choices": [
+    "A case",
+    "B time",
+    "C order",
+    "D front"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "It is necessary ____ money.",
+   "choices": [
+    "A saves",
+    "B saved",
+    "C save",
+    "D to save"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "It is hard ____ with them.",
+   "choices": [
+    "A competes",
+    "B competition",
+    "C to compete",
+    "D competed"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "A new version ____ last week.",
+   "choices": [
+    "A was released",
+    "B releases",
+    "C is releasing",
+    "D release"
+   ],
+   "answer": "A",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "그는 나에게 전화하겠다고 약속했다.",
+   "answer": "He promised to call me."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "나는 준비할 시간이 필요하다.",
+   "answer": "I need time to prepare."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "그녀는 지도자가 되고 싶어 한다.",
+   "answer": "She wants to become a leader."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "돈을 아끼는 것이 필요하다.",
+   "answer": "It is necessary to save money."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "우리는 사업을 확장하고 싶다.",
+   "answer": "We want to expand our business."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "우리의 목표는 성장하는 것이다.",
+   "answer": "Our goal is to grow."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "그 회사는 평판이 좋다.",
+   "answer": "The firm has a good reputation."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "이 기계는 매일 사용된다.",
+   "answer": "This machine is used every day.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Who will lead the new division?",
+   "choices": [
+    "A At the headquarters.",
+    "B It hasn't been decided yet.",
+    "C To save money.",
+    "D Yes, I will."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Are you going to the meeting?",
+   "choices": [
+    "A In the main office.",
+    "B Yes, he did.",
+    "C It was established in 1990.",
+    "D I have to finish this report first."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "The office will be ____ on Friday.",
+   "choices": [
+    "A close",
+    "B closes",
+    "C closed",
+    "D closing"
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "May I have your ____, please?",
+   "choices": [
+    "A attention",
+    "B attend",
+    "C attended",
+    "D attending"
+   ],
+   "answer": "A",
+   "lc": true
+  }
+ ]
+}
