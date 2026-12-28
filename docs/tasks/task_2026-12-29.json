@@ -1,0 +1,1230 @@
+{
+ "date": "2026-12-29",
+ "day": 17,
+ "study": {
+  "words_basic": [
+   {
+    "en": "avoid",
+    "ko": "피하다",
+    "ex": "Avoid working late at night.",
+    "ex_ko": "밤늦게 일하는 것을 피하세요."
+   },
+   {
+    "en": "consider",
+    "ko": "고려하다",
+    "ex": "We are considering hiring more staff.",
+    "ex_ko": "우리는 직원을 더 채용하는 것을 고려하고 있다."
+   },
+   {
+    "en": "mind",
+    "ko": "꺼리다, 신경 쓰다",
+    "ex": "Do you mind waiting here?",
+    "ex_ko": "여기서 기다려 주시겠어요?"
+   },
+   {
+    "en": "quit",
+    "ko": "그만두다",
+    "ex": "He quit smoking last year.",
+    "ex_ko": "그는 작년에 담배를 끊었다."
+   },
+   {
+    "en": "practice",
+    "ko": "연습하다",
+    "ex": "I practice speaking English every day.",
+    "ex_ko": "나는 매일 영어 말하기를 연습한다."
+   },
+   {
+    "en": "imagine",
+    "ko": "상상하다",
+    "ex": "I cannot imagine living here.",
+    "ex_ko": "나는 여기서 사는 것을 상상할 수 없다."
+   },
+   {
+    "en": "hate",
+    "ko": "싫어하다",
+    "ex": "I hate waiting in line.",
+    "ex_ko": "나는 줄 서서 기다리는 것을 싫어한다."
+   },
+   {
+    "en": "prefer",
+    "ko": "더 좋아하다",
+    "ex": "I prefer working in the morning.",
+    "ex_ko": "나는 아침에 일하는 것을 더 좋아한다."
+   },
+   {
+    "en": "waste",
+    "ko": "낭비하다",
+    "ex": "Do not waste your time.",
+    "ex_ko": "시간을 낭비하지 마세요."
+   },
+   {
+    "en": "smoke",
+    "ko": "담배를 피우다",
+    "ex": "You cannot smoke here.",
+    "ex_ko": "여기서는 담배를 피울 수 없다."
+   },
+   {
+    "en": "relax",
+    "ko": "쉬다, 긴장을 풀다",
+    "ex": "I relax by listening to music.",
+    "ex_ko": "나는 음악을 들으며 쉰다."
+   },
+   {
+    "en": "worry",
+    "ko": "걱정하다",
+    "ex": "Do not worry about the result.",
+    "ex_ko": "결과에 대해 걱정하지 마세요."
+   },
+   {
+    "en": "care",
+    "ko": "돌봄, 주의",
+    "ex": "Take care of your health.",
+    "ex_ko": "건강을 잘 챙기세요."
+   },
+   {
+    "en": "hobby",
+    "ko": "취미",
+    "ex": "My hobby is reading books.",
+    "ex_ko": "내 취미는 책 읽기다."
+   },
+   {
+    "en": "habit",
+    "ko": "습관",
+    "ex": "Smoking is a bad habit.",
+    "ex_ko": "흡연은 나쁜 습관이다."
+   },
+   {
+    "en": "skill",
+    "ko": "기술, 능력",
+    "ex": "Writing is an important skill.",
+    "ex_ko": "글쓰기는 중요한 능력이다."
+   },
+   {
+    "en": "effort",
+    "ko": "노력",
+    "ex": "Thank you for your effort.",
+    "ex_ko": "노력해 주셔서 감사합니다."
+   },
+   {
+    "en": "stress",
+    "ko": "스트레스",
+    "ex": "Exercising reduces stress.",
+    "ex_ko": "운동은 스트레스를 줄여 준다."
+   },
+   {
+    "en": "energy",
+    "ko": "기운, 에너지",
+    "ex": "I have no energy today.",
+    "ex_ko": "나는 오늘 기운이 없다."
+   },
+   {
+    "en": "noon",
+    "ko": "정오, 낮 12시",
+    "ex": "The meeting starts at noon.",
+    "ex_ko": "회의는 정오에 시작한다."
+   },
+   {
+    "en": "daily",
+    "ko": "매일의",
+    "ex": "We have a daily meeting.",
+    "ex_ko": "우리는 매일 회의를 한다."
+   },
+   {
+    "en": "weekly",
+    "ko": "매주의",
+    "ex": "The weekly report is due today.",
+    "ex_ko": "주간 보고서는 오늘까지 내야 한다."
+   },
+   {
+    "en": "monthly",
+    "ko": "매달",
+    "ex": "The rent is paid monthly.",
+    "ex_ko": "임대료는 매달 낸다."
+   },
+   {
+    "en": "alone",
+    "ko": "혼자",
+    "ex": "She enjoys working alone.",
+    "ex_ko": "그녀는 혼자 일하는 것을 즐긴다."
+   },
+   {
+    "en": "afraid",
+    "ko": "두려워하는",
+    "ex": "I am afraid of making mistakes.",
+    "ex_ko": "나는 실수하는 것이 두렵다."
+   },
+   {
+    "en": "interested",
+    "ko": "관심 있는",
+    "ex": "I am interested in learning English.",
+    "ex_ko": "나는 영어 배우는 것에 관심이 있다."
+   },
+   {
+    "en": "lazy",
+    "ko": "게으른",
+    "ex": "He is not a lazy worker.",
+    "ex_ko": "그는 게으른 작업자가 아니다."
+   },
+   {
+    "en": "careful",
+    "ko": "조심하는",
+    "ex": "Be careful when driving.",
+    "ex_ko": "운전할 때 조심하세요."
+   },
+   {
+    "en": "serious",
+    "ko": "심각한",
+    "ex": "This is a serious problem.",
+    "ex_ko": "이것은 심각한 문제다."
+   },
+   {
+    "en": "without",
+    "ko": "~ 없이",
+    "ex": "He left without saying goodbye.",
+    "ex_ko": "그는 작별 인사도 없이 떠났다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "benefit",
+    "ko": "혜택, 복리후생",
+    "ex": "The company offers good benefits.",
+    "ex_ko": "그 회사는 좋은 복리후생을 제공한다."
+   },
+   {
+    "en": "bonus",
+    "ko": "상여금",
+    "ex": "We received a bonus in December.",
+    "ex_ko": "우리는 12월에 상여금을 받았다."
+   },
+   {
+    "en": "wage",
+    "ko": "임금",
+    "ex": "The minimum wage rose this year.",
+    "ex_ko": "올해 최저 임금이 올랐다."
+   },
+   {
+    "en": "overtime",
+    "ko": "초과 근무",
+    "ex": "He avoids working overtime.",
+    "ex_ko": "그는 초과 근무하는 것을 피한다."
+   },
+   {
+    "en": "retire",
+    "ko": "은퇴하다",
+    "ex": "She plans to retire next year.",
+    "ex_ko": "그녀는 내년에 은퇴할 계획이다."
+   },
+   {
+    "en": "retirement",
+    "ko": "은퇴",
+    "ex": "He is saving for retirement.",
+    "ex_ko": "그는 은퇴를 대비해 저축하고 있다."
+   },
+   {
+    "en": "pension",
+    "ko": "연금",
+    "ex": "She receives a pension every month.",
+    "ex_ko": "그녀는 매달 연금을 받는다."
+   },
+   {
+    "en": "vacation",
+    "ko": "휴가",
+    "ex": "I am looking forward to my vacation.",
+    "ex_ko": "나는 휴가를 기대하고 있다."
+   },
+   {
+    "en": "absence",
+    "ko": "결근, 부재",
+    "ex": "Please explain your absence.",
+    "ex_ko": "결근 사유를 설명해 주세요."
+   },
+   {
+    "en": "evaluate",
+    "ko": "평가하다",
+    "ex": "Managers evaluate staff every year.",
+    "ex_ko": "관리자들은 매년 직원을 평가한다."
+   },
+   {
+    "en": "evaluation",
+    "ko": "평가",
+    "ex": "The evaluation was finished yesterday.",
+    "ex_ko": "평가는 어제 끝났다."
+   },
+   {
+    "en": "resign",
+    "ko": "사직하다",
+    "ex": "He resigned last month.",
+    "ex_ko": "그는 지난달에 사직했다."
+   },
+   {
+    "en": "resignation",
+    "ko": "사직, 사직서",
+    "ex": "She submitted her resignation.",
+    "ex_ko": "그녀는 사직서를 제출했다."
+   },
+   {
+    "en": "personnel",
+    "ko": "인사과, 직원들",
+    "ex": "Ask the personnel department.",
+    "ex_ko": "인사과에 문의하세요."
+   },
+   {
+    "en": "payroll",
+    "ko": "급여 업무, 급여 명단",
+    "ex": "She works in payroll.",
+    "ex_ko": "그녀는 급여 업무를 한다."
+   },
+   {
+    "en": "incentive",
+    "ko": "장려금",
+    "ex": "The company offers sales incentives.",
+    "ex_ko": "그 회사는 판매 장려금을 제공한다."
+   },
+   {
+    "en": "workplace",
+    "ko": "직장, 일터",
+    "ex": "Smoking is not allowed in the workplace.",
+    "ex_ko": "직장에서는 흡연이 허용되지 않는다."
+   },
+   {
+    "en": "workload",
+    "ko": "업무량",
+    "ex": "My workload is too heavy.",
+    "ex_ko": "내 업무량이 너무 많다."
+   },
+   {
+    "en": "career",
+    "ko": "경력, 직업",
+    "ex": "She started her career in sales.",
+    "ex_ko": "그녀는 영업에서 경력을 시작했다."
+   },
+   {
+    "en": "contribute",
+    "ko": "기여하다",
+    "ex": "Thank you for contributing to the team.",
+    "ex_ko": "팀에 기여해 주셔서 감사합니다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "My hobby is reading books.",
+    "ko": "내 취미는 책 읽기다."
+   },
+   {
+    "en": "Smoking is a bad habit.",
+    "ko": "흡연은 나쁜 습관이다."
+   },
+   {
+    "en": "Do you mind waiting here?",
+    "ko": "여기서 기다려 주시겠어요?"
+   },
+   {
+    "en": "He quit smoking last year.",
+    "ko": "그는 작년에 담배를 끊었다."
+   },
+   {
+    "en": "I hate waiting in line.",
+    "ko": "나는 줄 서서 기다리는 것을 싫어한다."
+   },
+   {
+    "en": "She enjoys working alone.",
+    "ko": "그녀는 혼자 일하는 것을 즐긴다."
+   },
+   {
+    "en": "I am interested in learning English.",
+    "ko": "나는 영어 배우는 것에 관심이 있다."
+   },
+   {
+    "en": "He left without saying goodbye.",
+    "ko": "그는 작별 인사도 없이 떠났다."
+   },
+   {
+    "en": "I am afraid of making mistakes.",
+    "ko": "나는 실수하는 것이 두렵다."
+   },
+   {
+    "en": "He avoids working overtime.",
+    "ko": "그는 초과 근무하는 것을 피한다."
+   },
+   {
+    "en": "We are considering hiring more staff.",
+    "ko": "우리는 직원을 더 채용하는 것을 고려하고 있다."
+   },
+   {
+    "en": "She plans to retire next year.",
+    "ko": "그녀는 내년에 은퇴할 계획이다."
+   },
+   {
+    "en": "I am looking forward to my vacation.",
+    "ko": "나는 휴가를 기대하고 있다."
+   },
+   {
+    "en": "The company offers good benefits.",
+    "ko": "그 회사는 좋은 복리후생을 제공한다."
+   },
+   {
+    "en": "Thank you for contributing to the team.",
+    "ko": "팀에 기여해 주셔서 감사합니다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "동명사 기본: 동사 + -ing (~하는 것)",
+    "explain": "동명사는 동사에 -ing를 붙여 명사처럼 쓰는 말입니다. 뜻은 '~하는 것, ~하기'입니다. 어제 배운 to부정사의 명사 역할과 뜻이 비슷합니다.\n명사처럼 쓰이므로 주어 자리(Smoking is a bad habit), be동사 뒤(My hobby is reading books), 동사의 목적어 자리에 옵니다. 동명사가 주어일 때는 단수로 보고 동사에 is나 -s를 붙입니다. Day 2의 진행형(be + -ing)과 모양은 같지만, 진행형은 '~하고 있다'이고 동명사는 '~하는 것'입니다.",
+    "points": [
+     "동명사 = 동사원형 + -ing: reading, smoking, working",
+     "주어: Smoking is a bad habit. (흡연은 ~)",
+     "be동사 뒤: My hobby is reading books. (~은 책 읽기다)",
+     "동명사 주어는 단수: Exercising reduces stress.",
+     "동명사 뒤에 목적어가 올 수 있다: reading books, making mistakes"
+    ],
+    "examples": [
+     {
+      "en": "Smoking is a bad habit.",
+      "ko": "흡연은 나쁜 습관이다.",
+      "note": "동명사 주어 → is"
+     },
+     {
+      "en": "My hobby is reading books.",
+      "ko": "내 취미는 책 읽기다.",
+      "note": "be동사 뒤 → ~하는 것"
+     },
+     {
+      "en": "Exercising reduces stress.",
+      "ko": "운동은 스트레스를 줄여 준다.",
+      "note": "동명사 주어 → 동사에 -s"
+     }
+    ],
+    "words": [
+     {
+      "en": "smoke",
+      "ko": "담배를 피우다"
+     },
+     {
+      "en": "smoking",
+      "ko": "흡연, 담배 피우기"
+     },
+     {
+      "en": "read",
+      "ko": "읽다"
+     },
+     {
+      "en": "reading",
+      "ko": "읽기"
+     },
+     {
+      "en": "exercise",
+      "ko": "운동하다"
+     },
+     {
+      "en": "exercising",
+      "ko": "운동하기"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "working",
+      "ko": "일하기"
+     },
+     {
+      "en": "making",
+      "ko": "만들기, (실수를) 하기"
+     },
+     {
+      "en": "reduce",
+      "ko": "줄이다"
+     },
+     {
+      "en": "reduces",
+      "ko": "줄인다 (단수 주어)"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "hobby",
+      "ko": "취미"
+     },
+     {
+      "en": "habit",
+      "ko": "습관"
+     },
+     {
+      "en": "stress",
+      "ko": "스트레스"
+     },
+     {
+      "en": "books",
+      "ko": "책들"
+     },
+     {
+      "en": "mistakes",
+      "ko": "실수들"
+     },
+     {
+      "en": "bad",
+      "ko": "나쁜"
+     },
+     {
+      "en": "my",
+      "ko": "나의"
+     }
+    ]
+   },
+   {
+    "title": "전치사 뒤에는 동명사: in / of / for / without + -ing",
+    "explain": "전치사(in, of, for, by, without, before, after 등) 뒤에는 명사가 옵니다. 그래서 전치사 뒤에 동사를 쓰고 싶으면 반드시 동명사(-ing)로 바꿔야 합니다. 동사원형이나 to부정사는 올 수 없습니다.\n토익 Part 5에서 가장 자주 나오는 동명사 문제입니다. 빈칸 앞에 전치사가 있고 빈칸 뒤에 목적어가 있으면 -ing를 고르세요. be interested in, be afraid of, thank you for, without, by는 통째로 익혀 두세요.",
+    "points": [
+     "전치사 + 동명사: without saying, by listening, before leaving",
+     "be interested in + -ing: I am interested in learning English.",
+     "be afraid of + -ing: I am afraid of making mistakes.",
+     "Thank you for + -ing: Thank you for contributing to the team.",
+     "전치사 뒤에 동사원형·to부정사는 틀린다: without say (X), in to learn (X)"
+    ],
+    "examples": [
+     {
+      "en": "I am interested in learning English.",
+      "ko": "나는 영어 배우는 것에 관심이 있다.",
+      "note": "in + learning"
+     },
+     {
+      "en": "He left without saying goodbye.",
+      "ko": "그는 작별 인사도 없이 떠났다.",
+      "note": "without + saying"
+     },
+     {
+      "en": "Thank you for contributing to the team.",
+      "ko": "팀에 기여해 주셔서 감사합니다.",
+      "note": "for + contributing"
+     }
+    ],
+    "words": [
+     {
+      "en": "in",
+      "ko": "~에"
+     },
+     {
+      "en": "of",
+      "ko": "~의, ~을"
+     },
+     {
+      "en": "for",
+      "ko": "~에 대해"
+     },
+     {
+      "en": "by",
+      "ko": "~함으로써"
+     },
+     {
+      "en": "without",
+      "ko": "~ 없이"
+     },
+     {
+      "en": "before",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "after",
+      "ko": "~ 후에"
+     },
+     {
+      "en": "be interested in",
+      "ko": "~에 관심이 있다"
+     },
+     {
+      "en": "be afraid of",
+      "ko": "~을 두려워하다"
+     },
+     {
+      "en": "thank you for",
+      "ko": "~해 주셔서 감사합니다"
+     },
+     {
+      "en": "learning",
+      "ko": "배우기"
+     },
+     {
+      "en": "saying",
+      "ko": "말하기"
+     },
+     {
+      "en": "making",
+      "ko": "(실수를) 하기"
+     },
+     {
+      "en": "contributing",
+      "ko": "기여하기"
+     },
+     {
+      "en": "listening",
+      "ko": "듣기"
+     },
+     {
+      "en": "leaving",
+      "ko": "떠나기"
+     },
+     {
+      "en": "left",
+      "ko": "떠났다 (leave의 과거형)"
+     },
+     {
+      "en": "goodbye",
+      "ko": "작별 인사"
+     },
+     {
+      "en": "mistakes",
+      "ko": "실수들"
+     },
+     {
+      "en": "team",
+      "ko": "팀"
+     },
+     {
+      "en": "to",
+      "ko": "~에"
+     },
+     {
+      "en": "English",
+      "ko": "영어"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     }
+    ]
+   },
+   {
+    "title": "동명사를 목적어로 받는 동사: enjoy / avoid / consider / mind / quit",
+    "explain": "어떤 동사는 뒤에 '~하는 것'을 쓸 때 to부정사가 아니라 동명사만 받습니다. enjoy(즐기다), finish(끝내다), avoid(피하다), consider(고려하다), mind(꺼리다), quit(그만두다), suggest(제안하다)가 대표적입니다.\n이 동사들은 외워야 합니다. 토익 Part 5에서 빈칸 앞에 이 동사 중 하나가 있으면 -ing를 고릅니다. Do you mind -ing?는 '~해 주시겠어요?'라는 정중한 부탁입니다.",
+    "points": [
+     "enjoy + -ing: She enjoys working alone.",
+     "avoid + -ing: He avoids working overtime.",
+     "consider + -ing: We are considering hiring more staff.",
+     "mind + -ing: Do you mind waiting here?",
+     "quit / finish / suggest + -ing: He quit smoking last year."
+    ],
+    "examples": [
+     {
+      "en": "She enjoys working alone.",
+      "ko": "그녀는 혼자 일하는 것을 즐긴다.",
+      "note": "enjoy + -ing"
+     },
+     {
+      "en": "He avoids working overtime.",
+      "ko": "그는 초과 근무하는 것을 피한다.",
+      "note": "avoid + -ing"
+     },
+     {
+      "en": "We are considering hiring more staff.",
+      "ko": "우리는 직원을 더 채용하는 것을 고려하고 있다.",
+      "note": "consider + -ing"
+     }
+    ],
+    "words": [
+     {
+      "en": "enjoy",
+      "ko": "즐기다"
+     },
+     {
+      "en": "enjoys",
+      "ko": "즐긴다 (단수 주어)"
+     },
+     {
+      "en": "finish",
+      "ko": "끝내다"
+     },
+     {
+      "en": "avoid",
+      "ko": "피하다"
+     },
+     {
+      "en": "avoids",
+      "ko": "피한다 (단수 주어)"
+     },
+     {
+      "en": "consider",
+      "ko": "고려하다"
+     },
+     {
+      "en": "considering",
+      "ko": "고려하는 중"
+     },
+     {
+      "en": "mind",
+      "ko": "꺼리다"
+     },
+     {
+      "en": "quit",
+      "ko": "그만두다 / 그만두었다"
+     },
+     {
+      "en": "suggest",
+      "ko": "제안하다"
+     },
+     {
+      "en": "working",
+      "ko": "일하기"
+     },
+     {
+      "en": "hiring",
+      "ko": "채용하기"
+     },
+     {
+      "en": "waiting",
+      "ko": "기다리기"
+     },
+     {
+      "en": "smoking",
+      "ko": "담배 피우기"
+     },
+     {
+      "en": "alone",
+      "ko": "혼자"
+     },
+     {
+      "en": "overtime",
+      "ko": "초과 근무"
+     },
+     {
+      "en": "more",
+      "ko": "더 많은"
+     },
+     {
+      "en": "staff",
+      "ko": "직원"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "last year",
+      "ko": "작년"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   },
+   {
+    "title": "to부정사와 동명사 고르기: want to / enjoy -ing",
+    "explain": "'~하는 것'을 목적어로 쓸 때, 동사에 따라 to부정사를 받는지 동명사를 받는지가 정해져 있습니다. 대체로 앞으로 할 일을 말하는 동사(want, plan, decide, hope, expect, promise)는 to부정사를, 이미 하고 있거나 경험한 일을 말하는 동사(enjoy, finish, avoid, consider, mind, quit)는 동명사를 받습니다.\n주의할 표현이 하나 있습니다. look forward to(~을 기대하다)의 to는 전치사이므로 뒤에 동명사나 명사가 옵니다. look forward to seeing you가 맞습니다.",
+    "points": [
+     "to부정사만: want, plan, decide, hope, expect, promise + to + 동사원형",
+     "동명사만: enjoy, finish, avoid, consider, mind, quit + -ing",
+     "She plans to retire. / She enjoys working.",
+     "like, start, begin, continue는 둘 다 가능",
+     "look forward to + -ing / 명사: I am looking forward to my vacation."
+    ],
+    "examples": [
+     {
+      "en": "She plans to retire next year.",
+      "ko": "그녀는 내년에 은퇴할 계획이다.",
+      "note": "plan + to부정사"
+     },
+     {
+      "en": "He quit smoking last year.",
+      "ko": "그는 작년에 담배를 끊었다.",
+      "note": "quit + 동명사"
+     },
+     {
+      "en": "I am looking forward to seeing you.",
+      "ko": "당신을 만나기를 기대하고 있다.",
+      "note": "look forward to + -ing"
+     }
+    ],
+    "words": [
+     {
+      "en": "want",
+      "ko": "원하다"
+     },
+     {
+      "en": "plan",
+      "ko": "계획하다"
+     },
+     {
+      "en": "plans",
+      "ko": "계획한다 (단수 주어)"
+     },
+     {
+      "en": "decide",
+      "ko": "결정하다"
+     },
+     {
+      "en": "hope",
+      "ko": "바라다"
+     },
+     {
+      "en": "expect",
+      "ko": "예상하다"
+     },
+     {
+      "en": "promise",
+      "ko": "약속하다"
+     },
+     {
+      "en": "enjoy",
+      "ko": "즐기다"
+     },
+     {
+      "en": "finish",
+      "ko": "끝내다"
+     },
+     {
+      "en": "avoid",
+      "ko": "피하다"
+     },
+     {
+      "en": "consider",
+      "ko": "고려하다"
+     },
+     {
+      "en": "mind",
+      "ko": "꺼리다"
+     },
+     {
+      "en": "quit",
+      "ko": "그만두다 / 그만두었다"
+     },
+     {
+      "en": "like",
+      "ko": "좋아하다"
+     },
+     {
+      "en": "start",
+      "ko": "시작하다"
+     },
+     {
+      "en": "begin",
+      "ko": "시작하다"
+     },
+     {
+      "en": "continue",
+      "ko": "계속하다"
+     },
+     {
+      "en": "look forward to",
+      "ko": "~을 기대하다"
+     },
+     {
+      "en": "to retire",
+      "ko": "은퇴하는 것"
+     },
+     {
+      "en": "smoking",
+      "ko": "담배 피우기"
+     },
+     {
+      "en": "seeing",
+      "ko": "만나기"
+     },
+     {
+      "en": "working",
+      "ko": "일하기"
+     },
+     {
+      "en": "vacation",
+      "ko": "휴가"
+     },
+     {
+      "en": "next year",
+      "ko": "내년"
+     },
+     {
+      "en": "last year",
+      "ko": "작년"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 3 짧은 대화 2개 (휴가·근무 일정)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. 부탁이나 제안에 Yes / No 대신 사정을 말하는 대답(I have an appointment 등)을 표시한다. (6분)",
+    "Part 3 짧은 대화 2개를 한 문장씩 끊어 듣는다. 무엇을 부탁하는지, 상대가 뭐라고 답하는지, 다음에 할 일 세 가지만 적는다. (8분)",
+    "대화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: take a day off → be away from work. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Can you work overtime tonight? — I have a doctor's appointment.",
+     "ko": "오늘 밤에 초과 근무할 수 있나요? — 병원 예약이 있어요."
+    },
+    {
+     "en": "When are you taking your vacation? — I haven't decided yet.",
+     "ko": "휴가는 언제 가시나요? — 아직 정하지 못했어요."
+    },
+    {
+     "en": "Would you mind covering my shift? — Let me check my schedule.",
+     "ko": "제 근무를 대신해 주실 수 있나요? — 일정을 확인해 볼게요."
+    },
+    {
+     "en": "I'd like to take a day off next Friday.",
+     "ko": "다음 주 금요일에 하루 쉬고 싶습니다."
+    },
+    {
+     "en": "You need to fill out a request form.",
+     "ko": "신청서를 작성하셔야 합니다."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "피하다",
+   "answer": "avoid"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "고려하다",
+   "answer": "consider"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "그만두다",
+   "answer": "quit"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "연습하다",
+   "answer": "practice"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "낭비하다",
+   "answer": "waste"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "걱정하다",
+   "answer": "worry"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "취미",
+   "answer": "hobby"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "습관",
+   "answer": "habit"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "노력",
+   "answer": "effort"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "조심하는",
+   "answer": "careful"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "혜택, 복리후생",
+   "answer": "benefit"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "초과 근무",
+   "answer": "overtime"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "은퇴하다",
+   "answer": "retire"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "휴가",
+   "answer": "vacation"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "사직하다",
+   "answer": "resign"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "경력, 직업",
+   "answer": "career"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "본사",
+   "answer": "headquarters",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "평판",
+   "answer": "reputation",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "My hobby is ____ books.",
+   "choices": [
+    "A read",
+    "B reads",
+    "C reading",
+    "D be read"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "____ is a bad habit.",
+   "choices": [
+    "A Smoking",
+    "B Smokes",
+    "C Smoked",
+    "D Be smoke"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "I am interested in ____ English.",
+   "choices": [
+    "A learn",
+    "B learning",
+    "C learned",
+    "D to learn"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "He left without ____ goodbye.",
+   "choices": [
+    "A say",
+    "B said",
+    "C says",
+    "D saying"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "She enjoys ____ alone.",
+   "choices": [
+    "A working",
+    "B to work",
+    "C work",
+    "D worked"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "He avoids ____ overtime.",
+   "choices": [
+    "A to work",
+    "B working",
+    "C works",
+    "D work"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "We are considering ____ more staff.",
+   "choices": [
+    "A hire",
+    "B to hire",
+    "C hiring",
+    "D hired"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "She plans ____ next year.",
+   "choices": [
+    "A retiring",
+    "B retired",
+    "C retires",
+    "D to retire"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "I am looking forward to ____ you.",
+   "choices": [
+    "A see",
+    "B saw",
+    "C seeing",
+    "D seen"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "It is important ____ the policy.",
+   "choices": [
+    "A follows",
+    "B to follow",
+    "C followed",
+    "D follow"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "흡연은 나쁜 습관이다.",
+   "answer": "Smoking is a bad habit."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "여기서 기다려 주시겠어요?",
+   "answer": "Do you mind waiting here?"
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "그는 작년에 담배를 끊었다.",
+   "answer": "He quit smoking last year."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "그녀는 혼자 일하는 것을 즐긴다.",
+   "answer": "She enjoys working alone."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "나는 영어 배우는 것에 관심이 있다.",
+   "answer": "I am interested in learning English."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "그는 초과 근무하는 것을 피한다.",
+   "answer": "He avoids working overtime."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "그녀는 내년에 은퇴할 계획이다.",
+   "answer": "She plans to retire next year."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "우리의 목표는 성장하는 것이다.",
+   "answer": "Our goal is to grow.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Can you work overtime tonight?",
+   "choices": [
+    "A I have a doctor's appointment.",
+    "B Next Friday.",
+    "C In the personnel department.",
+    "D Yes, he retired."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "When are you taking your vacation?",
+   "choices": [
+    "A At the workplace.",
+    "B By bus.",
+    "C I haven't decided yet.",
+    "D A request form."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "I'd like to take a day ____ next Friday.",
+   "choices": [
+    "A out",
+    "B up",
+    "C in",
+    "D off"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "You need to ____ out a request form.",
+   "choices": [
+    "A fall",
+    "B fill",
+    "C feel",
+    "D full"
+   ],
+   "answer": "B",
+   "lc": true
+  }
+ ]
+}
