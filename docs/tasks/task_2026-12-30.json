@@ -1,0 +1,1178 @@
+{
+ "date": "2026-12-30",
+ "day": 18,
+ "study": {
+  "words_basic": [
+   {
+    "en": "surprised",
+    "ko": "놀란",
+    "ex": "I was surprised by the news.",
+    "ex_ko": "나는 그 소식에 놀랐다."
+   },
+   {
+    "en": "excited",
+    "ko": "신난, 들뜬",
+    "ex": "We are excited about the trip.",
+    "ex_ko": "우리는 그 여행 때문에 들떠 있다."
+   },
+   {
+    "en": "bored",
+    "ko": "지루해하는",
+    "ex": "I am bored with this movie.",
+    "ex_ko": "나는 이 영화가 지루하다."
+   },
+   {
+    "en": "worried",
+    "ko": "걱정하는",
+    "ex": "She is worried about the test.",
+    "ex_ko": "그녀는 시험을 걱정하고 있다."
+   },
+   {
+    "en": "pleased",
+    "ko": "기쁜, 만족한",
+    "ex": "We are pleased with the results.",
+    "ex_ko": "우리는 결과에 만족한다."
+   },
+   {
+    "en": "disappointed",
+    "ko": "실망한",
+    "ex": "The guests were disappointed.",
+    "ex_ko": "손님들은 실망했다."
+   },
+   {
+    "en": "confused",
+    "ko": "혼란스러운",
+    "ex": "I am confused about the schedule.",
+    "ex_ko": "나는 일정이 헷갈린다."
+   },
+   {
+    "en": "nervous",
+    "ko": "긴장한",
+    "ex": "He was nervous before the interview.",
+    "ex_ko": "그는 면접 전에 긴장했다."
+   },
+   {
+    "en": "calm",
+    "ko": "침착한",
+    "ex": "Please stay calm.",
+    "ex_ko": "침착하게 계세요."
+   },
+   {
+    "en": "sad",
+    "ko": "슬픈",
+    "ex": "The movie was very sad.",
+    "ex_ko": "그 영화는 아주 슬펐다."
+   },
+   {
+    "en": "delicious",
+    "ko": "맛있는",
+    "ex": "The food was delicious.",
+    "ex_ko": "음식이 맛있었다."
+   },
+   {
+    "en": "fresh",
+    "ko": "신선한",
+    "ex": "We use fresh vegetables.",
+    "ex_ko": "우리는 신선한 채소를 쓴다."
+   },
+   {
+    "en": "sweet",
+    "ko": "단",
+    "ex": "This cake is too sweet.",
+    "ex_ko": "이 케이크는 너무 달다."
+   },
+   {
+    "en": "salty",
+    "ko": "짠",
+    "ex": "The soup is a little salty.",
+    "ex_ko": "수프가 조금 짜다."
+   },
+   {
+    "en": "spicy",
+    "ko": "매운",
+    "ex": "I like spicy food.",
+    "ex_ko": "나는 매운 음식을 좋아한다."
+   },
+   {
+    "en": "sour",
+    "ko": "신",
+    "ex": "This fruit tastes sour.",
+    "ex_ko": "이 과일은 신맛이 난다."
+   },
+   {
+    "en": "thirsty",
+    "ko": "목마른",
+    "ex": "I am very thirsty.",
+    "ex_ko": "나는 아주 목이 마르다."
+   },
+   {
+    "en": "meat",
+    "ko": "고기",
+    "ex": "I do not eat meat.",
+    "ex_ko": "나는 고기를 먹지 않는다."
+   },
+   {
+    "en": "fish",
+    "ko": "생선",
+    "ex": "We had grilled fish for dinner.",
+    "ex_ko": "우리는 저녁으로 생선구이를 먹었다."
+   },
+   {
+    "en": "fruit",
+    "ko": "과일",
+    "ex": "Fruit is good for you.",
+    "ex_ko": "과일은 몸에 좋다."
+   },
+   {
+    "en": "vegetable",
+    "ko": "채소",
+    "ex": "Eat more vegetables.",
+    "ex_ko": "채소를 더 드세요."
+   },
+   {
+    "en": "rice",
+    "ko": "밥, 쌀",
+    "ex": "Koreans eat rice every day.",
+    "ex_ko": "한국 사람들은 매일 밥을 먹는다."
+   },
+   {
+    "en": "egg",
+    "ko": "달걀",
+    "ex": "I had a boiled egg.",
+    "ex_ko": "나는 삶은 달걀을 먹었다."
+   },
+   {
+    "en": "milk",
+    "ko": "우유",
+    "ex": "Would you like some milk?",
+    "ex_ko": "우유 좀 드시겠어요?"
+   },
+   {
+    "en": "sugar",
+    "ko": "설탕",
+    "ex": "No sugar, please.",
+    "ex_ko": "설탕은 빼 주세요."
+   },
+   {
+    "en": "salt",
+    "ko": "소금",
+    "ex": "Please pass the salt.",
+    "ex_ko": "소금 좀 건네주세요."
+   },
+   {
+    "en": "cup",
+    "ko": "컵, 잔",
+    "ex": "I drank a cup of tea.",
+    "ex_ko": "나는 차를 한 잔 마셨다."
+   },
+   {
+    "en": "plate",
+    "ko": "접시",
+    "ex": "The plates are on the table.",
+    "ex_ko": "접시들은 식탁 위에 있다."
+   },
+   {
+    "en": "knife",
+    "ko": "칼",
+    "ex": "Be careful with the knife.",
+    "ex_ko": "칼을 조심하세요."
+   },
+   {
+    "en": "bottle",
+    "ko": "병",
+    "ex": "Recycle the used bottles.",
+    "ex_ko": "사용한 병은 재활용하세요."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "ingredient",
+    "ko": "음식 재료",
+    "ex": "We use only fresh ingredients.",
+    "ex_ko": "우리는 신선한 재료만 사용한다."
+   },
+   {
+    "en": "recipe",
+    "ko": "요리법",
+    "ex": "This is my family recipe.",
+    "ex_ko": "이것은 우리 집안의 요리법이다."
+   },
+   {
+    "en": "chef",
+    "ko": "요리사",
+    "ex": "The chef is preparing the dish.",
+    "ex_ko": "요리사가 그 요리를 준비하고 있다."
+   },
+   {
+    "en": "cuisine",
+    "ko": "요리, 요리법",
+    "ex": "The restaurant serves Italian cuisine.",
+    "ex_ko": "그 식당은 이탈리아 요리를 낸다."
+   },
+   {
+    "en": "dish",
+    "ko": "요리, 접시",
+    "ex": "This dish is very popular.",
+    "ex_ko": "이 요리는 아주 인기가 있다."
+   },
+   {
+    "en": "beverage",
+    "ko": "음료",
+    "ex": "Beverages are not included.",
+    "ex_ko": "음료는 포함되어 있지 않다."
+   },
+   {
+    "en": "dessert",
+    "ko": "후식",
+    "ex": "Would you like some dessert?",
+    "ex_ko": "후식을 드시겠어요?"
+   },
+   {
+    "en": "appetizer",
+    "ko": "전채 요리",
+    "ex": "We ordered two appetizers.",
+    "ex_ko": "우리는 전채 요리 두 개를 주문했다."
+   },
+   {
+    "en": "flavor",
+    "ko": "맛, 풍미",
+    "ex": "The soup has a rich flavor.",
+    "ex_ko": "그 수프는 맛이 진하다."
+   },
+   {
+    "en": "portion",
+    "ko": "1인분, 양",
+    "ex": "The portions are very large.",
+    "ex_ko": "음식의 양이 아주 많다."
+   },
+   {
+    "en": "vegetarian",
+    "ko": "채식의, 채식주의자",
+    "ex": "Do you have a vegetarian menu?",
+    "ex_ko": "채식 메뉴가 있나요?"
+   },
+   {
+    "en": "cafeteria",
+    "ko": "구내식당",
+    "ex": "The staff cafeteria is closed today.",
+    "ex_ko": "직원 구내식당은 오늘 문을 닫는다."
+   },
+   {
+    "en": "dine",
+    "ko": "식사하다",
+    "ex": "We dined at a nice restaurant.",
+    "ex_ko": "우리는 좋은 식당에서 식사했다."
+   },
+   {
+    "en": "serve",
+    "ko": "(음식을) 내다, 제공하다",
+    "ex": "Lunch is served at noon.",
+    "ex_ko": "점심은 정오에 제공된다."
+   },
+   {
+    "en": "specialty",
+    "ko": "전문 요리, 전문 분야",
+    "ex": "Seafood is our specialty.",
+    "ex_ko": "해산물이 우리의 전문 요리다."
+   },
+   {
+    "en": "complimentary",
+    "ko": "무료의",
+    "ex": "Complimentary drinks are provided.",
+    "ex_ko": "무료 음료가 제공된다."
+   },
+   {
+    "en": "grocery",
+    "ko": "식료품",
+    "ex": "I went to the grocery store.",
+    "ex_ko": "나는 식료품점에 갔다."
+   },
+   {
+    "en": "refreshments",
+    "ko": "다과",
+    "ex": "Refreshments will be served after the meeting.",
+    "ex_ko": "회의 후에 다과가 제공될 것이다."
+   },
+   {
+    "en": "organic",
+    "ko": "유기농의",
+    "ex": "We sell organic vegetables.",
+    "ex_ko": "우리는 유기농 채소를 판다."
+   },
+   {
+    "en": "nutrition",
+    "ko": "영양",
+    "ex": "Good nutrition is important.",
+    "ex_ko": "좋은 영양은 중요하다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "I was surprised by the news.",
+    "ko": "나는 그 소식에 놀랐다."
+   },
+   {
+    "en": "The news was surprising.",
+    "ko": "그 소식은 놀라웠다."
+   },
+   {
+    "en": "We are excited about the trip.",
+    "ko": "우리는 그 여행 때문에 들떠 있다."
+   },
+   {
+    "en": "The guests were disappointed.",
+    "ko": "손님들은 실망했다."
+   },
+   {
+    "en": "It was a boring meeting.",
+    "ko": "지루한 회의였다."
+   },
+   {
+    "en": "We are pleased with the results.",
+    "ko": "우리는 결과에 만족한다."
+   },
+   {
+    "en": "The food was delicious.",
+    "ko": "음식이 맛있었다."
+   },
+   {
+    "en": "I drank a cup of tea.",
+    "ko": "나는 차를 한 잔 마셨다."
+   },
+   {
+    "en": "We use only fresh ingredients.",
+    "ko": "우리는 신선한 재료만 사용한다."
+   },
+   {
+    "en": "Lunch is served at noon.",
+    "ko": "점심은 정오에 제공된다."
+   },
+   {
+    "en": "The chef is preparing the dish.",
+    "ko": "요리사가 그 요리를 준비하고 있다."
+   },
+   {
+    "en": "The man standing there is the chef.",
+    "ko": "저기 서 있는 남자가 요리사다."
+   },
+   {
+    "en": "Recycle the used bottles.",
+    "ko": "사용한 병은 재활용하세요."
+   },
+   {
+    "en": "I had a boiled egg.",
+    "ko": "나는 삶은 달걀을 먹었다."
+   },
+   {
+    "en": "This is a growing company.",
+    "ko": "이곳은 성장하는 회사다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "현재분사(-ing): ~하는, ~하고 있는",
+    "explain": "분사는 동사를 형용사처럼 바꿔서 명사를 꾸미는 말입니다. 현재분사는 동사 + -ing 모양이고, 꾸밈을 받는 명사가 그 행동을 '직접 하는' 쪽일 때 씁니다. 뜻은 '~하는, ~하고 있는'입니다.\na growing company는 '성장하는 회사'입니다. 회사가 스스로 성장하므로 -ing입니다. 모양은 어제 배운 동명사와 같지만 역할이 다릅니다. 동명사는 명사 역할(~하는 것), 현재분사는 형용사 역할(~하는)입니다.",
+    "points": [
+     "현재분사 = 동사 + -ing, 명사 앞에서 꾸민다",
+     "a growing company(성장하는 회사), rising prices(오르는 가격)",
+     "명사가 그 행동을 직접 한다 → -ing",
+     "동명사(~하는 것)와 모양은 같고 역할이 다르다",
+     "자주 나오는 것: growing, rising, leading, existing, remaining"
+    ],
+    "examples": [
+     {
+      "en": "This is a growing company.",
+      "ko": "이곳은 성장하는 회사다.",
+      "note": "회사가 성장한다 → growing"
+     },
+     {
+      "en": "Rising prices are a problem.",
+      "ko": "오르는 가격이 문제다.",
+      "note": "가격이 오른다 → rising"
+     },
+     {
+      "en": "She is a leading chef in Seoul.",
+      "ko": "그녀는 서울에서 손꼽히는 요리사다.",
+      "note": "leading = 앞서가는"
+     }
+    ],
+    "words": [
+     {
+      "en": "grow",
+      "ko": "성장하다"
+     },
+     {
+      "en": "growing",
+      "ko": "성장하는"
+     },
+     {
+      "en": "rise",
+      "ko": "오르다"
+     },
+     {
+      "en": "rising",
+      "ko": "오르는"
+     },
+     {
+      "en": "lead",
+      "ko": "이끌다"
+     },
+     {
+      "en": "leading",
+      "ko": "앞서가는, 손꼽히는"
+     },
+     {
+      "en": "existing",
+      "ko": "기존의"
+     },
+     {
+      "en": "remaining",
+      "ko": "남아 있는"
+     },
+     {
+      "en": "company",
+      "ko": "회사"
+     },
+     {
+      "en": "prices",
+      "ko": "가격"
+     },
+     {
+      "en": "problem",
+      "ko": "문제"
+     },
+     {
+      "en": "chef",
+      "ko": "요리사"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "are",
+      "ko": "~이다 (복수)"
+     },
+     {
+      "en": "this",
+      "ko": "이것은"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     }
+    ]
+   },
+   {
+    "title": "과거분사(-ed): ~된, ~해진",
+    "explain": "과거분사는 수동태와 현재완료에서 본 그 모양(-ed 또는 불규칙)입니다. 명사를 꾸밀 때는 꾸밈을 받는 명사가 그 행동을 '당하는' 쪽일 때 씁니다. 뜻은 '~된, ~해진'입니다.\na boiled egg는 '삶아진 달걀', used bottles는 '사용된 병'입니다. 달걀이 스스로 삶는 것이 아니라 누군가에 의해 삶아진 것이므로 과거분사입니다. 토익에서는 명사 앞 빈칸에 -ing와 -ed 중 하나를 고르는 문제로 나옵니다. 명사가 하는 쪽이면 -ing, 당하는 쪽이면 -ed입니다.",
+    "points": [
+     "과거분사 = -ed / 불규칙, 명사 앞에서 꾸민다",
+     "a boiled egg(삶은 달걀), used bottles(사용한 병), grilled fish(구운 생선)",
+     "명사가 그 행동을 당한다 → 과거분사",
+     "the attached file(첨부된 파일), a damaged box(파손된 상자)",
+     "하는 쪽이면 -ing, 당하는 쪽이면 -ed"
+    ],
+    "examples": [
+     {
+      "en": "I had a boiled egg.",
+      "ko": "나는 삶은 달걀을 먹었다.",
+      "note": "달걀이 삶아진다 → boiled"
+     },
+     {
+      "en": "Recycle the used bottles.",
+      "ko": "사용한 병은 재활용하세요.",
+      "note": "병이 사용된다 → used"
+     },
+     {
+      "en": "Please open the attached file.",
+      "ko": "첨부된 파일을 열어 주세요.",
+      "note": "파일이 첨부된다 → attached"
+     }
+    ],
+    "words": [
+     {
+      "en": "boil",
+      "ko": "삶다, 끓이다"
+     },
+     {
+      "en": "boiled",
+      "ko": "삶은"
+     },
+     {
+      "en": "use",
+      "ko": "사용하다"
+     },
+     {
+      "en": "used",
+      "ko": "사용한, 사용된"
+     },
+     {
+      "en": "grill",
+      "ko": "굽다"
+     },
+     {
+      "en": "grilled",
+      "ko": "구운"
+     },
+     {
+      "en": "attach",
+      "ko": "첨부하다"
+     },
+     {
+      "en": "attached",
+      "ko": "첨부된"
+     },
+     {
+      "en": "damage",
+      "ko": "파손하다"
+     },
+     {
+      "en": "damaged",
+      "ko": "파손된"
+     },
+     {
+      "en": "egg",
+      "ko": "달걀"
+     },
+     {
+      "en": "bottles",
+      "ko": "병들"
+     },
+     {
+      "en": "fish",
+      "ko": "생선"
+     },
+     {
+      "en": "file",
+      "ko": "파일"
+     },
+     {
+      "en": "box",
+      "ko": "상자"
+     },
+     {
+      "en": "recycle",
+      "ko": "재활용하다"
+     },
+     {
+      "en": "open",
+      "ko": "열다"
+     },
+     {
+      "en": "had",
+      "ko": "먹었다 (have의 과거형)"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "감정 분사: surprising(놀라운) vs surprised(놀란)",
+    "explain": "감정을 나타내는 동사(surprise, excite, bore, disappoint, interest, please)는 -ing와 -ed 두 가지 형용사로 쓰입니다. 감정을 '일으키는' 원인에는 -ing, 감정을 '느끼는' 사람에게는 -ed를 씁니다.\nThe news was surprising(소식이 놀라웠다)에서 소식은 놀라움을 주는 원인이므로 -ing입니다. I was surprised(나는 놀랐다)에서 나는 놀라움을 느끼므로 -ed입니다. 토익에서는 주어가 사람인지 사물인지 보면 대부분 풀립니다.",
+    "points": [
+     "감정을 일으키는 원인(주로 사물) → -ing: The news was surprising.",
+     "감정을 느끼는 사람 → -ed: I was surprised.",
+     "boring(지루한) / bored(지루해하는): a boring meeting, I am bored.",
+     "exciting / excited, interesting / interested, disappointing / disappointed",
+     "-ed 뒤의 전치사: surprised by, excited about, pleased with, interested in"
+    ],
+    "examples": [
+     {
+      "en": "The news was surprising.",
+      "ko": "그 소식은 놀라웠다.",
+      "note": "소식 = 원인 → -ing"
+     },
+     {
+      "en": "I was surprised by the news.",
+      "ko": "나는 그 소식에 놀랐다.",
+      "note": "나 = 느끼는 사람 → -ed"
+     },
+     {
+      "en": "It was a boring meeting.",
+      "ko": "지루한 회의였다.",
+      "note": "회의 = 원인 → boring"
+     }
+    ],
+    "words": [
+     {
+      "en": "surprising",
+      "ko": "놀라운"
+     },
+     {
+      "en": "surprised",
+      "ko": "놀란"
+     },
+     {
+      "en": "boring",
+      "ko": "지루한"
+     },
+     {
+      "en": "bored",
+      "ko": "지루해하는"
+     },
+     {
+      "en": "exciting",
+      "ko": "신나는"
+     },
+     {
+      "en": "excited",
+      "ko": "신난, 들뜬"
+     },
+     {
+      "en": "interesting",
+      "ko": "흥미로운"
+     },
+     {
+      "en": "interested",
+      "ko": "관심 있는"
+     },
+     {
+      "en": "disappointing",
+      "ko": "실망스러운"
+     },
+     {
+      "en": "disappointed",
+      "ko": "실망한"
+     },
+     {
+      "en": "pleased",
+      "ko": "기쁜, 만족한"
+     },
+     {
+      "en": "by",
+      "ko": "~에 의해"
+     },
+     {
+      "en": "about",
+      "ko": "~에 대해"
+     },
+     {
+      "en": "with",
+      "ko": "~에"
+     },
+     {
+      "en": "in",
+      "ko": "~에"
+     },
+     {
+      "en": "news",
+      "ko": "소식"
+     },
+     {
+      "en": "meeting",
+      "ko": "회의"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다"
+     },
+     {
+      "en": "it",
+      "ko": "(뜻 없는 주어)"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "명사 뒤에서 꾸미는 분사: the man standing there",
+    "explain": "분사 뒤에 다른 말이 붙어 길어지면 명사 앞이 아니라 명사 뒤에 놓습니다. the man standing there는 '저기 서 있는 남자'입니다. standing there 전체가 뒤에서 the man을 꾸밉니다.\n규칙은 같습니다. 명사가 그 행동을 하는 쪽이면 -ing, 당하는 쪽이면 과거분사입니다. the lunch served at noon(정오에 제공되는 점심)에서 점심은 제공되는 쪽이므로 served입니다. 토익에서는 이렇게 꾸미는 말을 걷어 내고 진짜 동사를 찾는 것이 중요합니다.",
+    "points": [
+     "명사 + 분사 + 딸린 말: the man standing there",
+     "하는 쪽 → -ing: the woman preparing the dish",
+     "당하는 쪽 → 과거분사: the lunch served at noon",
+     "분사는 문장의 동사가 아니다. 진짜 동사는 따로 있다",
+     "The man standing there is the chef. → 진짜 동사는 is"
+    ],
+    "examples": [
+     {
+      "en": "The man standing there is the chef.",
+      "ko": "저기 서 있는 남자가 요리사다.",
+      "note": "남자가 서 있다 → standing"
+     },
+     {
+      "en": "The lunch served at noon was delicious.",
+      "ko": "정오에 제공된 점심은 맛있었다.",
+      "note": "점심이 제공된다 → served"
+     },
+     {
+      "en": "We sell vegetables grown in Korea.",
+      "ko": "우리는 한국에서 재배된 채소를 판다.",
+      "note": "채소가 재배된다 → grown"
+     }
+    ],
+    "words": [
+     {
+      "en": "stand",
+      "ko": "서다"
+     },
+     {
+      "en": "standing",
+      "ko": "서 있는"
+     },
+     {
+      "en": "prepare",
+      "ko": "준비하다"
+     },
+     {
+      "en": "preparing",
+      "ko": "준비하는"
+     },
+     {
+      "en": "serve",
+      "ko": "(음식을) 내다"
+     },
+     {
+      "en": "served",
+      "ko": "제공된"
+     },
+     {
+      "en": "grow",
+      "ko": "재배하다, 자라다"
+     },
+     {
+      "en": "grown",
+      "ko": "재배된 (grow의 과거분사)"
+     },
+     {
+      "en": "there",
+      "ko": "저기"
+     },
+     {
+      "en": "at noon",
+      "ko": "정오에"
+     },
+     {
+      "en": "in Korea",
+      "ko": "한국에서"
+     },
+     {
+      "en": "man",
+      "ko": "남자"
+     },
+     {
+      "en": "woman",
+      "ko": "여자"
+     },
+     {
+      "en": "chef",
+      "ko": "요리사"
+     },
+     {
+      "en": "dish",
+      "ko": "요리"
+     },
+     {
+      "en": "lunch",
+      "ko": "점심"
+     },
+     {
+      "en": "vegetables",
+      "ko": "채소"
+     },
+     {
+      "en": "delicious",
+      "ko": "맛있는"
+     },
+     {
+      "en": "sell",
+      "ko": "팔다"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 4 짧은 담화 2개 (식당 안내·광고)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. 제안이나 질문에 직접 답하지 않고 상황을 말하는 대답(I'm already full 등)을 표시한다. (6분)",
+    "Part 4 짧은 담화 2개를 한 문장씩 끊어 듣는다. 어디서 하는 말인지, 무엇을 권하는지, 특별한 조건(할인·시간) 세 가지만 적는다. (8분)",
+    "담화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: complimentary drinks → free beverages. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Would you like some dessert? — I'm already full.",
+     "ko": "후식을 드시겠어요? — 이미 배가 불러요."
+    },
+    {
+     "en": "Where should we have lunch? — The cafeteria is closed today.",
+     "ko": "점심은 어디서 먹을까요? — 구내식당은 오늘 닫았어요."
+    },
+    {
+     "en": "Is this dish spicy? — You can ask the chef.",
+     "ko": "이 요리는 매운가요? — 요리사에게 물어보세요."
+    },
+    {
+     "en": "Welcome to our restaurant.",
+     "ko": "저희 식당에 오신 것을 환영합니다."
+    },
+    {
+     "en": "Today's special is grilled fish.",
+     "ko": "오늘의 특선 요리는 생선구이입니다."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "놀란",
+   "answer": "surprised"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "신난, 들뜬",
+   "answer": "excited"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "걱정하는",
+   "answer": "worried"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "실망한",
+   "answer": "disappointed"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "긴장한",
+   "answer": "nervous"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "맛있는",
+   "answer": "delicious"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "신선한",
+   "answer": "fresh"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "매운",
+   "answer": "spicy"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "채소",
+   "answer": "vegetable"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "접시",
+   "answer": "plate"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "음식 재료",
+   "answer": "ingredient"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "요리법",
+   "answer": "recipe"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "요리사",
+   "answer": "chef"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "음료",
+   "answer": "beverage"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "채식의, 채식주의자",
+   "answer": "vegetarian"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "구내식당",
+   "answer": "cafeteria"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "초과 근무",
+   "answer": "overtime",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "휴가",
+   "answer": "vacation",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "This is a ____ company.",
+   "choices": [
+    "A grow",
+    "B grows",
+    "C growing",
+    "D grew"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "I had a ____ egg.",
+   "choices": [
+    "A boil",
+    "B boiled",
+    "C boils",
+    "D to boil"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "Recycle the ____ bottles.",
+   "choices": [
+    "A used",
+    "B use",
+    "C uses",
+    "D to use"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "The news was ____.",
+   "choices": [
+    "A surprise",
+    "B surprised",
+    "C surprises",
+    "D surprising"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I was ____ by the news.",
+   "choices": [
+    "A surprised",
+    "B surprising",
+    "C surprise",
+    "D surprises"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "The guests were ____ with the food.",
+   "choices": [
+    "A disappoint",
+    "B disappointing",
+    "C disappointed",
+    "D disappoints"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "It was a ____ meeting.",
+   "choices": [
+    "A bored",
+    "B boring",
+    "C bore",
+    "D bores"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The man ____ there is the chef.",
+   "choices": [
+    "A stands",
+    "B stood",
+    "C stand",
+    "D standing"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "The lunch ____ at noon was delicious.",
+   "choices": [
+    "A serve",
+    "B served",
+    "C serving",
+    "D serves"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "Thank you for ____ us.",
+   "choices": [
+    "A help",
+    "B helped",
+    "C helping",
+    "D to help"
+   ],
+   "answer": "C",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "나는 그 소식에 놀랐다.",
+   "answer": "I was surprised by the news."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "그 소식은 놀라웠다.",
+   "answer": "The news was surprising."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "우리는 그 여행 때문에 들떠 있다.",
+   "answer": "We are excited about the trip."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "음식이 맛있었다.",
+   "answer": "The food was delicious."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "점심은 정오에 제공된다.",
+   "answer": "Lunch is served at noon."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "나는 삶은 달걀을 먹었다.",
+   "answer": "I had a boiled egg."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "이곳은 성장하는 회사다.",
+   "answer": "This is a growing company."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "그녀는 혼자 일하는 것을 즐긴다.",
+   "answer": "She enjoys working alone.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Would you like some dessert?",
+   "choices": [
+    "A At noon.",
+    "B I'm already full.",
+    "C By the chef.",
+    "D Yes, it was."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Where should we have lunch?",
+   "choices": [
+    "A The cafeteria is closed today.",
+    "B It was delicious.",
+    "C A cup of tea.",
+    "D Yes, we should."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Today's ____ is grilled fish.",
+   "choices": [
+    "A specially",
+    "B specialize",
+    "C special",
+    "D speaks"
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "Welcome ____ our restaurant.",
+   "choices": [
+    "A at",
+    "B for",
+    "C in",
+    "D to"
+   ],
+   "answer": "D",
+   "lc": true
+  }
+ ]
+}
