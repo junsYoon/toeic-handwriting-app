@@ -1,0 +1,1102 @@
+{
+ "date": "2026-12-31",
+ "day": 19,
+ "study": {
+  "words_basic": [
+   {
+    "en": "weather",
+    "ko": "날씨",
+    "ex": "The weather may change tomorrow.",
+    "ex_ko": "내일은 날씨가 바뀔지도 모른다."
+   },
+   {
+    "en": "snow",
+    "ko": "눈이 오다, 눈 (하늘에서 내리는)",
+    "ex": "It might snow tonight.",
+    "ex_ko": "오늘 밤에 눈이 올지도 모른다."
+   },
+   {
+    "en": "wind",
+    "ko": "바람",
+    "ex": "The wind is very strong.",
+    "ex_ko": "바람이 아주 강하다."
+   },
+   {
+    "en": "cloud",
+    "ko": "구름",
+    "ex": "There are no clouds today.",
+    "ex_ko": "오늘은 구름이 없다."
+   },
+   {
+    "en": "sky",
+    "ko": "하늘",
+    "ex": "The sky is clear.",
+    "ex_ko": "하늘이 맑다."
+   },
+   {
+    "en": "sea",
+    "ko": "바다",
+    "ex": "The hotel is near the sea.",
+    "ex_ko": "그 호텔은 바다 근처에 있다."
+   },
+   {
+    "en": "river",
+    "ko": "강",
+    "ex": "We walked along the river.",
+    "ex_ko": "우리는 강을 따라 걸었다."
+   },
+   {
+    "en": "mountain",
+    "ko": "산",
+    "ex": "I climbed the mountain last week.",
+    "ex_ko": "나는 지난주에 그 산에 올랐다."
+   },
+   {
+    "en": "forest",
+    "ko": "숲",
+    "ex": "We should preserve the forest.",
+    "ex_ko": "우리는 숲을 보존해야 한다."
+   },
+   {
+    "en": "land",
+    "ko": "땅, 토지",
+    "ex": "The company bought the land.",
+    "ex_ko": "그 회사가 그 땅을 샀다."
+   },
+   {
+    "en": "island",
+    "ko": "섬",
+    "ex": "I would like to visit the island.",
+    "ex_ko": "나는 그 섬을 방문하고 싶다."
+   },
+   {
+    "en": "beach",
+    "ko": "해변",
+    "ex": "The beach was very clean.",
+    "ex_ko": "해변은 아주 깨끗했다."
+   },
+   {
+    "en": "lake",
+    "ko": "호수",
+    "ex": "The lake is very deep.",
+    "ex_ko": "그 호수는 아주 깊다."
+   },
+   {
+    "en": "animal",
+    "ko": "동물",
+    "ex": "Do not feed the animals.",
+    "ex_ko": "동물에게 먹이를 주지 마세요."
+   },
+   {
+    "en": "bird",
+    "ko": "새",
+    "ex": "Many birds live here.",
+    "ex_ko": "여기에는 새가 많이 산다."
+   },
+   {
+    "en": "earth",
+    "ko": "지구",
+    "ex": "We have to protect the earth.",
+    "ex_ko": "우리는 지구를 보호해야 한다."
+   },
+   {
+    "en": "world",
+    "ko": "세계",
+    "ex": "It is the tallest building in the world.",
+    "ex_ko": "그것은 세계에서 가장 높은 건물이다."
+   },
+   {
+    "en": "nature",
+    "ko": "자연",
+    "ex": "I love walking in nature.",
+    "ex_ko": "나는 자연 속에서 걷는 것을 아주 좋아한다."
+   },
+   {
+    "en": "season",
+    "ko": "계절, 철",
+    "ex": "Summer is the busy season.",
+    "ex_ko": "여름은 성수기다."
+   },
+   {
+    "en": "spring",
+    "ko": "봄",
+    "ex": "Flowers bloom in spring.",
+    "ex_ko": "꽃은 봄에 핀다."
+   },
+   {
+    "en": "summer",
+    "ko": "여름",
+    "ex": "It is very hot in summer.",
+    "ex_ko": "여름에는 아주 덥다."
+   },
+   {
+    "en": "autumn",
+    "ko": "가을",
+    "ex": "Leaves fall in autumn.",
+    "ex_ko": "가을에는 잎이 떨어진다."
+   },
+   {
+    "en": "winter",
+    "ko": "겨울",
+    "ex": "It is cold in winter.",
+    "ex_ko": "겨울에는 춥다."
+   },
+   {
+    "en": "sunny",
+    "ko": "화창한",
+    "ex": "It is sunny today.",
+    "ex_ko": "오늘은 화창하다."
+   },
+   {
+    "en": "cloudy",
+    "ko": "흐린",
+    "ex": "It will be cloudy tomorrow.",
+    "ex_ko": "내일은 흐릴 것이다."
+   },
+   {
+    "en": "windy",
+    "ko": "바람이 부는",
+    "ex": "It was windy yesterday.",
+    "ex_ko": "어제는 바람이 불었다."
+   },
+   {
+    "en": "rainy",
+    "ko": "비가 오는",
+    "ex": "I stay home on rainy days.",
+    "ex_ko": "나는 비 오는 날에는 집에 있는다."
+   },
+   {
+    "en": "heat",
+    "ko": "더위, 열",
+    "ex": "The heat is too strong.",
+    "ex_ko": "더위가 너무 심하다."
+   },
+   {
+    "en": "ice",
+    "ko": "얼음",
+    "ex": "The road is covered with ice.",
+    "ex_ko": "도로가 얼음으로 덮여 있다."
+   },
+   {
+    "en": "fire",
+    "ko": "불, 화재",
+    "ex": "In case of fire, use the stairs.",
+    "ex_ko": "화재 시에는 계단을 이용하세요."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "environment",
+    "ko": "환경",
+    "ex": "We must protect the environment.",
+    "ex_ko": "우리는 환경을 보호해야 한다."
+   },
+   {
+    "en": "pollution",
+    "ko": "오염",
+    "ex": "Air pollution is a serious problem.",
+    "ex_ko": "대기 오염은 심각한 문제다."
+   },
+   {
+    "en": "recycle",
+    "ko": "재활용하다",
+    "ex": "Paper must be recycled.",
+    "ex_ko": "종이는 재활용되어야 한다."
+   },
+   {
+    "en": "conserve",
+    "ko": "아껴 쓰다, 보존하다",
+    "ex": "We have to conserve water.",
+    "ex_ko": "우리는 물을 아껴 써야 한다."
+   },
+   {
+    "en": "resource",
+    "ko": "자원",
+    "ex": "Water is an important resource.",
+    "ex_ko": "물은 중요한 자원이다."
+   },
+   {
+    "en": "natural",
+    "ko": "천연의, 자연의",
+    "ex": "We use natural materials.",
+    "ex_ko": "우리는 천연 재료를 사용한다."
+   },
+   {
+    "en": "electricity",
+    "ko": "전기",
+    "ex": "You should save electricity.",
+    "ex_ko": "전기를 아껴야 한다."
+   },
+   {
+    "en": "fuel",
+    "ko": "연료",
+    "ex": "This car uses less fuel.",
+    "ex_ko": "이 차는 연료를 덜 쓴다."
+   },
+   {
+    "en": "reduce",
+    "ko": "줄이다",
+    "ex": "We must reduce waste.",
+    "ex_ko": "우리는 쓰레기를 줄여야 한다."
+   },
+   {
+    "en": "emission",
+    "ko": "배출, 배출물",
+    "ex": "The factory reduced its emissions.",
+    "ex_ko": "그 공장은 배출량을 줄였다."
+   },
+   {
+    "en": "climate",
+    "ko": "기후",
+    "ex": "The climate is changing fast.",
+    "ex_ko": "기후가 빠르게 변하고 있다."
+   },
+   {
+    "en": "temperature",
+    "ko": "기온, 온도",
+    "ex": "The temperature may drop tonight.",
+    "ex_ko": "오늘 밤에 기온이 떨어질지도 모른다."
+   },
+   {
+    "en": "dispose",
+    "ko": "처리하다, 버리다",
+    "ex": "Waste must be disposed of safely.",
+    "ex_ko": "쓰레기는 안전하게 처리되어야 한다."
+   },
+   {
+    "en": "sustainable",
+    "ko": "지속 가능한",
+    "ex": "We need sustainable energy.",
+    "ex_ko": "우리는 지속 가능한 에너지가 필요하다."
+   },
+   {
+    "en": "renewable",
+    "ko": "재생 가능한",
+    "ex": "Solar power is renewable energy.",
+    "ex_ko": "태양광은 재생 가능한 에너지다."
+   },
+   {
+    "en": "consumption",
+    "ko": "소비",
+    "ex": "Energy consumption has increased.",
+    "ex_ko": "에너지 소비가 증가했다."
+   },
+   {
+    "en": "solar",
+    "ko": "태양의",
+    "ex": "The roof has solar panels.",
+    "ex_ko": "지붕에 태양광 패널이 있다."
+   },
+   {
+    "en": "protect",
+    "ko": "보호하다",
+    "ex": "This law protects wild animals.",
+    "ex_ko": "이 법은 야생 동물을 보호한다."
+   },
+   {
+    "en": "preserve",
+    "ko": "보존하다",
+    "ex": "The old building must be preserved.",
+    "ex_ko": "그 오래된 건물은 보존되어야 한다."
+   },
+   {
+    "en": "impact",
+    "ko": "영향",
+    "ex": "It has a big impact on nature.",
+    "ex_ko": "그것은 자연에 큰 영향을 준다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The weather may change tomorrow.",
+    "ko": "내일은 날씨가 바뀔지도 모른다."
+   },
+   {
+    "en": "It might snow tonight.",
+    "ko": "오늘 밤에 눈이 올지도 모른다."
+   },
+   {
+    "en": "It is cold in winter.",
+    "ko": "겨울에는 춥다."
+   },
+   {
+    "en": "The sky is clear.",
+    "ko": "하늘이 맑다."
+   },
+   {
+    "en": "I would like to visit the island.",
+    "ko": "나는 그 섬을 방문하고 싶다."
+   },
+   {
+    "en": "We have to protect the earth.",
+    "ko": "우리는 지구를 보호해야 한다."
+   },
+   {
+    "en": "We must protect the environment.",
+    "ko": "우리는 환경을 보호해야 한다."
+   },
+   {
+    "en": "You do not have to come early.",
+    "ko": "일찍 올 필요는 없다."
+   },
+   {
+    "en": "You must not smoke here.",
+    "ko": "여기서 담배를 피우면 안 된다."
+   },
+   {
+    "en": "Would you like some coffee?",
+    "ko": "커피 좀 드시겠어요?"
+   },
+   {
+    "en": "Paper must be recycled.",
+    "ko": "종이는 재활용되어야 한다."
+   },
+   {
+    "en": "The temperature may drop tonight.",
+    "ko": "오늘 밤에 기온이 떨어질지도 모른다."
+   },
+   {
+    "en": "This car uses less fuel.",
+    "ko": "이 차는 연료를 덜 쓴다."
+   },
+   {
+    "en": "We must reduce waste.",
+    "ko": "우리는 쓰레기를 줄여야 한다."
+   },
+   {
+    "en": "Water can be saved easily.",
+    "ko": "물은 쉽게 아낄 수 있다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "may / might: ~일지도 모른다, ~해도 된다",
+    "explain": "Day 4에서 will, can, should를 배웠습니다. 오늘은 조동사를 더 넓힙니다. may와 might는 확실하지 않은 일을 말할 때 씁니다. '~일지도 모른다'는 뜻이고, might가 may보다 가능성이 조금 더 낮게 들립니다.\nmay는 '~해도 된다'는 허락의 뜻도 있습니다. May I ~?는 '~해도 될까요?'라는 정중한 질문입니다. 조동사이므로 뒤에는 항상 동사원형이 오고, 주어가 he나 she여도 mays처럼 바뀌지 않습니다.",
+    "points": [
+     "may / might + 동사원형 = ~일지도 모른다",
+     "The weather may change tomorrow. / It might snow tonight.",
+     "may = ~해도 된다 (허락): You may leave now.",
+     "May I ~? = ~해도 될까요?: May I use your phone?",
+     "뒤에는 동사원형: may changes (X), might snowed (X)"
+    ],
+    "examples": [
+     {
+      "en": "The weather may change tomorrow.",
+      "ko": "내일은 날씨가 바뀔지도 모른다.",
+      "note": "may + 동사원형 change"
+     },
+     {
+      "en": "It might snow tonight.",
+      "ko": "오늘 밤에 눈이 올지도 모른다.",
+      "note": "might = 가능성이 조금 낮음"
+     },
+     {
+      "en": "May I use your phone?",
+      "ko": "전화기를 써도 될까요?",
+      "note": "May I ~? = 허락 구하기"
+     }
+    ],
+    "words": [
+     {
+      "en": "may",
+      "ko": "~일지도 모른다, ~해도 된다"
+     },
+     {
+      "en": "might",
+      "ko": "~일지도 모른다"
+     },
+     {
+      "en": "change",
+      "ko": "바뀌다"
+     },
+     {
+      "en": "snow",
+      "ko": "눈이 오다"
+     },
+     {
+      "en": "leave",
+      "ko": "떠나다"
+     },
+     {
+      "en": "use",
+      "ko": "쓰다"
+     },
+     {
+      "en": "weather",
+      "ko": "날씨"
+     },
+     {
+      "en": "tomorrow",
+      "ko": "내일"
+     },
+     {
+      "en": "tonight",
+      "ko": "오늘 밤"
+     },
+     {
+      "en": "now",
+      "ko": "지금"
+     },
+     {
+      "en": "phone",
+      "ko": "전화기"
+     },
+     {
+      "en": "your",
+      "ko": "당신의"
+     },
+     {
+      "en": "it",
+      "ko": "(날씨를 말할 때 쓰는 주어)"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "I",
+      "ko": "내가"
+     }
+    ]
+   },
+   {
+    "title": "must / have to: ~해야 한다 (don't have to와 must not)",
+    "explain": "must와 have to는 둘 다 '~해야 한다'는 의무를 말합니다. 주어가 단수이면 has to, 과거는 had to(~해야 했다)입니다. must에는 과거형이 없어서 과거의 의무는 had to로 말합니다.\n부정문은 뜻이 완전히 달라지므로 조심해야 합니다. must not은 '~하면 안 된다'(금지)이고, don't have to는 '~할 필요가 없다'(안 해도 됨)입니다. 토익에서 이 둘을 구별하는 문제가 나옵니다.",
+    "points": [
+     "must / have to + 동사원형 = ~해야 한다",
+     "주어가 단수: She has to work. / 과거: She had to work yesterday.",
+     "must not = ~하면 안 된다 (금지): You must not smoke here.",
+     "don't have to = ~할 필요가 없다: You do not have to come early.",
+     "must not ≠ don't have to (뜻이 전혀 다르다)"
+    ],
+    "examples": [
+     {
+      "en": "We have to protect the earth.",
+      "ko": "우리는 지구를 보호해야 한다.",
+      "note": "have to + 동사원형"
+     },
+     {
+      "en": "You must not smoke here.",
+      "ko": "여기서 담배를 피우면 안 된다.",
+      "note": "must not = 금지"
+     },
+     {
+      "en": "You do not have to come early.",
+      "ko": "일찍 올 필요는 없다.",
+      "note": "don't have to = 필요 없음"
+     }
+    ],
+    "words": [
+     {
+      "en": "must",
+      "ko": "~해야 한다"
+     },
+     {
+      "en": "have to",
+      "ko": "~해야 한다"
+     },
+     {
+      "en": "has to",
+      "ko": "~해야 한다 (단수 주어)"
+     },
+     {
+      "en": "had to",
+      "ko": "~해야 했다"
+     },
+     {
+      "en": "must not",
+      "ko": "~하면 안 된다"
+     },
+     {
+      "en": "do not have to",
+      "ko": "~할 필요가 없다"
+     },
+     {
+      "en": "protect",
+      "ko": "보호하다"
+     },
+     {
+      "en": "smoke",
+      "ko": "담배를 피우다"
+     },
+     {
+      "en": "come",
+      "ko": "오다"
+     },
+     {
+      "en": "work",
+      "ko": "일하다"
+     },
+     {
+      "en": "earth",
+      "ko": "지구"
+     },
+     {
+      "en": "here",
+      "ko": "여기서"
+     },
+     {
+      "en": "early",
+      "ko": "일찍"
+     },
+     {
+      "en": "yesterday",
+      "ko": "어제"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     }
+    ]
+   },
+   {
+    "title": "would like to: ~하고 싶다 (정중한 want)",
+    "explain": "would like는 want(원하다)의 정중한 표현입니다. would like to + 동사원형은 '~하고 싶다', would like + 명사는 '~을 원하다'입니다. 줄여서 I'd like라고 씁니다.\n의문문 Would you like ~?는 '~하시겠어요?', '~을 드릴까요?'라는 권유입니다. 토익 LC Part 2와 이메일 지문에 아주 자주 나옵니다. Day 16에서 배운 것처럼 to 뒤에는 동사원형이 옵니다.",
+    "points": [
+     "would like to + 동사원형 = ~하고 싶다: I would like to visit the island.",
+     "would like + 명사 = ~을 원하다: I would like some coffee.",
+     "줄임말: I would like = I'd like",
+     "Would you like + 명사? = ~을 드릴까요?: Would you like some coffee?",
+     "Would you like to + 동사원형? = ~하시겠어요?"
+    ],
+    "examples": [
+     {
+      "en": "I would like to visit the island.",
+      "ko": "나는 그 섬을 방문하고 싶다.",
+      "note": "would like to + 동사원형"
+     },
+     {
+      "en": "Would you like some coffee?",
+      "ko": "커피 좀 드시겠어요?",
+      "note": "Would you like + 명사?"
+     },
+     {
+      "en": "Would you like to join us?",
+      "ko": "우리와 함께하시겠어요?",
+      "note": "Would you like to + 동사원형?"
+     }
+    ],
+    "words": [
+     {
+      "en": "would like",
+      "ko": "원하다 (정중한 표현)"
+     },
+     {
+      "en": "would like to",
+      "ko": "~하고 싶다"
+     },
+     {
+      "en": "I'd like",
+      "ko": "I would like의 줄임말"
+     },
+     {
+      "en": "want",
+      "ko": "원하다"
+     },
+     {
+      "en": "visit",
+      "ko": "방문하다"
+     },
+     {
+      "en": "join",
+      "ko": "함께하다"
+     },
+     {
+      "en": "island",
+      "ko": "섬"
+     },
+     {
+      "en": "coffee",
+      "ko": "커피"
+     },
+     {
+      "en": "some",
+      "ko": "약간의"
+     },
+     {
+      "en": "us",
+      "ko": "우리와"
+     },
+     {
+      "en": "you",
+      "ko": "당신은"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "조동사 + be + 과거분사: ~되어야 한다, ~될 수 있다",
+    "explain": "Day 15에서 배운 수동태(be + 과거분사)에 조동사를 붙이면 '~되어야 한다', '~될 수 있다'가 됩니다. 조동사 뒤에는 동사원형이 와야 하므로 be동사는 항상 원형 be를 씁니다.\nmust be recycled(재활용되어야 한다), can be saved(아낄 수 있다), should be submitted(제출되어야 한다)처럼 씁니다. 토익 공지문과 규정에 매우 자주 나오는 모양입니다. 조동사 뒤에 is나 been을 넣은 보기는 오답입니다.",
+    "points": [
+     "조동사 + be + 과거분사",
+     "must be recycled = 재활용되어야 한다",
+     "can be saved = 절약될 수 있다",
+     "should be submitted = 제출되어야 한다",
+     "조동사 뒤는 항상 be: must is (X), must been (X), must be (O)"
+    ],
+    "examples": [
+     {
+      "en": "Paper must be recycled.",
+      "ko": "종이는 재활용되어야 한다.",
+      "note": "must + be + p.p."
+     },
+     {
+      "en": "Water can be saved easily.",
+      "ko": "물은 쉽게 아낄 수 있다.",
+      "note": "can + be + p.p."
+     },
+     {
+      "en": "The report should be submitted today.",
+      "ko": "보고서는 오늘 제출되어야 한다.",
+      "note": "should + be + p.p."
+     }
+    ],
+    "words": [
+     {
+      "en": "must",
+      "ko": "~해야 한다"
+     },
+     {
+      "en": "can",
+      "ko": "~할 수 있다"
+     },
+     {
+      "en": "should",
+      "ko": "~해야 한다"
+     },
+     {
+      "en": "be",
+      "ko": "(be동사의 원형)"
+     },
+     {
+      "en": "recycle",
+      "ko": "재활용하다"
+     },
+     {
+      "en": "recycled",
+      "ko": "재활용된"
+     },
+     {
+      "en": "save",
+      "ko": "아끼다"
+     },
+     {
+      "en": "saved",
+      "ko": "절약된"
+     },
+     {
+      "en": "submit",
+      "ko": "제출하다"
+     },
+     {
+      "en": "submitted",
+      "ko": "제출된"
+     },
+     {
+      "en": "paper",
+      "ko": "종이"
+     },
+     {
+      "en": "water",
+      "ko": "물"
+     },
+     {
+      "en": "report",
+      "ko": "보고서"
+     },
+     {
+      "en": "easily",
+      "ko": "쉽게"
+     },
+     {
+      "en": "today",
+      "ko": "오늘"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 3 짧은 대화 2개 (날씨·야외 행사)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. 질문에 직접 답하지 않고 날씨나 일정 같은 사정을 말하는 대답(It might rain 등)을 표시한다. (6분)",
+    "Part 3 짧은 대화 2개를 한 문장씩 끊어 듣는다. 무슨 계획인지, 무엇이 문제인지, 어떻게 바꾸기로 했는지 세 가지만 적는다. (8분)",
+    "대화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: moved indoors → changed the location. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Is the picnic still on for Saturday? — It might rain this weekend.",
+     "ko": "토요일 소풍은 그대로 하나요? — 이번 주말에 비가 올지도 몰라요."
+    },
+    {
+     "en": "Would you like to go for a walk? — I have to finish my work.",
+     "ko": "산책하러 가시겠어요? — 일을 끝내야 해요."
+    },
+    {
+     "en": "Should we cancel the event? — Let's check the weather first.",
+     "ko": "행사를 취소해야 할까요? — 먼저 날씨를 확인해 봅시다."
+    },
+    {
+     "en": "The event has been moved indoors.",
+     "ko": "행사는 실내로 옮겨졌습니다."
+    },
+    {
+     "en": "You don't have to bring anything.",
+     "ko": "아무것도 가져오실 필요 없습니다."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "날씨",
+   "answer": "weather"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "바람",
+   "answer": "wind"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "하늘",
+   "answer": "sky"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "산",
+   "answer": "mountain"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "숲",
+   "answer": "forest"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "섬",
+   "answer": "island"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "동물",
+   "answer": "animal"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "세계",
+   "answer": "world"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "계절, 철",
+   "answer": "season"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "겨울",
+   "answer": "winter"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "환경",
+   "answer": "environment"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "오염",
+   "answer": "pollution"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "재활용하다",
+   "answer": "recycle"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "전기",
+   "answer": "electricity"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "줄이다",
+   "answer": "reduce"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "기온, 온도",
+   "answer": "temperature"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "요리사",
+   "answer": "chef",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "음료",
+   "answer": "beverage",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "The weather may ____ tomorrow.",
+   "choices": [
+    "A changes",
+    "B changed",
+    "C change",
+    "D changing"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "It ____ snow tonight.",
+   "choices": [
+    "A might",
+    "B has",
+    "C is",
+    "D does"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "We have ____ protect the earth.",
+   "choices": [
+    "A for",
+    "B to",
+    "C at",
+    "D on"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "She ____ to work late yesterday.",
+   "choices": [
+    "A has",
+    "B have",
+    "C must",
+    "D had"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "You do not ____ to come early.",
+   "choices": [
+    "A must",
+    "B have",
+    "C should",
+    "D be"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "You must ____ smoke here.",
+   "choices": [
+    "A no",
+    "B none",
+    "C don't",
+    "D not"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "I would like ____ the island.",
+   "choices": [
+    "A to visit",
+    "B visit",
+    "C visiting",
+    "D visited"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "____ you like some coffee?",
+   "choices": [
+    "A Are",
+    "B Have",
+    "C Would",
+    "D Did"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "Paper must ____ recycled.",
+   "choices": [
+    "A is",
+    "B been",
+    "C be",
+    "D being"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "We are ____ about the trip.",
+   "choices": [
+    "A excited",
+    "B exciting",
+    "C excite",
+    "D excites"
+   ],
+   "answer": "A",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "오늘 밤에 눈이 올지도 모른다.",
+   "answer": "It might snow tonight."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "겨울에는 춥다.",
+   "answer": "It is cold in winter."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "나는 그 섬을 방문하고 싶다.",
+   "answer": "I would like to visit the island."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "우리는 환경을 보호해야 한다.",
+   "answer": "We must protect the environment."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "여기서 담배를 피우면 안 된다.",
+   "answer": "You must not smoke here."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "커피 좀 드시겠어요?",
+   "answer": "Would you like some coffee?"
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "종이는 재활용되어야 한다.",
+   "answer": "Paper must be recycled."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "음식이 맛있었다.",
+   "answer": "The food was delicious.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Is the picnic still on for Saturday?",
+   "choices": [
+    "A By the river.",
+    "B Yes, I would.",
+    "C It might rain this weekend.",
+    "D In winter."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Would you like to go for a walk?",
+   "choices": [
+    "A I have to finish my work.",
+    "B It was sunny.",
+    "C At the beach yesterday.",
+    "D Paper and bottles."
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "The event has been ____ indoors.",
+   "choices": [
+    "A move",
+    "B moving",
+    "C moves",
+    "D moved"
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "You don't have to ____ anything.",
+   "choices": [
+    "A brought",
+    "B bring",
+    "C bringing",
+    "D brings"
+   ],
+   "answer": "B",
+   "lc": true
+  }
+ ]
+}
