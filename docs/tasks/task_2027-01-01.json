@@ -1,0 +1,1178 @@
+{
+ "date": "2027-01-01",
+ "day": 20,
+ "study": {
+  "words_basic": [
+   {
+    "en": "occur",
+    "ko": "발생하다",
+    "ex": "The accident occurred last night.",
+    "ex_ko": "그 사고는 어젯밤에 발생했다."
+   },
+   {
+    "en": "exist",
+    "ko": "존재하다",
+    "ex": "The problem still exists.",
+    "ex_ko": "그 문제는 아직 존재한다."
+   },
+   {
+    "en": "appear",
+    "ko": "나타나다",
+    "ex": "His name appeared in the newspaper.",
+    "ex_ko": "그의 이름이 신문에 나왔다."
+   },
+   {
+    "en": "disappear",
+    "ko": "사라지다",
+    "ex": "The file disappeared from my computer.",
+    "ex_ko": "그 파일이 내 컴퓨터에서 사라졌다."
+   },
+   {
+    "en": "remain",
+    "ko": "그대로 있다, 남다",
+    "ex": "Prices remained the same.",
+    "ex_ko": "가격은 그대로였다."
+   },
+   {
+    "en": "depend",
+    "ko": "~에 달려 있다",
+    "ex": "It depends on the weather.",
+    "ex_ko": "그것은 날씨에 달려 있다."
+   },
+   {
+    "en": "belong",
+    "ko": "~의 것이다, 속하다",
+    "ex": "This bag belongs to me.",
+    "ex_ko": "이 가방은 내 것이다."
+   },
+   {
+    "en": "raise",
+    "ko": "올리다",
+    "ex": "The company raised its prices.",
+    "ex_ko": "그 회사는 가격을 올렸다."
+   },
+   {
+    "en": "lie",
+    "ko": "눕다, 놓여 있다",
+    "ex": "He is lying on the bed.",
+    "ex_ko": "그는 침대에 누워 있다."
+   },
+   {
+    "en": "lay",
+    "ko": "놓다, 두다",
+    "ex": "She laid the book on the desk.",
+    "ex_ko": "그녀는 책을 책상 위에 놓았다."
+   },
+   {
+    "en": "die",
+    "ko": "죽다, (배터리가) 다 되다",
+    "ex": "The battery died this morning.",
+    "ex_ko": "오늘 아침에 배터리가 다 됐다."
+   },
+   {
+    "en": "marry",
+    "ko": "~와 결혼하다",
+    "ex": "She married a journalist.",
+    "ex_ko": "그녀는 기자와 결혼했다."
+   },
+   {
+    "en": "mention",
+    "ko": "언급하다",
+    "ex": "He mentioned the meeting.",
+    "ex_ko": "그는 그 회의를 언급했다."
+   },
+   {
+    "en": "describe",
+    "ko": "설명하다, 묘사하다",
+    "ex": "Please describe the problem.",
+    "ex_ko": "그 문제를 설명해 주세요."
+   },
+   {
+    "en": "accept",
+    "ko": "받아들이다",
+    "ex": "We accept credit cards.",
+    "ex_ko": "저희는 신용카드를 받습니다."
+   },
+   {
+    "en": "refuse",
+    "ko": "거절하다",
+    "ex": "He refused the offer.",
+    "ex_ko": "그는 그 제안을 거절했다."
+   },
+   {
+    "en": "allow",
+    "ko": "허락하다",
+    "ex": "Smoking is not allowed here.",
+    "ex_ko": "여기서는 흡연이 허락되지 않는다."
+   },
+   {
+    "en": "invite",
+    "ko": "초대하다",
+    "ex": "They invited me to the party.",
+    "ex_ko": "그들은 나를 파티에 초대했다."
+   },
+   {
+    "en": "introduce",
+    "ko": "소개하다",
+    "ex": "Let me introduce my colleague.",
+    "ex_ko": "제 동료를 소개하겠습니다."
+   },
+   {
+    "en": "notice",
+    "ko": "알아차리다",
+    "ex": "I noticed a mistake.",
+    "ex_ko": "나는 실수를 하나 알아차렸다."
+   },
+   {
+    "en": "compare",
+    "ko": "비교하다",
+    "ex": "Compare the two prices.",
+    "ex_ko": "두 가격을 비교하세요."
+   },
+   {
+    "en": "cause",
+    "ko": "일으키다, 원인이 되다",
+    "ex": "The rain caused a delay.",
+    "ex_ko": "비 때문에 지연이 생겼다."
+   },
+   {
+    "en": "remove",
+    "ko": "치우다, 벗다",
+    "ex": "Please remove your shoes.",
+    "ex_ko": "신발을 벗어 주세요."
+   },
+   {
+    "en": "collect",
+    "ko": "모으다",
+    "ex": "We collect customer feedback.",
+    "ex_ko": "우리는 고객 의견을 모은다."
+   },
+   {
+    "en": "cover",
+    "ko": "다루다, 덮다",
+    "ex": "The article covers the new policy.",
+    "ex_ko": "그 기사는 새 정책을 다룬다."
+   },
+   {
+    "en": "fit",
+    "ko": "(크기가) 맞다",
+    "ex": "These shoes fit me well.",
+    "ex_ko": "이 신발은 나에게 잘 맞는다."
+   },
+   {
+    "en": "match",
+    "ko": "어울리다, 일치하다",
+    "ex": "The color matches the wall.",
+    "ex_ko": "그 색은 벽과 어울린다."
+   },
+   {
+    "en": "suit",
+    "ko": "(조건이) 맞다, 어울리다",
+    "ex": "This job suits you.",
+    "ex_ko": "이 일은 당신에게 맞는다."
+   },
+   {
+    "en": "seem",
+    "ko": "~처럼 보이다",
+    "ex": "The plan seems good.",
+    "ex_ko": "그 계획은 좋아 보인다."
+   },
+   {
+    "en": "succeed",
+    "ko": "성공하다",
+    "ex": "The new product succeeded.",
+    "ex_ko": "그 신제품은 성공했다."
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "publish",
+    "ko": "출판하다",
+    "ex": "The book was published last year.",
+    "ex_ko": "그 책은 작년에 출판되었다."
+   },
+   {
+    "en": "publication",
+    "ko": "출판, 출판물",
+    "ex": "The publication date has changed.",
+    "ex_ko": "출판 날짜가 바뀌었다."
+   },
+   {
+    "en": "article",
+    "ko": "기사",
+    "ex": "I read an article about the merger.",
+    "ex_ko": "나는 그 합병에 관한 기사를 읽었다."
+   },
+   {
+    "en": "editor",
+    "ko": "편집자",
+    "ex": "She is the editor of the magazine.",
+    "ex_ko": "그녀는 그 잡지의 편집자다."
+   },
+   {
+    "en": "journalist",
+    "ko": "기자, 언론인",
+    "ex": "The journalist asked many questions.",
+    "ex_ko": "그 기자는 질문을 많이 했다."
+   },
+   {
+    "en": "magazine",
+    "ko": "잡지",
+    "ex": "I subscribe to a monthly magazine.",
+    "ex_ko": "나는 월간 잡지를 구독한다."
+   },
+   {
+    "en": "newspaper",
+    "ko": "신문",
+    "ex": "He reads the newspaper every morning.",
+    "ex_ko": "그는 매일 아침 신문을 읽는다."
+   },
+   {
+    "en": "subscribe",
+    "ko": "구독하다",
+    "ex": "Subscribe to our newsletter.",
+    "ex_ko": "저희 소식지를 구독하세요."
+   },
+   {
+    "en": "subscription",
+    "ko": "구독",
+    "ex": "My subscription expires next month.",
+    "ex_ko": "내 구독은 다음 달에 만료된다."
+   },
+   {
+    "en": "issue",
+    "ko": "(잡지의) 호, 문제",
+    "ex": "The new issue arrives on Friday.",
+    "ex_ko": "새 호는 금요일에 도착한다."
+   },
+   {
+    "en": "edition",
+    "ko": "판",
+    "ex": "This is the second edition.",
+    "ex_ko": "이것은 제2판이다."
+   },
+   {
+    "en": "broadcast",
+    "ko": "방송하다",
+    "ex": "The news is broadcast at nine.",
+    "ex_ko": "뉴스는 9시에 방송된다."
+   },
+   {
+    "en": "announce",
+    "ko": "발표하다",
+    "ex": "The company announced a new plan.",
+    "ex_ko": "그 회사는 새 계획을 발표했다."
+   },
+   {
+    "en": "announcement",
+    "ko": "발표, 공지",
+    "ex": "I have an important announcement.",
+    "ex_ko": "중요한 공지가 있습니다."
+   },
+   {
+    "en": "media",
+    "ko": "언론 매체",
+    "ex": "The event attracted media attention.",
+    "ex_ko": "그 행사는 언론의 관심을 끌었다."
+   },
+   {
+    "en": "headline",
+    "ko": "기사 제목",
+    "ex": "I only read the headlines.",
+    "ex_ko": "나는 기사 제목만 읽는다."
+   },
+   {
+    "en": "publisher",
+    "ko": "출판사",
+    "ex": "The publisher contacted the author.",
+    "ex_ko": "출판사가 저자에게 연락했다."
+   },
+   {
+    "en": "author",
+    "ko": "저자",
+    "ex": "The author will sign books today.",
+    "ex_ko": "저자가 오늘 책에 서명해 줄 것이다."
+   },
+   {
+    "en": "release",
+    "ko": "공개하다, 출시하다",
+    "ex": "The report was released yesterday.",
+    "ex_ko": "그 보고서는 어제 공개되었다."
+   },
+   {
+    "en": "reporter",
+    "ko": "기자",
+    "ex": "A reporter is waiting for you.",
+    "ex_ko": "기자가 당신을 기다리고 있다."
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The accident occurred last night.",
+    "ko": "그 사고는 어젯밤에 발생했다."
+   },
+   {
+    "en": "Prices remained the same.",
+    "ko": "가격은 그대로였다."
+   },
+   {
+    "en": "It depends on the weather.",
+    "ko": "그것은 날씨에 달려 있다."
+   },
+   {
+    "en": "This bag belongs to me.",
+    "ko": "이 가방은 내 것이다."
+   },
+   {
+    "en": "The company raised its prices.",
+    "ko": "그 회사는 가격을 올렸다."
+   },
+   {
+    "en": "Prices rose last year.",
+    "ko": "작년에 가격이 올랐다."
+   },
+   {
+    "en": "We discussed the problem.",
+    "ko": "우리는 그 문제를 논의했다."
+   },
+   {
+    "en": "He arrived at the office early.",
+    "ko": "그는 사무실에 일찍 도착했다."
+   },
+   {
+    "en": "I am waiting for the bus.",
+    "ko": "나는 버스를 기다리고 있다."
+   },
+   {
+    "en": "Please contact the editor.",
+    "ko": "편집자에게 연락해 주세요."
+   },
+   {
+    "en": "She attended the meeting.",
+    "ko": "그녀는 그 회의에 참석했다."
+   },
+   {
+    "en": "The book was published last year.",
+    "ko": "그 책은 작년에 출판되었다."
+   },
+   {
+    "en": "The company announced a new plan.",
+    "ko": "그 회사는 새 계획을 발표했다."
+   },
+   {
+    "en": "I subscribe to a monthly magazine.",
+    "ko": "나는 월간 잡지를 구독한다."
+   },
+   {
+    "en": "A reporter is waiting for you.",
+    "ko": "기자가 당신을 기다리고 있다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "자동사와 타동사: 목적어가 필요한가",
+    "explain": "동사는 두 종류로 나뉩니다. 타동사는 뒤에 목적어(~을/를)가 반드시 있어야 하는 동사이고, 자동사는 목적어 없이 혼자서 뜻이 완성되는 동사입니다.\nThe company raised its prices에서 raise(올리다)는 타동사라 its prices라는 목적어가 필요합니다. The accident occurred에서 occur(발생하다)는 자동사라 목적어 없이 끝납니다. Day 15에서 빈칸 뒤에 목적어가 있는지로 능동과 수동을 가렸는데, 그 판단의 바탕이 바로 이 구별입니다.",
+    "points": [
+     "타동사 + 목적어: raise prices, announce a plan, publish a book",
+     "자동사는 목적어 없이 끝난다: The accident occurred.",
+     "자동사 뒤에는 부사나 전치사구가 온다: occurred last night",
+     "대표 자동사: occur, happen, arrive, rise, remain, exist, appear",
+     "대표 타동사: raise, announce, publish, discuss, accept, remove"
+    ],
+    "examples": [
+     {
+      "en": "The company raised its prices.",
+      "ko": "그 회사는 가격을 올렸다.",
+      "note": "타동사 raise + 목적어"
+     },
+     {
+      "en": "The accident occurred last night.",
+      "ko": "그 사고는 어젯밤에 발생했다.",
+      "note": "자동사 occur, 목적어 없음"
+     },
+     {
+      "en": "Prices remained the same.",
+      "ko": "가격은 그대로였다.",
+      "note": "자동사 remain"
+     }
+    ],
+    "words": [
+     {
+      "en": "raise",
+      "ko": "올리다"
+     },
+     {
+      "en": "raised",
+      "ko": "올렸다"
+     },
+     {
+      "en": "occur",
+      "ko": "발생하다"
+     },
+     {
+      "en": "occurred",
+      "ko": "발생했다"
+     },
+     {
+      "en": "remain",
+      "ko": "그대로 있다"
+     },
+     {
+      "en": "remained",
+      "ko": "그대로였다"
+     },
+     {
+      "en": "happen",
+      "ko": "일어나다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "rise",
+      "ko": "오르다"
+     },
+     {
+      "en": "exist",
+      "ko": "존재하다"
+     },
+     {
+      "en": "appear",
+      "ko": "나타나다"
+     },
+     {
+      "en": "announce",
+      "ko": "발표하다"
+     },
+     {
+      "en": "publish",
+      "ko": "출판하다"
+     },
+     {
+      "en": "discuss",
+      "ko": "논의하다"
+     },
+     {
+      "en": "accept",
+      "ko": "받아들이다"
+     },
+     {
+      "en": "remove",
+      "ko": "치우다"
+     },
+     {
+      "en": "company",
+      "ko": "회사"
+     },
+     {
+      "en": "prices",
+      "ko": "가격"
+     },
+     {
+      "en": "accident",
+      "ko": "사고"
+     },
+     {
+      "en": "last night",
+      "ko": "어젯밤"
+     },
+     {
+      "en": "the same",
+      "ko": "같은, 그대로"
+     }
+    ]
+   },
+   {
+    "title": "전치사를 쓰지 않는 타동사: discuss / attend / contact / reach",
+    "explain": "우리말로는 '~에 대해 논의하다', '~에 참석하다', '~에게 연락하다'처럼 조사가 붙어서 영어에서도 전치사를 넣고 싶어집니다. 하지만 discuss, attend, contact, reach, enter, mention, marry는 타동사라서 전치사 없이 바로 목적어가 옵니다.\n토익 Part 5의 단골 함정입니다. discuss about, attend at, contact to, reach to, enter into the room, marry with는 모두 틀린 표현입니다.",
+    "points": [
+     "discuss the problem (O) / discuss about the problem (X)",
+     "attend the meeting (O) / attend at the meeting (X)",
+     "contact the editor (O) / contact to the editor (X)",
+     "reach the top (O) / enter the room (O) / mention the meeting (O)",
+     "marry a journalist (O) / marry with a journalist (X)"
+    ],
+    "examples": [
+     {
+      "en": "We discussed the problem.",
+      "ko": "우리는 그 문제를 논의했다.",
+      "note": "discuss + 바로 목적어"
+     },
+     {
+      "en": "She attended the meeting.",
+      "ko": "그녀는 그 회의에 참석했다.",
+      "note": "attend + 바로 목적어"
+     },
+     {
+      "en": "Please contact the editor.",
+      "ko": "편집자에게 연락해 주세요.",
+      "note": "contact + 바로 목적어"
+     }
+    ],
+    "words": [
+     {
+      "en": "discuss",
+      "ko": "~에 대해 논의하다"
+     },
+     {
+      "en": "discussed",
+      "ko": "논의했다"
+     },
+     {
+      "en": "attend",
+      "ko": "~에 참석하다"
+     },
+     {
+      "en": "attended",
+      "ko": "참석했다"
+     },
+     {
+      "en": "contact",
+      "ko": "~에게 연락하다"
+     },
+     {
+      "en": "reach",
+      "ko": "~에 도달하다"
+     },
+     {
+      "en": "enter",
+      "ko": "~에 들어가다"
+     },
+     {
+      "en": "mention",
+      "ko": "~을 언급하다"
+     },
+     {
+      "en": "marry",
+      "ko": "~와 결혼하다"
+     },
+     {
+      "en": "about",
+      "ko": "~에 대해"
+     },
+     {
+      "en": "problem",
+      "ko": "문제"
+     },
+     {
+      "en": "meeting",
+      "ko": "회의"
+     },
+     {
+      "en": "editor",
+      "ko": "편집자"
+     },
+     {
+      "en": "top",
+      "ko": "정상"
+     },
+     {
+      "en": "room",
+      "ko": "방"
+     },
+     {
+      "en": "journalist",
+      "ko": "기자"
+     },
+     {
+      "en": "please",
+      "ko": "~해 주세요"
+     },
+     {
+      "en": "we",
+      "ko": "우리는"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     }
+    ]
+   },
+   {
+    "title": "전치사와 짝을 이루는 자동사: arrive at / wait for / depend on",
+    "explain": "자동사는 목적어를 바로 받지 못하므로, 뒤에 명사를 쓰려면 전치사가 필요합니다. 이때 동사마다 짝이 되는 전치사가 정해져 있어서 통째로 외워야 합니다.\narrive at(~에 도착하다), wait for(~을 기다리다), depend on(~에 달려 있다), belong to(~의 것이다), subscribe to(~을 구독하다), listen to(~을 듣다), look at(~을 보다), respond to(~에 답하다)가 토익에 자주 나옵니다. 빈칸이 전치사 자리이면 앞의 동사를 보고 고르세요.",
+    "points": [
+     "arrive at + 장소: He arrived at the office early.",
+     "wait for: I am waiting for the bus.",
+     "depend on: It depends on the weather.",
+     "belong to / subscribe to / listen to / respond to",
+     "look at(~을 보다), look for(~을 찾다), apply for(~에 지원하다)"
+    ],
+    "examples": [
+     {
+      "en": "He arrived at the office early.",
+      "ko": "그는 사무실에 일찍 도착했다.",
+      "note": "arrive + at"
+     },
+     {
+      "en": "I am waiting for the bus.",
+      "ko": "나는 버스를 기다리고 있다.",
+      "note": "wait + for"
+     },
+     {
+      "en": "It depends on the weather.",
+      "ko": "그것은 날씨에 달려 있다.",
+      "note": "depend + on"
+     }
+    ],
+    "words": [
+     {
+      "en": "arrive at",
+      "ko": "~에 도착하다"
+     },
+     {
+      "en": "wait for",
+      "ko": "~을 기다리다"
+     },
+     {
+      "en": "depend on",
+      "ko": "~에 달려 있다"
+     },
+     {
+      "en": "belong to",
+      "ko": "~의 것이다"
+     },
+     {
+      "en": "subscribe to",
+      "ko": "~을 구독하다"
+     },
+     {
+      "en": "listen to",
+      "ko": "~을 듣다"
+     },
+     {
+      "en": "respond to",
+      "ko": "~에 답하다"
+     },
+     {
+      "en": "look at",
+      "ko": "~을 보다"
+     },
+     {
+      "en": "look for",
+      "ko": "~을 찾다"
+     },
+     {
+      "en": "apply for",
+      "ko": "~에 지원하다"
+     },
+     {
+      "en": "arrived",
+      "ko": "도착했다"
+     },
+     {
+      "en": "waiting",
+      "ko": "기다리는 중"
+     },
+     {
+      "en": "depends",
+      "ko": "달려 있다 (단수 주어)"
+     },
+     {
+      "en": "office",
+      "ko": "사무실"
+     },
+     {
+      "en": "bus",
+      "ko": "버스"
+     },
+     {
+      "en": "weather",
+      "ko": "날씨"
+     },
+     {
+      "en": "early",
+      "ko": "일찍"
+     },
+     {
+      "en": "it",
+      "ko": "그것은"
+     },
+     {
+      "en": "he",
+      "ko": "그는"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "자동사는 수동태가 없다 + rise와 raise",
+    "explain": "수동태는 목적어를 주어로 올려서 만드는 문장입니다. 그런데 자동사는 목적어가 없으므로 수동태를 만들 수 없습니다. '사고가 발생되었다'라는 우리말 때문에 was occurred라고 쓰기 쉽지만 틀린 표현입니다. The accident occurred가 맞습니다.\nrise와 raise도 함께 정리합니다. rise(오르다)는 자동사로 스스로 오르는 것이고, raise(올리다)는 타동사로 무엇을 올리는 것입니다. 과거형은 rise – rose, raise – raised입니다.",
+    "points": [
+     "자동사는 수동태 불가: was occurred (X), was happened (X), was arrived (X)",
+     "The accident occurred. / What happened? / The issue arrives on Friday.",
+     "rise(오르다, 자동사) – rose – risen: Prices rose last year.",
+     "raise(올리다, 타동사) – raised – raised: The company raised its prices.",
+     "빈칸 뒤에 목적어가 있으면 raise, 없으면 rise"
+    ],
+    "examples": [
+     {
+      "en": "Prices rose last year.",
+      "ko": "작년에 가격이 올랐다.",
+      "note": "자동사 rise의 과거형, 목적어 없음"
+     },
+     {
+      "en": "The company raised its prices.",
+      "ko": "그 회사는 가격을 올렸다.",
+      "note": "타동사 raise + 목적어"
+     },
+     {
+      "en": "The new issue arrives on Friday.",
+      "ko": "새 호는 금요일에 도착한다.",
+      "note": "arrive는 수동태로 쓰지 않는다"
+     }
+    ],
+    "words": [
+     {
+      "en": "rise",
+      "ko": "오르다"
+     },
+     {
+      "en": "rose",
+      "ko": "올랐다 (rise의 과거형)"
+     },
+     {
+      "en": "risen",
+      "ko": "rise의 과거분사"
+     },
+     {
+      "en": "raise",
+      "ko": "올리다"
+     },
+     {
+      "en": "raised",
+      "ko": "올렸다"
+     },
+     {
+      "en": "occur",
+      "ko": "발생하다"
+     },
+     {
+      "en": "occurred",
+      "ko": "발생했다"
+     },
+     {
+      "en": "happen",
+      "ko": "일어나다"
+     },
+     {
+      "en": "happened",
+      "ko": "일어났다"
+     },
+     {
+      "en": "arrive",
+      "ko": "도착하다"
+     },
+     {
+      "en": "arrives",
+      "ko": "도착한다 (단수 주어)"
+     },
+     {
+      "en": "prices",
+      "ko": "가격"
+     },
+     {
+      "en": "company",
+      "ko": "회사"
+     },
+     {
+      "en": "accident",
+      "ko": "사고"
+     },
+     {
+      "en": "issue",
+      "ko": "(잡지의) 호"
+     },
+     {
+      "en": "last year",
+      "ko": "작년"
+     },
+     {
+      "en": "on Friday",
+      "ko": "금요일에"
+     },
+     {
+      "en": "what",
+      "ko": "무엇이"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 + Part 4 짧은 담화 2개 (뉴스·방송)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. Yes / No 대신 '아직 검토 중이다', '하루 종일 회의였다'처럼 사정을 말하는 대답을 표시한다. (6분)",
+    "Part 4 짧은 담화 2개를 한 문장씩 끊어 듣는다. 어떤 방송인지, 무슨 소식인지, 다음에 무엇이 나오는지 세 가지만 적는다. (8분)",
+    "담화 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: stay tuned → keep listening. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "When will the article be published? — The editor is still reviewing it.",
+     "ko": "그 기사는 언제 실리나요? — 편집자가 아직 검토하고 있어요."
+    },
+    {
+     "en": "Did you read today's newspaper? — I've been in meetings all day.",
+     "ko": "오늘 신문 읽었나요? — 하루 종일 회의였어요."
+    },
+    {
+     "en": "Who announced the merger? — It was on the news this morning.",
+     "ko": "누가 합병을 발표했나요? — 오늘 아침 뉴스에 나왔어요."
+    },
+    {
+     "en": "And now for the local news.",
+     "ko": "이제 지역 소식입니다."
+    },
+    {
+     "en": "Stay tuned for the weather report.",
+     "ko": "일기 예보가 이어지니 채널을 고정해 주세요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "발생하다",
+   "answer": "occur"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "나타나다",
+   "answer": "appear"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "사라지다",
+   "answer": "disappear"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "~에 달려 있다",
+   "answer": "depend"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "올리다",
+   "answer": "raise"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "받아들이다",
+   "answer": "accept"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "거절하다",
+   "answer": "refuse"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "초대하다",
+   "answer": "invite"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "소개하다",
+   "answer": "introduce"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "비교하다",
+   "answer": "compare"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "출판하다",
+   "answer": "publish"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "기사",
+   "answer": "article"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "편집자",
+   "answer": "editor"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "구독하다",
+   "answer": "subscribe"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "발표하다",
+   "answer": "announce"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "저자",
+   "answer": "author"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "환경",
+   "answer": "environment",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "전기",
+   "answer": "electricity",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "We ____ the problem.",
+   "choices": [
+    "A discussed about",
+    "B discussed",
+    "C talked",
+    "D discussed on"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "She ____ the meeting.",
+   "choices": [
+    "A attended",
+    "B attended to",
+    "C attended at",
+    "D went"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "He arrived ____ the office early.",
+   "choices": [
+    "A to",
+    "B on",
+    "C at",
+    "D for"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "I am waiting ____ the bus.",
+   "choices": [
+    "A to",
+    "B at",
+    "C on",
+    "D for"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "It depends ____ the weather.",
+   "choices": [
+    "A on",
+    "B in",
+    "C to",
+    "D for"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "This bag belongs ____ me.",
+   "choices": [
+    "A for",
+    "B to",
+    "C of",
+    "D with"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "The accident ____ last night.",
+   "choices": [
+    "A was occurred",
+    "B occurring",
+    "C occurred",
+    "D occur"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "The company ____ its prices.",
+   "choices": [
+    "A rose",
+    "B risen",
+    "C rise",
+    "D raised"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "Prices ____ last year.",
+   "choices": [
+    "A raised",
+    "B rose",
+    "C were risen",
+    "D raise"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "The report should ____ submitted today.",
+   "choices": [
+    "A be",
+    "B is",
+    "C been",
+    "D being"
+   ],
+   "answer": "A",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "그 사고는 어젯밤에 발생했다.",
+   "answer": "The accident occurred last night."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "그것은 날씨에 달려 있다.",
+   "answer": "It depends on the weather."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "이 가방은 내 것이다.",
+   "answer": "This bag belongs to me."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "우리는 그 문제를 논의했다.",
+   "answer": "We discussed the problem."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "그는 사무실에 일찍 도착했다.",
+   "answer": "He arrived at the office early."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "나는 버스를 기다리고 있다.",
+   "answer": "I am waiting for the bus."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "그 책은 작년에 출판되었다.",
+   "answer": "The book was published last year."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "여기서 담배를 피우면 안 된다.",
+   "answer": "You must not smoke here.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "When will the article be published?",
+   "choices": [
+    "A In the magazine.",
+    "B The editor is still reviewing it.",
+    "C A monthly subscription.",
+    "D Yes, I read it."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "Did you read today's newspaper?",
+   "choices": [
+    "A At nine o'clock.",
+    "B A monthly magazine.",
+    "C On Friday.",
+    "D I've been in meetings all day."
+   ],
+   "answer": "D",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Stay ____ for the weather report.",
+   "choices": [
+    "A tuned",
+    "B turned",
+    "C tune",
+    "D tunes"
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "And now ____ the local news.",
+   "choices": [
+    "A at",
+    "B to",
+    "C for",
+    "D of"
+   ],
+   "answer": "C",
+   "lc": true
+  }
+ ]
+}
