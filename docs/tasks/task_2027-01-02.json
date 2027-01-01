@@ -1,0 +1,1166 @@
+{
+ "date": "2027-01-02",
+ "day": 21,
+ "study": {
+  "words_basic": [
+   {
+    "en": "school",
+    "ko": "학교",
+    "ex": "The school is near my house.",
+    "ex_ko": "학교는 우리 집 근처에 있다."
+   },
+   {
+    "en": "student",
+    "ko": "학생",
+    "ex": "She is a good student.",
+    "ex_ko": "그녀는 좋은 학생이다."
+   },
+   {
+    "en": "teacher",
+    "ko": "선생님",
+    "ex": "My teacher was very kind.",
+    "ex_ko": "내 선생님은 아주 친절했다."
+   },
+   {
+    "en": "class",
+    "ko": "수업, 반",
+    "ex": "The class starts at nine.",
+    "ex_ko": "수업은 9시에 시작한다."
+   },
+   {
+    "en": "classroom",
+    "ko": "교실",
+    "ex": "The classroom is on the second floor.",
+    "ex_ko": "교실은 2층에 있다."
+   },
+   {
+    "en": "lesson",
+    "ko": "강습, 교습",
+    "ex": "I take a piano lesson every week.",
+    "ex_ko": "나는 매주 피아노 강습을 받는다."
+   },
+   {
+    "en": "homework",
+    "ko": "숙제",
+    "ex": "I finished my homework.",
+    "ex_ko": "나는 숙제를 끝냈다."
+   },
+   {
+    "en": "exam",
+    "ko": "시험",
+    "ex": "The exam was very difficult.",
+    "ex_ko": "그 시험은 아주 어려웠다."
+   },
+   {
+    "en": "grade",
+    "ko": "성적, 학년",
+    "ex": "He got a good grade.",
+    "ex_ko": "그는 좋은 성적을 받았다."
+   },
+   {
+    "en": "notebook",
+    "ko": "공책",
+    "ex": "Write it in your notebook.",
+    "ex_ko": "그것을 공책에 적으세요."
+   },
+   {
+    "en": "pencil",
+    "ko": "연필",
+    "ex": "May I borrow a pencil?",
+    "ex_ko": "연필 좀 빌려도 될까요?"
+   },
+   {
+    "en": "language",
+    "ko": "언어",
+    "ex": "She speaks three languages.",
+    "ex_ko": "그녀는 세 가지 언어를 말한다."
+   },
+   {
+    "en": "English",
+    "ko": "영어",
+    "ex": "I study English every day.",
+    "ex_ko": "나는 매일 영어를 공부한다."
+   },
+   {
+    "en": "science",
+    "ko": "과학",
+    "ex": "He teaches science.",
+    "ex_ko": "그는 과학을 가르친다."
+   },
+   {
+    "en": "history",
+    "ko": "역사",
+    "ex": "I am interested in history.",
+    "ex_ko": "나는 역사에 관심이 있다."
+   },
+   {
+    "en": "art",
+    "ko": "미술, 예술",
+    "ex": "I enjoy looking at art.",
+    "ex_ko": "나는 미술 작품 보는 것을 즐긴다."
+   },
+   {
+    "en": "college",
+    "ko": "대학",
+    "ex": "My son is in college.",
+    "ex_ko": "내 아들은 대학에 다닌다."
+   },
+   {
+    "en": "university",
+    "ko": "대학교",
+    "ex": "He studied law at a university.",
+    "ex_ko": "그는 대학교에서 법을 공부했다."
+   },
+   {
+    "en": "library",
+    "ko": "도서관",
+    "ex": "The library closes at six.",
+    "ex_ko": "도서관은 6시에 닫는다."
+   },
+   {
+    "en": "subject",
+    "ko": "과목, 주제",
+    "ex": "What is your favorite subject?",
+    "ex_ko": "가장 좋아하는 과목이 무엇인가요?"
+   },
+   {
+    "en": "pass",
+    "ko": "합격하다, 통과하다",
+    "ex": "She passed the test easily.",
+    "ex_ko": "그녀는 시험에 쉽게 합격했다."
+   },
+   {
+    "en": "fail",
+    "ko": "떨어지다, 실패하다",
+    "ex": "He failed the driving test.",
+    "ex_ko": "그는 운전면허 시험에 떨어졌다."
+   },
+   {
+    "en": "spell",
+    "ko": "철자를 말하다",
+    "ex": "How do you spell your name?",
+    "ex_ko": "이름의 철자가 어떻게 되나요?"
+   },
+   {
+    "en": "repeat",
+    "ko": "반복하다, 다시 말하다",
+    "ex": "Please repeat the question.",
+    "ex_ko": "질문을 다시 말해 주세요."
+   },
+   {
+    "en": "memorize",
+    "ko": "외우다",
+    "ex": "I memorize ten words a day.",
+    "ex_ko": "나는 하루에 단어 열 개를 외운다."
+   },
+   {
+    "en": "smart",
+    "ko": "똑똑한",
+    "ex": "She is a smart manager.",
+    "ex_ko": "그녀는 똑똑한 관리자다."
+   },
+   {
+    "en": "fact",
+    "ko": "사실",
+    "ex": "This is an important fact.",
+    "ex_ko": "이것은 중요한 사실이다."
+   },
+   {
+    "en": "rule",
+    "ko": "규칙",
+    "ex": "Please follow the rules.",
+    "ex_ko": "규칙을 따라 주세요."
+   },
+   {
+    "en": "point",
+    "ko": "요점, 점",
+    "ex": "That is a good point.",
+    "ex_ko": "그것은 좋은 지적이다."
+   },
+   {
+    "en": "level",
+    "ko": "수준",
+    "ex": "What is your English level?",
+    "ex_ko": "당신의 영어 수준은 어느 정도인가요?"
+   }
+  ],
+  "words_noraengi": [
+   {
+    "en": "seminar",
+    "ko": "세미나",
+    "ex": "The seminar was canceled.",
+    "ex_ko": "그 세미나는 취소되었다."
+   },
+   {
+    "en": "workshop",
+    "ko": "연수회, 워크숍",
+    "ex": "I attended a writing workshop.",
+    "ex_ko": "나는 글쓰기 워크숍에 참석했다."
+   },
+   {
+    "en": "lecture",
+    "ko": "강의",
+    "ex": "The lecture was very interesting.",
+    "ex_ko": "그 강의는 아주 흥미로웠다."
+   },
+   {
+    "en": "course",
+    "ko": "강좌, 과정",
+    "ex": "I decided to take the course.",
+    "ex_ko": "나는 그 강좌를 듣기로 결정했다."
+   },
+   {
+    "en": "instructor",
+    "ko": "강사",
+    "ex": "The instructor explained the rules.",
+    "ex_ko": "강사가 규칙을 설명했다."
+   },
+   {
+    "en": "certificate",
+    "ko": "수료증, 증명서",
+    "ex": "You will receive a certificate.",
+    "ex_ko": "수료증을 받게 될 것이다."
+   },
+   {
+    "en": "enroll",
+    "ko": "수강 신청하다",
+    "ex": "I want to enroll in the course.",
+    "ex_ko": "나는 그 강좌를 수강 신청하고 싶다."
+   },
+   {
+    "en": "enrollment",
+    "ko": "수강 신청, 등록 인원",
+    "ex": "Enrollment begins next week.",
+    "ex_ko": "수강 신청은 다음 주에 시작된다."
+   },
+   {
+    "en": "tuition",
+    "ko": "수업료",
+    "ex": "The tuition must be paid by Friday.",
+    "ex_ko": "수업료는 금요일까지 납부해야 한다."
+   },
+   {
+    "en": "scholarship",
+    "ko": "장학금",
+    "ex": "She received a scholarship.",
+    "ex_ko": "그녀는 장학금을 받았다."
+   },
+   {
+    "en": "graduate",
+    "ko": "졸업하다",
+    "ex": "She will graduate in February.",
+    "ex_ko": "그녀는 2월에 졸업할 것이다."
+   },
+   {
+    "en": "knowledge",
+    "ko": "지식",
+    "ex": "He has a lot of knowledge.",
+    "ex_ko": "그는 지식이 많다."
+   },
+   {
+    "en": "expert",
+    "ko": "전문가",
+    "ex": "She is an expert in marketing.",
+    "ex_ko": "그녀는 마케팅 전문가다."
+   },
+   {
+    "en": "expertise",
+    "ko": "전문 지식",
+    "ex": "We need your expertise.",
+    "ex_ko": "우리는 당신의 전문 지식이 필요하다."
+   },
+   {
+    "en": "mentor",
+    "ko": "조언자, 멘토",
+    "ex": "My mentor gave me good advice.",
+    "ex_ko": "내 멘토는 나에게 좋은 조언을 해 주었다."
+   },
+   {
+    "en": "orientation",
+    "ko": "예비 교육, 오리엔테이션",
+    "ex": "New employees must attend the orientation.",
+    "ex_ko": "신입 사원은 오리엔테이션에 참석해야 한다."
+   },
+   {
+    "en": "attendee",
+    "ko": "참석자",
+    "ex": "Each attendee received a handout.",
+    "ex_ko": "참석자마다 유인물을 받았다."
+   },
+   {
+    "en": "trainee",
+    "ko": "연수생",
+    "ex": "The trainees are learning quickly.",
+    "ex_ko": "연수생들은 빠르게 배우고 있다."
+   },
+   {
+    "en": "instruction",
+    "ko": "지시, 설명",
+    "ex": "Read the instructions before starting.",
+    "ex_ko": "시작하기 전에 설명서를 읽으세요."
+   },
+   {
+    "en": "qualification",
+    "ko": "자격, 자격 요건",
+    "ex": "What qualifications are required?",
+    "ex_ko": "어떤 자격이 필요한가요?"
+   }
+  ],
+  "sentences": [
+   {
+    "en": "The class starts at nine.",
+    "ko": "수업은 9시에 시작한다."
+   },
+   {
+    "en": "I finished my homework.",
+    "ko": "나는 숙제를 끝냈다."
+   },
+   {
+    "en": "The exam was very difficult.",
+    "ko": "그 시험은 아주 어려웠다."
+   },
+   {
+    "en": "How do you spell your name?",
+    "ko": "이름의 철자가 어떻게 되나요?"
+   },
+   {
+    "en": "Please repeat the question.",
+    "ko": "질문을 다시 말해 주세요."
+   },
+   {
+    "en": "She speaks three languages.",
+    "ko": "그녀는 세 가지 언어를 말한다."
+   },
+   {
+    "en": "I enjoy looking at art.",
+    "ko": "나는 미술 작품 보는 것을 즐긴다."
+   },
+   {
+    "en": "I decided to take the course.",
+    "ko": "나는 그 강좌를 듣기로 결정했다."
+   },
+   {
+    "en": "I want to enroll in the course.",
+    "ko": "나는 그 강좌를 수강 신청하고 싶다."
+   },
+   {
+    "en": "The seminar was canceled.",
+    "ko": "그 세미나는 취소되었다."
+   },
+   {
+    "en": "The lecture was very interesting.",
+    "ko": "그 강의는 아주 흥미로웠다."
+   },
+   {
+    "en": "The tuition must be paid by Friday.",
+    "ko": "수업료는 금요일까지 납부해야 한다."
+   },
+   {
+    "en": "Read the instructions before starting.",
+    "ko": "시작하기 전에 설명서를 읽으세요."
+   },
+   {
+    "en": "The instructor explained the rules.",
+    "ko": "강사가 규칙을 설명했다."
+   },
+   {
+    "en": "She received a scholarship.",
+    "ko": "그녀는 장학금을 받았다."
+   }
+  ],
+  "grammar": [
+   {
+    "title": "3주차 정리 ①: 능동과 수동 한눈에 보기",
+    "explain": "3주차에 배운 동사 관련 내용을 정리합니다. 먼저 능동과 수동입니다. 주어가 행동을 하면 능동, 행동을 당하면 수동(be + 과거분사)입니다.\n토익에서 고르는 순서는 정해져 있습니다. 먼저 빈칸 뒤에 목적어가 있는지 봅니다. 있으면 능동, 없으면 수동입니다. 그다음 시간 표시어로 시제를 정하고, 조동사가 있으면 be + 과거분사로 씁니다. 단, occur, happen, arrive, rise 같은 자동사는 목적어가 없어도 수동태가 될 수 없습니다.",
+    "points": [
+     "뒤에 목적어 있음 → 능동: The instructor explained the rules.",
+     "뒤에 목적어 없음 → 수동: The seminar was canceled.",
+     "수동태의 시제는 be동사로: is / was / will be / has been + p.p.",
+     "조동사 + be + p.p.: The tuition must be paid by Friday.",
+     "자동사는 수동태 불가: occurred (O), was occurred (X)"
+    ],
+    "examples": [
+     {
+      "en": "The instructor explained the rules.",
+      "ko": "강사가 규칙을 설명했다.",
+      "note": "뒤에 목적어 the rules → 능동"
+     },
+     {
+      "en": "The seminar was canceled.",
+      "ko": "그 세미나는 취소되었다.",
+      "note": "뒤에 목적어 없음 → 수동"
+     },
+     {
+      "en": "The tuition must be paid by Friday.",
+      "ko": "수업료는 금요일까지 납부해야 한다.",
+      "note": "조동사 + be + p.p."
+     }
+    ],
+    "words": [
+     {
+      "en": "explain",
+      "ko": "설명하다"
+     },
+     {
+      "en": "explained",
+      "ko": "설명했다"
+     },
+     {
+      "en": "cancel",
+      "ko": "취소하다"
+     },
+     {
+      "en": "canceled",
+      "ko": "취소된"
+     },
+     {
+      "en": "was canceled",
+      "ko": "취소되었다"
+     },
+     {
+      "en": "pay",
+      "ko": "내다"
+     },
+     {
+      "en": "paid",
+      "ko": "납부된 (pay의 과거분사)"
+     },
+     {
+      "en": "must be paid",
+      "ko": "납부되어야 한다"
+     },
+     {
+      "en": "be",
+      "ko": "(be동사의 원형)"
+     },
+     {
+      "en": "occur",
+      "ko": "발생하다"
+     },
+     {
+      "en": "occurred",
+      "ko": "발생했다"
+     },
+     {
+      "en": "instructor",
+      "ko": "강사"
+     },
+     {
+      "en": "rules",
+      "ko": "규칙"
+     },
+     {
+      "en": "seminar",
+      "ko": "세미나"
+     },
+     {
+      "en": "tuition",
+      "ko": "수업료"
+     },
+     {
+      "en": "by Friday",
+      "ko": "금요일까지"
+     }
+    ]
+   },
+   {
+    "title": "3주차 정리 ②: to부정사와 동명사 한눈에 보기",
+    "explain": "to부정사(to + 동사원형)와 동명사(-ing)는 둘 다 동사를 명사처럼 쓰는 방법입니다. 어느 것을 쓸지는 앞에 오는 말이 정합니다.\n앞의 동사가 want, decide, plan, hope, expect이면 to부정사, enjoy, finish, avoid, consider, mind이면 동명사입니다. 전치사 뒤에는 항상 동명사입니다. '~하기 위해'라는 목적을 말할 때와 It is + 형용사 뒤, 명사 뒤에서 꾸밀 때는 to부정사입니다.",
+    "points": [
+     "want / decide / plan / hope / expect + to부정사: I decided to take the course.",
+     "enjoy / finish / avoid / consider / mind + 동명사: I enjoy looking at art.",
+     "전치사 + 동명사: before starting, by studying, for attending",
+     "목적(~하기 위해) → to부정사: I study hard to pass the exam.",
+     "It is + 형용사 + to부정사 / 명사 + to부정사: time to study"
+    ],
+    "examples": [
+     {
+      "en": "I decided to take the course.",
+      "ko": "나는 그 강좌를 듣기로 결정했다.",
+      "note": "decide + to부정사"
+     },
+     {
+      "en": "I enjoy looking at art.",
+      "ko": "나는 미술 작품 보는 것을 즐긴다.",
+      "note": "enjoy + 동명사"
+     },
+     {
+      "en": "Read the instructions before starting.",
+      "ko": "시작하기 전에 설명서를 읽으세요.",
+      "note": "전치사 before + 동명사"
+     }
+    ],
+    "words": [
+     {
+      "en": "decide",
+      "ko": "결정하다"
+     },
+     {
+      "en": "decided",
+      "ko": "결정했다"
+     },
+     {
+      "en": "want",
+      "ko": "원하다"
+     },
+     {
+      "en": "plan",
+      "ko": "계획하다"
+     },
+     {
+      "en": "hope",
+      "ko": "바라다"
+     },
+     {
+      "en": "expect",
+      "ko": "예상하다"
+     },
+     {
+      "en": "enjoy",
+      "ko": "즐기다"
+     },
+     {
+      "en": "finish",
+      "ko": "끝내다"
+     },
+     {
+      "en": "avoid",
+      "ko": "피하다"
+     },
+     {
+      "en": "consider",
+      "ko": "고려하다"
+     },
+     {
+      "en": "mind",
+      "ko": "꺼리다"
+     },
+     {
+      "en": "to take",
+      "ko": "듣는 것, 수강하는 것"
+     },
+     {
+      "en": "looking at",
+      "ko": "~을 보는 것"
+     },
+     {
+      "en": "starting",
+      "ko": "시작하기"
+     },
+     {
+      "en": "before",
+      "ko": "~ 전에"
+     },
+     {
+      "en": "to pass",
+      "ko": "합격하기 위해"
+     },
+     {
+      "en": "study",
+      "ko": "공부하다"
+     },
+     {
+      "en": "hard",
+      "ko": "열심히"
+     },
+     {
+      "en": "course",
+      "ko": "강좌"
+     },
+     {
+      "en": "art",
+      "ko": "미술"
+     },
+     {
+      "en": "instructions",
+      "ko": "설명서"
+     },
+     {
+      "en": "exam",
+      "ko": "시험"
+     },
+     {
+      "en": "read",
+      "ko": "읽다"
+     }
+    ]
+   },
+   {
+    "title": "3주차 정리 ③: -ing 분사와 -ed 분사 한눈에 보기",
+    "explain": "분사는 명사를 꾸미는 형용사 역할을 합니다. 꾸밈을 받는 명사가 그 행동을 하는 쪽이면 -ing, 당하는 쪽이면 -ed(과거분사)입니다.\n감정 동사도 같은 원리입니다. 감정을 일으키는 원인에는 -ing(The lecture was interesting), 감정을 느끼는 사람에게는 -ed(I am interested)를 씁니다. 토익에서는 주어나 꾸밈을 받는 명사가 사람인지 사물인지를 먼저 보세요.",
+    "points": [
+     "하는 쪽 → -ing: a growing company, the man standing there",
+     "당하는 쪽 → -ed: the attached file, the course offered in May",
+     "감정의 원인(사물) → -ing: The lecture was interesting.",
+     "감정을 느끼는 사람 → -ed: I am interested in history.",
+     "짝: interesting / interested, boring / bored, surprising / surprised"
+    ],
+    "examples": [
+     {
+      "en": "The lecture was very interesting.",
+      "ko": "그 강의는 아주 흥미로웠다.",
+      "note": "강의 = 원인 → -ing"
+     },
+     {
+      "en": "I am interested in history.",
+      "ko": "나는 역사에 관심이 있다.",
+      "note": "나 = 느끼는 사람 → -ed"
+     },
+     {
+      "en": "The course offered in May is free.",
+      "ko": "5월에 열리는 그 강좌는 무료다.",
+      "note": "강좌가 제공된다 → offered"
+     }
+    ],
+    "words": [
+     {
+      "en": "interesting",
+      "ko": "흥미로운"
+     },
+     {
+      "en": "interested",
+      "ko": "관심 있는"
+     },
+     {
+      "en": "boring",
+      "ko": "지루한"
+     },
+     {
+      "en": "bored",
+      "ko": "지루해하는"
+     },
+     {
+      "en": "surprising",
+      "ko": "놀라운"
+     },
+     {
+      "en": "surprised",
+      "ko": "놀란"
+     },
+     {
+      "en": "growing",
+      "ko": "성장하는"
+     },
+     {
+      "en": "standing",
+      "ko": "서 있는"
+     },
+     {
+      "en": "attached",
+      "ko": "첨부된"
+     },
+     {
+      "en": "offer",
+      "ko": "제공하다"
+     },
+     {
+      "en": "offered",
+      "ko": "제공된"
+     },
+     {
+      "en": "lecture",
+      "ko": "강의"
+     },
+     {
+      "en": "history",
+      "ko": "역사"
+     },
+     {
+      "en": "course",
+      "ko": "강좌"
+     },
+     {
+      "en": "in May",
+      "ko": "5월에"
+     },
+     {
+      "en": "free",
+      "ko": "무료인"
+     },
+     {
+      "en": "in",
+      "ko": "~에"
+     },
+     {
+      "en": "was",
+      "ko": "~이었다"
+     },
+     {
+      "en": "is",
+      "ko": "~이다"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   },
+   {
+    "title": "3주차 정리 ④: 문장의 동사는 하나, 나머지는 to부정사·동명사·분사",
+    "explain": "영어 문장 하나에는 진짜 동사가 하나만 있습니다(접속사로 잇지 않는 한). 동사가 이미 있는데 동사를 하나 더 쓰고 싶으면 to부정사, 동명사, 분사 모양으로 바꿔야 합니다. 이 셋을 묶어 준동사라고 부릅니다.\n토익 Part 5 동사 문제는 이것부터 확인합니다. 문장에 동사가 없으면 빈칸은 동사 자리이고(시제·수·태를 따진다), 동사가 이미 있으면 빈칸은 준동사 자리입니다. 보기에 received, receiving, to receive가 함께 나오면 먼저 문장에 동사가 있는지 찾으세요.",
+    "points": [
+     "문장에 진짜 동사는 하나: She received a scholarship.",
+     "동사가 이미 있으면 빈칸은 준동사: I want to enroll. (want가 동사)",
+     "동사가 없으면 빈칸이 동사: She ____ a scholarship. → received",
+     "-ing나 to부정사는 혼자서 문장의 동사가 될 수 없다: She receiving (X)",
+     "순서: ① 동사 찾기 → ② 동사 자리면 태·시제·수 → ③ 아니면 준동사 고르기"
+    ],
+    "examples": [
+     {
+      "en": "She received a scholarship.",
+      "ko": "그녀는 장학금을 받았다.",
+      "note": "동사 자리 → received"
+     },
+     {
+      "en": "I want to enroll in the course.",
+      "ko": "나는 그 강좌를 수강 신청하고 싶다.",
+      "note": "동사 want가 있음 → to enroll"
+     },
+     {
+      "en": "The student sitting there passed the exam.",
+      "ko": "저기 앉아 있는 학생이 시험에 합격했다.",
+      "note": "진짜 동사는 passed, sitting은 분사"
+     }
+    ],
+    "words": [
+     {
+      "en": "receive",
+      "ko": "받다"
+     },
+     {
+      "en": "received",
+      "ko": "받았다"
+     },
+     {
+      "en": "receiving",
+      "ko": "받는 것, 받는"
+     },
+     {
+      "en": "to receive",
+      "ko": "받는 것, 받기 위해"
+     },
+     {
+      "en": "want",
+      "ko": "원하다"
+     },
+     {
+      "en": "to enroll",
+      "ko": "수강 신청하는 것"
+     },
+     {
+      "en": "enroll in",
+      "ko": "~을 수강 신청하다"
+     },
+     {
+      "en": "sitting",
+      "ko": "앉아 있는"
+     },
+     {
+      "en": "passed",
+      "ko": "합격했다"
+     },
+     {
+      "en": "scholarship",
+      "ko": "장학금"
+     },
+     {
+      "en": "course",
+      "ko": "강좌"
+     },
+     {
+      "en": "student",
+      "ko": "학생"
+     },
+     {
+      "en": "exam",
+      "ko": "시험"
+     },
+     {
+      "en": "there",
+      "ko": "저기"
+     },
+     {
+      "en": "she",
+      "ko": "그녀는"
+     },
+     {
+      "en": "I",
+      "ko": "나는"
+     }
+    ]
+   }
+  ],
+  "lc": {
+   "title": "Part 2 우회 답변 종합 + Part 3·4 짧은 지문 2개 (교육·연수)",
+   "minutes": 25,
+   "steps": [
+    "Part 2 음원 10문항을 듣는다. 이번 주에 익힌 우회 답변(아직 안 했다 / 확인해 보라 / 사정이 있었다)이 나오면 어떤 종류인지 표시한다. (6분)",
+    "Part 3 대화 1개와 Part 4 담화 1개를 한 문장씩 끊어 듣는다. 누가, 무엇을, 다음에 할 일 세 가지만 적는다. (8분)",
+    "지문 속 표현이 문제 보기에서 어떻게 바뀌어 나오는지 찾는다(패러프레이징). 예: sign in at the front desk → register on arrival. (6분)",
+    "아래 문장 5개를 소리 내어 읽고, 뜻만 보고 받아써 본다. (5분)"
+   ],
+   "links": [
+    {
+     "label": "YBM북스 학습자료실 · ETS 기출입문서 LC MP3 (PART 2~4)",
+     "url": "https://www.ybmbooks.com/book-detail?id=2920"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Where is the seminar being held? — Check the email from the instructor.",
+     "ko": "세미나는 어디에서 열리나요? — 강사가 보낸 이메일을 확인해 보세요."
+    },
+    {
+     "en": "How was the lecture? — I had to leave early.",
+     "ko": "강의는 어땠나요? — 일찍 나와야 했어요."
+    },
+    {
+     "en": "Are you taking the course? — I haven't enrolled yet.",
+     "ko": "그 강좌를 들으시나요? — 아직 신청하지 않았어요."
+    },
+    {
+     "en": "Thank you for attending today's workshop.",
+     "ko": "오늘 워크숍에 참석해 주셔서 감사합니다."
+    },
+    {
+     "en": "Please sign in at the front desk.",
+     "ko": "안내 데스크에서 출석 서명을 해 주세요."
+    }
+   ]
+  }
+ },
+ "test": [
+  {
+   "id": "q1",
+   "type": "word_write",
+   "prompt": "학생",
+   "answer": "student"
+  },
+  {
+   "id": "q2",
+   "type": "word_write",
+   "prompt": "숙제",
+   "answer": "homework"
+  },
+  {
+   "id": "q3",
+   "type": "word_write",
+   "prompt": "시험",
+   "answer": "exam"
+  },
+  {
+   "id": "q4",
+   "type": "word_write",
+   "prompt": "성적, 학년",
+   "answer": "grade"
+  },
+  {
+   "id": "q5",
+   "type": "word_write",
+   "prompt": "언어",
+   "answer": "language"
+  },
+  {
+   "id": "q6",
+   "type": "word_write",
+   "prompt": "과학",
+   "answer": "science"
+  },
+  {
+   "id": "q7",
+   "type": "word_write",
+   "prompt": "역사",
+   "answer": "history"
+  },
+  {
+   "id": "q8",
+   "type": "word_write",
+   "prompt": "도서관",
+   "answer": "library"
+  },
+  {
+   "id": "q9",
+   "type": "word_write",
+   "prompt": "과목, 주제",
+   "answer": "subject"
+  },
+  {
+   "id": "q10",
+   "type": "word_write",
+   "prompt": "규칙",
+   "answer": "rule"
+  },
+  {
+   "id": "q11",
+   "type": "word_write",
+   "prompt": "강의",
+   "answer": "lecture"
+  },
+  {
+   "id": "q12",
+   "type": "word_write",
+   "prompt": "강사",
+   "answer": "instructor"
+  },
+  {
+   "id": "q13",
+   "type": "word_write",
+   "prompt": "수강 신청하다",
+   "answer": "enroll"
+  },
+  {
+   "id": "q14",
+   "type": "word_write",
+   "prompt": "수업료",
+   "answer": "tuition"
+  },
+  {
+   "id": "q15",
+   "type": "word_write",
+   "prompt": "장학금",
+   "answer": "scholarship"
+  },
+  {
+   "id": "q16",
+   "type": "word_write",
+   "prompt": "전문가",
+   "answer": "expert"
+  },
+  {
+   "id": "q17",
+   "type": "word_write",
+   "prompt": "출판하다",
+   "answer": "publish",
+   "review": true
+  },
+  {
+   "id": "q18",
+   "type": "word_write",
+   "prompt": "발표하다",
+   "answer": "announce",
+   "review": true
+  },
+  {
+   "id": "q19",
+   "type": "grammar_choice",
+   "prompt": "The seminar ____.",
+   "choices": [
+    "A was canceled",
+    "B canceling",
+    "C cancel",
+    "D to cancel"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q20",
+   "type": "grammar_choice",
+   "prompt": "The instructor ____ the rules.",
+   "choices": [
+    "A was explained",
+    "B explaining",
+    "C explained",
+    "D to explain"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q21",
+   "type": "grammar_choice",
+   "prompt": "The tuition must ____ by Friday.",
+   "choices": [
+    "A pay",
+    "B be paid",
+    "C paid",
+    "D paying"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q22",
+   "type": "grammar_choice",
+   "prompt": "I decided ____ the course.",
+   "choices": [
+    "A taking",
+    "B took",
+    "C take",
+    "D to take"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q23",
+   "type": "grammar_choice",
+   "prompt": "I enjoy ____ at art.",
+   "choices": [
+    "A to look",
+    "B looking",
+    "C look",
+    "D looked"
+   ],
+   "answer": "B"
+  },
+  {
+   "id": "q24",
+   "type": "grammar_choice",
+   "prompt": "Read the instructions before ____.",
+   "choices": [
+    "A start",
+    "B started",
+    "C to start",
+    "D starting"
+   ],
+   "answer": "D"
+  },
+  {
+   "id": "q25",
+   "type": "grammar_choice",
+   "prompt": "The lecture was very ____.",
+   "choices": [
+    "A interesting",
+    "B interested",
+    "C interest",
+    "D interests"
+   ],
+   "answer": "A"
+  },
+  {
+   "id": "q26",
+   "type": "grammar_choice",
+   "prompt": "I am ____ in history.",
+   "choices": [
+    "A interesting",
+    "B interest",
+    "C interested",
+    "D interests"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q27",
+   "type": "grammar_choice",
+   "prompt": "She ____ a scholarship.",
+   "choices": [
+    "A receiving",
+    "B to receive",
+    "C received",
+    "D receive"
+   ],
+   "answer": "C"
+  },
+  {
+   "id": "q28",
+   "type": "grammar_choice",
+   "prompt": "We are waiting ____ the results.",
+   "choices": [
+    "A to",
+    "B for",
+    "C at",
+    "D on"
+   ],
+   "answer": "B",
+   "review": true
+  },
+  {
+   "id": "q29",
+   "type": "sentence",
+   "prompt": "수업은 9시에 시작한다.",
+   "answer": "The class starts at nine."
+  },
+  {
+   "id": "q30",
+   "type": "sentence",
+   "prompt": "나는 숙제를 끝냈다.",
+   "answer": "I finished my homework."
+  },
+  {
+   "id": "q31",
+   "type": "sentence",
+   "prompt": "질문을 다시 말해 주세요.",
+   "answer": "Please repeat the question."
+  },
+  {
+   "id": "q32",
+   "type": "sentence",
+   "prompt": "나는 그 강좌를 듣기로 결정했다.",
+   "answer": "I decided to take the course."
+  },
+  {
+   "id": "q33",
+   "type": "sentence",
+   "prompt": "그 세미나는 취소되었다.",
+   "answer": "The seminar was canceled."
+  },
+  {
+   "id": "q34",
+   "type": "sentence",
+   "prompt": "그 강의는 아주 흥미로웠다.",
+   "answer": "The lecture was very interesting."
+  },
+  {
+   "id": "q35",
+   "type": "sentence",
+   "prompt": "그녀는 장학금을 받았다.",
+   "answer": "She received a scholarship."
+  },
+  {
+   "id": "q36",
+   "type": "sentence",
+   "prompt": "우리는 그 문제를 논의했다.",
+   "answer": "We discussed the problem.",
+   "review": true
+  },
+  {
+   "id": "q37",
+   "type": "grammar_choice",
+   "prompt": "Where is the seminar being held?",
+   "choices": [
+    "A At nine.",
+    "B Check the email from the instructor.",
+    "C Yes, it was.",
+    "D By Friday."
+   ],
+   "answer": "B",
+   "lc": true
+  },
+  {
+   "id": "q38",
+   "type": "grammar_choice",
+   "prompt": "How was the lecture?",
+   "choices": [
+    "A In the classroom.",
+    "B Ten words a day.",
+    "C I had to leave early.",
+    "D The tuition."
+   ],
+   "answer": "C",
+   "lc": true
+  },
+  {
+   "id": "q39",
+   "type": "grammar_choice",
+   "prompt": "Thank you for ____ today's workshop.",
+   "choices": [
+    "A attending",
+    "B attend",
+    "C attended",
+    "D attends"
+   ],
+   "answer": "A",
+   "lc": true
+  },
+  {
+   "id": "q40",
+   "type": "grammar_choice",
+   "prompt": "Please sign ____ at the front desk.",
+   "choices": [
+    "A on",
+    "B of",
+    "C to",
+    "D in"
+   ],
+   "answer": "D",
+   "lc": true
+  }
+ ]
+}
